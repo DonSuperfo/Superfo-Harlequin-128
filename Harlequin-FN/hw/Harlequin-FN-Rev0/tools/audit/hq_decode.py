@@ -27,7 +27,7 @@ import xml.etree.ElementTree as ElementTree
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRJ = os.path.dirname(os.path.dirname(HERE))
-FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
+FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fujinet-firmware'))
 FW_DIR = os.path.join(FIRMWARE, 'pico/zxspectrum/firmware')
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
 

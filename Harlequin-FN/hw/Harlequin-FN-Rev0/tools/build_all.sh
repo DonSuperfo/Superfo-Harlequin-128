@@ -9,8 +9,8 @@
 # routed board on disk is checked as it stands: DRC + parity, the via audit, the layout claims, the fab packages
 # (export.py) and their gates (check_fab.py runs check_gerbers.py and edge_pinout.py).
 # Needs KiCad 10, Python 3 (+ numpy, scipy, pymupdf).
-# check_nets.py / bus_logic.py read $FUJINET_FIRMWARE (default ~/Workspace/fn-harlequin, fujinet-firmware branch
-# zx-harlequin, board fujizx_harlequin): pico/zxspectrum's zx_card.h, main.c.
+# check_nets.py, bus_logic.py and hq_decode.py read $FUJINET_FIRMWARE (default ~/Workspace/fujinet-firmware,
+# master since #2837): pico/zxspectrum's zx_card.h, main.c and boards/fujizx_harlequin/.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1           # no __pycache__ in tools/

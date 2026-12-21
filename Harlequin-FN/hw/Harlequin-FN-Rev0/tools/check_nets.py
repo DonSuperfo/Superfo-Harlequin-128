@@ -5,7 +5,7 @@ FujiNet-ZX Rev0 card's check, its edge sockets replaced by the board's own Z80 a
 J3 by Sinclair's pad names, checked against the Z80's data-sheet pinout.)
 
 Exports a fresh netlist with kicad-cli and reads, from the firmware working tree $FUJINET_FIRMWARE (default
-~/Workspace/fn-harlequin, branch zx-harlequin of fujinet-firmware; the files' sha256 are printed):
+~/Workspace/fujinet-firmware, master since #2837; the files' sha256 are printed):
   pico/zxspectrum/firmware/include/zx_card.h    ZX_*_PIN: A0 / D0 bases, the strobes, DRIVE, ROMCS, DENY, CLK, /INT,
                                                  /RESET sense and pull, /NMI pull, EAR, the 165's three pins, PWROK,
                                                  the LED
@@ -52,7 +52,7 @@ sys.path.insert(0, os.path.join(HERE, 'audit'))
 sys.dont_write_bytecode = True
 import edge_pinout                 # noqa: E402  (MAME's exp.h table, independent of design.py)
 
-FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
+FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fujinet-firmware'))
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
 CARD_H = 'pico/zxspectrum/firmware/include/zx_card.h'
 MAIN_C = 'pico/zxspectrum/firmware/src/main.c'

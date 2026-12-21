@@ -43,7 +43,7 @@ sys.dont_write_bytecode = True
 import edge_pinout                 # noqa: E402  (MAME's exp.h table: the edge, independent of design.py)
 
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
-FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
+FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fujinet-firmware'))
 CARD = 'pico/zxspectrum/firmware/include/zx_card.h'
 BOARD = 'pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board.h'   # the board's own pins
 fails = 0
