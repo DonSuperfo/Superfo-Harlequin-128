@@ -244,6 +244,53 @@ def link_block(bld, spec):
     bld.report.append('links: %s' % ', '.join(design.KEY['R_%s_%s%s' % lnk[:3]] for lnk in design.CHANGES['links']))
 
 
+def ay_block(bld, spec):
+    """The RP's AY into his ACB mix nodes (design.py R_AYR / C_AYR, R_AYL / C_AYL): 2.2k from AY_PWM_x (the RP's
+    filtered PWM, from the ports sheet) to AY_MIX_x, and 3.3 nF from AY_MIX_x to GND, in the margin under the links,
+    on labels.  His mix nodes (R54 / R55 pin 2) get the AY_MIX label."""
+    for ref, side in (('R54', 'R'), ('R55', 'L')):
+        pnt = bld.pin_pos[(ref, spec.pad(ref, '2'))]
+        inner = bld.grid.snap(bld.inner[(ref, '2')])
+        ang = 180 if inner[0] > pnt[0] else 0 if inner[0] < pnt[0] else 90
+        bld.labels.append(['AY_MIX_' + side, pnt, ang])
+    for lib_id in ('Device:R', 'Device:C'):
+        bld.stock[lib_id] = stock_symbol(lib_id)
+    x_start, y_start = 698.5, round(63.5 + (len(design.CHANGES['links']) + 2) * 10.16, 4)
+    bld.notes.append(("The RP2354B's AY (U54 not fitted): its filtered PWM into his mix nodes.",
+                      (x_start - 12.7, round(y_start - 10.16, 4)), 0, 1.27))
+    for idx, side in enumerate('RL'):
+        yval = round(y_start + idx * 15.24, 4)
+        res_key, cap_key = 'R_AY' + side, 'C_AY' + side
+        res_ref, cap_ref = design.KEY[res_key], design.KEY[cap_key]
+        at_node = (x_start, yval)
+        left, right = (round(at_node[0] - 3.81, 4), yval), (round(at_node[0] + 3.81, 4), yval)
+        part = part_dict(spec, res_ref, res_key, 'Device:R', at_node, {'1': left, '2': right},
+                         props_at=(at_node[0], round(yval - 2.54, 4)))
+        part['rot'] = 90
+        part['props'][0] = ('Reference', res_ref, (round(at_node[0] - 2.54, 4), round(yval - 2.0, 4)), 90, 1.27,
+                            False)
+        part['props'][1] = ('Value', '2.2k', (round(at_node[0] - 1.27, 4), round(yval + 3.0, 4)), 90, 1.0, False)
+        bld.parts.append(part)
+        bld.pin_pos[(res_ref, '1')], bld.pin_pos[(res_ref, '2')] = left, right
+        stub = (round(left[0] - 5.08, 4), yval)              # AY_PWM_x comes in from the left
+        bld.wires.append((stub, left))
+        bld.labels.append(['AY_PWM_' + side, stub, 180])
+        cap_x = round(right[0] + 12.7, 4)                    # the node: a wire to the cap's top pin, one label on it
+        cap_at = (cap_x, round(yval + 3.81, 4))
+        top, bottom = (cap_x, yval), (cap_x, round(yval + 7.62, 4))
+        bld.wires.append((right, top))
+        bld.labels.append(['AY_MIX_' + side, (round(right[0] + 2.54, 4), yval), 0])
+        part = part_dict(spec, cap_ref, cap_key, 'Device:C', cap_at, {'1': top, '2': bottom},
+                         props_at=(round(cap_x + 2.54, 4), round(cap_at[1] - 1.27, 4)))
+        part['props'][0] = ('Reference', cap_ref, (round(cap_x + 2.54, 4), round(cap_at[1] - 1.27, 4)), 0, 1.27,
+                            False)
+        part['props'][1] = ('Value', '3.3nF', (round(cap_x + 2.54, 4), round(cap_at[1] + 1.27, 4)), 0, 1.0, False)
+        bld.parts.append(part)
+        bld.pin_pos[(cap_ref, '1')], bld.pin_pos[(cap_ref, '2')] = top, bottom
+        bld.power.append(('GND', bottom, 'down'))
+    bld.report.append('AY injection: %s' % ', '.join(design.KEY[key] for key in ('R_AYR', 'C_AYR', 'R_AYL', 'C_AYL')))
+
+
 def stock_symbol(lib_id):
     lib = parse(open(os.path.join(HERE, 'symcache.sexpr')).read())
     for elem in lib:
@@ -277,7 +324,7 @@ def u3_a16(bld, spec):
 
 
 SHAPE = {'EAR_CMP': 'output', 'Ear': 'input', 'VIN_JACK': 'output', 'ZX_A15_EDGE': 'input', 'INT': 'input',
-         'NMI': 'input', 'ROMCS': 'input', 'RST': 'bidirectional'}
+         'NMI': 'input', 'ROMCS': 'input', 'RST': 'bidirectional', 'AY_PWM_R': 'input', 'AY_PWM_L': 'input'}
 
 
 def hier_labels(bld, spec):
@@ -305,10 +352,11 @@ def edit(bld, spec):
     """Our changes (design.CHANGES), drawn into his sheet."""
     pad = spec.pad
     dn1_in_place(bld, spec)
-    for ref in ('J5A', 'J19', 'J20', 'U46'):
+    dropped = sorted(set(design.CHANGES['removed']) - {'DN1'})       # DN1 is redrawn in place above
+    for ref in dropped:
         altium_kicad.remove_part(bld, ref)
     gone = altium_kicad.prune(bld)
-    bld.report.append('removed J5A, J19, J20, U46; pruned %s' % dict(gone))
+    bld.report.append('removed %s; pruned %s' % (', '.join(dropped), dict(gone)))
     # J4 -> VIN_JACK (the reverse-polarity diode on the power sheet makes +9V); C3 stays on +9V
     _pts, _pins, _labs, pwr, _hier = altium_kicad.island(bld, bld.pin_pos[('J4', '2')])
     for mark in pwr:
@@ -327,6 +375,7 @@ def edit(bld, spec):
     bld.hier.append(['ZX_A15_EDGE', tuple(labs[0][1]), away_angle(bld, labs[0][1]), 'input', 1.27])
     u3_a16(bld, spec)
     link_block(bld, spec)
+    ay_block(bld, spec)
     hier_labels(bld, spec)
 
 

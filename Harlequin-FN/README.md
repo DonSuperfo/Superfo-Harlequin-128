@@ -9,13 +9,17 @@ keyboard tails, edge connector and rear connectors.
 
 **Status:** Rev0 design: schematic and 4-layer board done, every gate passes, design review written. Not yet built.
 
-- **FujiNet:** the same firmware as the FujiNet-ZX card (fujinet-firmware `pico/zxspectrum`): CONFIG, TNFS and
-  virtual drives, SpectraNet-compatible sockets. Its I/O ports miss the ULA, AY, 7FFD / 1FFD and Kempston ports.
+- **FujiNet:** the FujiNet-ZX card's firmware (fujinet-firmware `pico/zxspectrum`, board `fujizx_harlequin`):
+  CONFIG, TNFS and virtual drives, SpectraNet-compatible sockets. Its I/O ports miss the ULA, 7FFD / 1FFD and
+  Kempston ports.
+- **ROM and AY:** the RP2354B serves the ROM (eight 64K sets in its flash, Don's 29F040 image) and plays the AY
+  (PWM into his mixer). His flash (U2) and AY (U54) are unfitted options: fit one and bridge JP_FLASH / JP_AY.
 - **Changes to Issue 4B:** SMD in place of DIP for the logic and passives; a TPS54202 buck in place of the R-78E
   module; an XOR that mixes FujiNet's tape signal into EAR; an OR in the edge's A15; a reverse-polarity diode; one
-  decoupling capacitor per chip. Everything else is his circuit, read from his schematic PDF's netlist.
-- **Assembly:** JLCPCB fits the SMD side; the builder fits the Z80, flash, SRAMs, AY, AD724, crystals, sockets and
-  connectors, as on Don's kits.
+  decoupling capacitor per chip; the RP in place of the flash and the AY; no RS-232. Everything else is his
+  circuit, read from his schematic PDF's netlist.
+- **Assembly:** JLCPCB fits the SMD side; the builder fits the Z80, SRAMs, AD724, crystals, sockets and
+  connectors, as on Don's kits. No flash or AY is needed.
 
 ## Files
 

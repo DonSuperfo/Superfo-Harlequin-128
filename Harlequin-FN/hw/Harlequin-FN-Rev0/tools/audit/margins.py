@@ -31,6 +31,12 @@ Sources:
       decided once the address and /M1 have held two samples, before the strobes; the strobe path is ~20 instructions
       to the data store (~110 ns) + one loop of latency (~60 ns): 170 ns from the strobe at the RP's pin.  Not measured
       on hardware yet (bring-up bench check)
+  Harlequin-FN's ROM set (fujinet-firmware board fujizx_harlequin, main.c): with its window out the RP drives a ROM
+      byte once GP32 reads /ROMCS low, looking 8 times (~160 ns at five clocks a look) from the strobe; 74HC32 tpd
+      22 ns max at 4.5 V (NXP); /ROMCS ~20 pF (edge trace, 2G17, flash socket), GP32 ~5 pF
+  The RP's AY (main.c, zx_ay.c): PWM at 250 MHz / 1024 = 244 kHz, full scale 1000 / 1023 when every channel is at
+      its top level; the AY-3-8910 (GI data sheet) gives about 1 V per channel at full level into his 1k / 2.2k
+      mix, which R54 / R55 (1k) load
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -113,6 +119,48 @@ def main():
     check_margin('the next cycle\'s first driver, half a T (ns) - the buffer\'s release after /RD rises (ns)',
                  TITLE_Y / 2, t_rel, 'ns')
     check_margin('I/O read budget (4 T with the auto wait, from /IORQ) - answer (ns)', 460, path, 'ns')
+    # ---- Harlequin-FN: the ROM set, served once /ROMCS reads low at GP32 ----
+    t_romcs = 22 + 3 * 470 * 20e-12 * 1e9 + 5.4 + 3 * rows2('R_RCSNS') * 5e-12 * 1e9
+    look = 5.4 + 160                                  # the look starts as core1 sees the strobe, through its 2G17
+    check_margin('the RP\'s /ROMCS look (ns from /MREQ) - /ROMCS at GP32 (ns)', look, t_romcs, 'ns',
+                 note='/ROMCS at GP32 %.0f ns: U22 22, R7 into 20 pF, 2G17, 1k into 5 pF' % t_romcs)
+    path_sys = max(path, t_romcs + 40 + 6.3 + 3 * refs * 100e-12 * 1e9)   # ~10 instructions after the look succeeds
+    check_margin('M1 read budget from /MREQ (ns) - the ROM set\'s answer (ns)', budget, path_sys, 'ns',
+                 note='firmware estimate: bench-check')
+    check_margin('/ROMCS high from his HC32 (4.32 V) or the 1G126 (2.4 V) - 2G17 VT+ max 2.0 V', 2.4, 2.0, 'V')
+    check_margin('2G17 VT- min 0.8 V - /ROMCS low (HC32 VOL 0.33 V)', 0.8, 0.33, 'V')
+    check_margin('2G17 24 mA - the card\'s image driving GP32 low against it through 1k (mA)', 24,
+                 vcc[1] / rows2('R_RCSNS') * 1e3, 'mA',
+                 note='the card\'s firmware drives GP32 (/ROM2 OE) on this board')
+    # ---- Harlequin-FN: the RP's AY into Don's mix nodes ----
+    r_in, r_out, r_load = rows2('R_PWMR'), rows2('R_AYR'), ohms(design.BY_REF['R54'].value)
+    c_first, c_node = 3.3e-9, 3.3e-9
+    full = vcc[0] * 1000 / 1024 * r_load / (r_in + r_out + r_load)
+    r_a, r_c = ohms(design.BY_REF['R50'].value), ohms(design.BY_REF['R51'].value)
+    ay_full = (1 / r_a + 1 / r_c) / (1 / r_a + 1 / r_c + 1 / r_load) * 1.0
+    check_margin('10 % - the RP\'s full scale at his mix node off the AY\'s own (%)', abs(full / ay_full - 1) * 100,
+                 10, '%', higher_is_ok=False,
+                 note='RP %.3f V, AY %.3f V' % (full, ay_full))
+    import cmath, math
+
+    def ladder(freq):
+        """the PWM through R_PWM, C_PWM to GND, R_AY, C_AY || R54 to GND: the mix node over the pin"""
+        omega_j = 2j * math.pi * freq
+        z_node = 1 / (1 / r_load + omega_j * c_node)
+        z_a = r_out + z_node
+        z_first = 1 / (omega_j * c_first + 1 / z_a)
+        return z_first / (r_in + z_first) * z_node / z_a
+    gain = lambda freq: abs(ladder(freq)) / abs(ladder(1.0))
+    check_margin('the RP\'s AY at 20 kHz (dB) - -3 dB', 20 * math.log10(gain(20e3)), -3, 'dB',
+                 note='the two RCs and R54 as one ladder')
+    ripple = vcc[1] * 2 / math.pi * abs(ladder(244e3))       # a 50 % duty square's fundamental, the worst
+    check_margin('-30 dB - the 244 kHz carrier at the mix node (dB of full scale)', 20 * math.log10(ripple / full),
+                 -30, 'dB', higher_is_ok=False, note='%.0f mV' % (ripple * 1e3))
+    check_margin('RP 4 mA drive - its PWM current into 2.2k (mA)', 4.0, vcc[1] / r_in * 1e3, 'mA')
+    z_node = 1 / (1 / r_a + 1 / r_c + 1 / r_load)
+    f_fitted = 1 / (2 * math.pi * z_node * (c_node + c_first))
+    check_margin('an AY in U54: the RP\'s network on its mix node, -3 dB (kHz) - 20 kHz', f_fitted / 1e3, 20, 'kHz',
+                 note='GP44 / GP45 as inputs: 3.3 nF there and 3.3 nF behind 2.2k')
     # ---- EAR: the comparator XOR the RP's tape out (74AHCT1G86 on +5V) into his port FE buffer (74HC541) ----
     check_margin('LM311 VOL 0.4 V (open collector) - AHCT VIL 0.8 V', 0.8, 0.4, 'V')
     check_margin('LM311 high (R75 2k to 4.75 V) - AHCT VIH 2.0 V', 4.75, 2.0, 'V')

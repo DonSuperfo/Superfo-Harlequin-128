@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Cross-check the Harlequin-FN Rev0 schematic netlist against the FujiNet-ZX firmware that has to run on it unchanged
--- independently of tools/design.py.  (The FujiNet-ZX Rev0 card's check, its edge sockets replaced by the board's
-own Z80 and Don's edge J3: below, "the edge" is J3 by Sinclair's pad names, checked against the Z80's data-sheet
-pinout.)
+"""Cross-check the Harlequin-FN Rev0 schematic netlist against the FujiNet-ZX firmware built for it (board
+fujizx_harlequin: the card's firmware plus the ROM set and the AY) -- independently of tools/design.py.  (The
+FujiNet-ZX Rev0 card's check, its edge sockets replaced by the board's own Z80 and Don's edge J3: below, "the edge" is
+J3 by Sinclair's pad names, checked against the Z80's data-sheet pinout.)
 
 Exports a fresh netlist with kicad-cli and reads, from the firmware working tree $FUJINET_FIRMWARE (default
-~/Workspace/fn-zx, the bring-up's dev tree; the files' sha256 are printed):
-  pico/zxspectrum/firmware/include/zx_card.h    ZX_*_PIN: A0 / D0 bases, the strobes, DRIVE, ROMCS, DENY, ROM2OE, CLK,
-                                                 /INT, /RESET sense and pull, /NMI pull, EAR, the 165's three pins,
-                                                 PWROK, the debug UART, the LED
+~/Workspace/fn-harlequin, branch zx-harlequin of fujinet-firmware; the files' sha256 are printed):
+  pico/zxspectrum/firmware/include/zx_card.h    ZX_*_PIN: A0 / D0 bases, the strobes, DRIVE, ROMCS, DENY, CLK, /INT,
+                                                 /RESET sense and pull, /NMI pull, EAR, the 165's three pins, PWROK,
+                                                 the LED; and the board's own: ROMCS_SENSE, AY_PWM_R / L (on
+                                                 the card's debug-UART pins and pads)
   pico/zxspectrum/firmware/src/main.c           the 165's bit order (enum zx_shift_bit, first shifted out first) and
                                                  the Kempston byte (bits & 0x1F = 000FUDLR)
   include/pinmap/fujiversal-zxspectrum.h        the S3's SD, LED strip, UART0, RUN / BOOTSEL pins
@@ -21,14 +22,17 @@ geometry (pad 2p-1 / 2p = socket position p = Spectrum position p - 1, odd = upp
     OE from a 74LVC1G08's output whose inputs are the DRIVE GPIO and the /RD GPIO
   * the strobes, CLK, /INT, /RESET: edge pad -> one 74LVC2G17 channel -> GPIO; PWROK: the edge's +5V -> 10k -> a
     node with 100k to GND -> a 2G17 channel -> GPIO
-  * ROMCS: GPIO -> the OE of the 74LVC1G126s whose outputs are /ROMCS (lower 25) and /ROM1 OE (upper 4), their A
-    inputs high; ROM2OE: GPIO -> a 1G126 -> /ROM2 OE (lower 15); DENY: GPIO -> an OR gate with the edge's A15 ->
-    the through-port's A15 (J2 B1), the gate on the edge's own +5V
+  * ROMCS: GPIO -> the OE of the 74LVC1G126 whose output is /ROMCS (lower 25), its A input high; ROMCS_SENSE:
+    /ROMCS -> a 2G17 channel -> 1k -> GPIO; DENY: GPIO -> an OR gate with the Z80's A15 -> the edge's A15 (J3
+    B1), the gate on +5V
+  * AY_PWM_R / L: GPIO -> 2.2k -> (3.3 nF to GND) -> 2.2k -> the mix node Don's 1k from the AY's channel A (B) and
+    2.2k from channel C reach (the AY-3-8910's data-sheet pins), 3.3 nF to GND there
   * RESET / NMI pull: GPIO -> a 74LVC2G07 input; its open-drain output = /RESET (lower 20) / /NMI (upper 14)
   * EAR: GPIO -> 1k -> (1k to GND) -> 1 uF -> the jack's tip (pad 3), sleeve (pad 1) to GND
   * the 165: load / clock / data on its PL / CP / QH, CE low; its inputs in the firmware's bit order (H first,
     SER the ninth): the Kempston DE9's Atari pins through 1k, the NMI button and the DIP switches to GND, each
-    input pulled up to +3V3_RP
+    input pulled up to +3V3_RP; RIGHT and FIRE a solder jumper to GND each (JP_FLASH, JP_AY: the firmware reads
+    each one bridged as the flash in U2, the AY in U54 fitted)
   * debug UART TX / RX on test pads, the LED through a resistor to an LED to GND
   * the S3: SD on the microSD's CS / CLK / DO / DI, the LED strip through 330R to the WS2812's DIN, UART0 on the
     CP2102N, RUN / BOOTSEL through 1k to the RP's RUN / QSPI_SS (low = assert), USB D- / D+ (IO19 / IO20) through
@@ -46,7 +50,7 @@ sys.path.insert(0, os.path.join(HERE, 'audit'))
 sys.dont_write_bytecode = True
 import edge_pinout                 # noqa: E402  (MAME's exp.h table, independent of design.py)
 
-FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-zx'))
+FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
 CARD_H = 'pico/zxspectrum/firmware/include/zx_card.h'
 MAIN_C = 'pico/zxspectrum/firmware/src/main.c'
@@ -161,8 +165,9 @@ def main():
     chk('J3 B1 (the edge\'s A15) is NOT the Z80\'s A15: it comes from the gate', j3_net('A15') != bus('A15'))
 
     GRID = {name: c_define(CARD_H, 'ZX_%s_PIN' % name) for name in (
-        'A0', 'D0', 'MREQ', 'IORQ', 'RD', 'WR', 'M1', 'DRIVE', 'ROMCS', 'DENY', 'ROM2OE', 'CLK', 'INT', 'RESET',
-        'RESET_PULL', 'NMI_PULL', 'EAR', 'SR_LOAD', 'SR_CLK', 'SR_DATA', 'PWROK', 'DBG_TX', 'DBG_RX', 'LED')}
+        'A0', 'D0', 'MREQ', 'IORQ', 'RD', 'WR', 'M1', 'DRIVE', 'ROMCS', 'DENY', 'CLK', 'INT', 'RESET',
+        'RESET_PULL', 'NMI_PULL', 'EAR', 'SR_LOAD', 'SR_CLK', 'SR_DATA', 'PWROK', 'LED',
+        'ROMCS_SENSE', 'AY_PWM_R', 'AY_PWM_L')}
     used = [GRID[kval] for kval in GRID if kval not in ('A0', 'D0')] + [GRID['A0'] + kdx for kdx in range(16)] + [GRID['D0'] + kdx for kdx in range(8)]
     chk('zx_card.h: every GPIO distinct (%d)' % len(used), len(set(used)) == len(used))
     rail = func_net.get((rp_ref, 'IOVDD'))
@@ -244,8 +249,15 @@ def main():
     dec = [rval for rval, pnt, fobj in pins_on(j3_net('/ROMCS')) if rval.startswith('R')]
     chk('/ROMCS is the flash\'s /CE (pin 22), his decoder on it through one resistor (Don\'s R7): the 1G126 wins',
         len(flash) == 1 and j3_net('/ROMCS') == node_net.get((flash[0], '22')) and len(dec) == 1)
-    note('ROM2OE GPIO%d (the card\'s +2A / +3 second ROM enable) has no net here: one ROM, one /CE' % GRID['ROM2OE'])
-    chk('ROM2OE GPIO%d drives nothing' % GRID['ROM2OE'], unconnected(rp(GRID['ROM2OE'])))
+    # /ROMCS read back: the RP serves the ROM set only while Don's decoder holds it low
+    sense = schmitt(j3_net('/ROMCS'))
+    series = ([(rval, pnt) for rval, pnt, fobj in pins_on(sense[0]) if parts.get(rval) == '1k']
+              if len(sense) == 1 else [])
+    far = node_net.get((series[0][0], '2' if series[0][1] == '1' else '1')) if len(series) == 1 else None
+    chk('/ROMCS (J3 lower 25) -> one 74LVC2G17 channel -> 1k -> ROMCS_SENSE GPIO%d' % GRID['ROMCS_SENSE'],
+        far == rp(GRID['ROMCS_SENSE']) and far is not None)
+    chk('board fujizx_harlequin in the firmware', os.path.exists(os.path.join(
+        FIRMWARE, 'pico/zxspectrum/firmware/boards/fujizx_harlequin.h')))
     for buf in g126:
         chk('%s: A input high (+3V3_RP): the output is high or Z, never low' % buf,
             node_net.get((buf, '2')) == '+3V3_RP')
@@ -280,6 +292,24 @@ def main():
               node_net.get((rval, '2' if pnt == '1' else '1')) == 'GND']
     chk('EAR GPIO%d pulled down 10k (the XOR passes the comparator while the RP is in reset)' % GRID['EAR'],
         len(ear_pd) == 1)
+    # ---- the AY: the RP's PWM into Don's mix nodes ------------------------------------------------------------------
+    psg = by_value('AY-3-8910')
+    far_of = lambda ref, pnt: node_net.get((ref, '2' if pnt == '1' else '1'))
+    def through(net, value):
+        return sorted(far_of(rval, pnt) for rval, pnt, fobj in pins_on(net) if parts.get(rval) == value)
+    def cap_to_gnd(net):
+        return any(parts.get(rval) == '3.3nF' and far_of(rval, pnt) == 'GND' for rval, pnt, fobj in pins_on(net))
+    chan = {name: node_net.get((psg[0], pnt)) for name, pnt in (('A', '4'), ('B', '3'), ('C', '38'))} if psg else {}
+    mixes = {'R': through(chan.get('A'), '1k'), 'L': through(chan.get('B'), '1k')}
+    chk('the AY (U54, data-sheet pins 4 / 3 / 38): A and B through 1k each, C through 2.2k to both mix nodes',
+        len(psg) == 1 and len(mixes['R']) == 1 and len(mixes['L']) == 1 and
+        through(chan.get('C'), '2.2k') == sorted(mixes['R'] + mixes['L']))
+    for side, key in (('R', 'AY_PWM_R'), ('L', 'AY_PWM_L')):
+        first = through(rp(GRID[key]), '2.2k')
+        second = [net for net in through(first[0], '2.2k') if net != rp(GRID[key])] if len(first) == 1 else []
+        chk('%s GPIO%d -> 2.2k -> 3.3 nF to GND -> 2.2k -> the mix node of channel %s (+ C), 3.3 nF to GND there'
+            % (key, GRID[key], 'A' if side == 'R' else 'B'),
+            len(first) == 1 and cap_to_gnd(first[0]) and second == mixes[side] and cap_to_gnd(second[0]))
     # ---- the 74LVC165 --------------------------------------------------------------------------------------------
     unit = shift_reg[0]
     chk('165: PL = SR_LOAD GPIO%d, CP = SR_CLK GPIO%d, QH = SR_DATA GPIO%d, CE low' % (GRID['SR_LOAD'], GRID['SR_CLK'], GRID['SR_DATA']),
@@ -301,7 +331,13 @@ def main():
         pull = [rval for rval, pnt, fobj in pins_on(net) if parts.get(rval) in ('4x10k', '10k')]
         chk('165 %s (bit %s) pulled up to +3V3_RP' % (inp, bit), len(pull) == 1)
         others = sorted({rval for rval, pnt, fobj in pins_on(net)} - {unit, pull[0] if pull else None})
-        if bit in ('ZX_SR_RIGHT', 'ZX_SR_LEFT', 'ZX_SR_DOWN', 'ZX_SR_UP', 'ZX_SR_FIRE', 'ZX_SR_DIP_PLUS3'):
+        if bit in ('ZX_SR_RIGHT', 'ZX_SR_FIRE'):
+            jumper = {'ZX_SR_RIGHT': 'FLASH', 'ZX_SR_FIRE': 'AY'}[bit]
+            used_hq = re.search(r'inputs & \(1u << %s\)' % bit, read(MAIN_C))
+            chk('165 %s (bit %s) <- solder jumper %s to GND (bridged: Don\'s chip fitted); main.c reads it'
+                % (inp, bit, jumper), len(others) == 1 and parts.get(others[0]) == jumper and
+                'GND' in (node_net.get((others[0], '1')), node_net.get((others[0], '2'))) and bool(used_hq))
+        elif bit in ('ZX_SR_LEFT', 'ZX_SR_DOWN', 'ZX_SR_UP', 'ZX_SR_DIP_PLUS3'):
             chk('165 %s (bit %s) idles high: nothing but its pull-up (released / open)' % (inp, bit), others == [])
         elif bit == 'ZX_SR_NMI_BUTTON':
             chk('165 %s (bit %s) <- the FujiNet button to GND' % (inp, bit),
@@ -314,10 +350,12 @@ def main():
     kemp = kemp and (kemp.group(1) == '0x1F' or joy_def)
     chk('main.c: the Kempston byte is the first five bits (000FUDLR)', bool(kemp) and bits[:5] ==
         ['ZX_SR_RIGHT', 'ZX_SR_LEFT', 'ZX_SR_DOWN', 'ZX_SR_UP', 'ZX_SR_FIRE'])
-    # ---- debug UART, LED ----------------------------------------------------------------------------------------
-    for key in ('DBG_TX', 'DBG_RX'):
+    # ---- the PWM test pads (the card's debug-UART pads), LED ------------------------------------------------------
+    for key, val in (('AY_PWM_R', 'PWM_R'), ('AY_PWM_L', 'PWM_L')):
         chk('%s GPIO%d on a test pad' % (key, GRID[key]),
-            any(parts.get(rval) == key for rval, pnt, fobj in pins_on(rp(GRID[key]))))
+            any(parts.get(rval) == val for rval, pnt, fobj in pins_on(rp(GRID[key]))))
+    chk('the PWM pins are one slice\'s A and B (GPIO 2n, 2n + 1): main.c feeds both from one DMA channel',
+        GRID['AY_PWM_L'] == GRID['AY_PWM_R'] + 1 and GRID['AY_PWM_R'] % 2 == 0)
     led = rp(GRID['LED'])
     led_res = [(rval, pnt) for rval, pnt, fobj in pins_on(led) if parts.get(rval, '').endswith('R')]
     chk('LED GPIO%d -> resistor -> LED -> GND' % GRID['LED'],

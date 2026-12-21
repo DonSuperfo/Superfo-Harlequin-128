@@ -57,8 +57,6 @@ FIXED = {
     # SJ1-3525N: origin = the sleeve pad, the barrel's nose 6.3 ahead; his bodies 52.05-65.05 / 66.14-79.14
     'J5':  (58.55, 3.30, 180, 'comp J5 body; photo S pads'),
     'J6':  (72.64, 3.30, 180, 'comp J6 body; photo S pads'),
-    # RS-232 6P6C, Amphenol 54601-x06: his body 82.31-94.38; rot 180, the mouth on the edge
-    'J15': (91.525, 16.77, 180, 'comp J15 body'),
     # 9 V barrel, PJ-002A (BarrelJack_Horizontal): body 200.74-209.74, mouth past the rear edge
     'J4':  (205.235, 12.48, 270, 'comp J4 body'),
     # RESET (his SW1, right-angle PTS645Vx83 through the 48K+ case's left side) and the FujiNet button below it

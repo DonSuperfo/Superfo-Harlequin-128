@@ -11,6 +11,8 @@
   SW_4PDT_Slide_Angled_HQ    his SW4 (PAL / NTSC): the same columns, six rows (1-6, 7-12), mounting holes diagonal.
   MountingHole_4.9mm_NPTH    his two 192 mil holes (ZX Max 2A drill table) on the left and right edges, where the
                              48K case's locating posts stand.
+  SolderJumper_2_Open_1.0x1.5mm  two 1.0 x 1.5 mm pads 0.3 mm apart, no paste: open as made, a blob of solder closes
+                             it (JP_FLASH, JP_AY: what is fitted in Don's sockets).
 
 Both switches are options (DNP): their default throws are 0R links (design.CHANGES['links']).
     python3 -I tools/make_fp_hq.py
@@ -100,11 +102,21 @@ def hole_192mil():
               (0, -3.8), (0, 3.8), attr='exclude_from_pos_files exclude_from_bom board_only')
 
 
+def solder_jumper():
+    body = ['\t(pad "%d" smd rect (at %.2f 0) (size 1.0 1.5) (layers "F.Cu" "F.Mask"))' % (num, xpos)
+            for num, xpos in ((1, -0.65), (2, 0.65))]
+    extra = [rect('F.SilkS', -1.45, -1.0, 1.45, 1.0, 0.12), rect('F.Fab', -1.25, -0.85, 1.25, 0.85, 0.1),
+             rect('F.CrtYd', -1.65, -1.2, 1.65, 1.2, 0.05)]
+    footprint('SolderJumper_2_Open_1.0x1.5mm', 'Solder jumper, 2 pads, open (no paste): close with solder', body,
+              extra, (0, -2.0), (0, 2.0), attr='smd exclude_from_pos_files exclude_from_bom')
+
+
 if __name__ == '__main__':
     mini_din9()
     hole_192mil()
+    solder_jumper()
     slide('SW_DPDT_Slide_Angled_HQ', 3, [(0.12, -5.0), (0.12, 5.0)],
           'Right-angle DPDT slide (Don Superfo Harlequin 128 4B SW3, measured on his render)')
     slide('SW_4PDT_Slide_Angled_HQ', 6, [(2.83, -6.55), (-2.79, 6.6, False)],
           'Right-angle 4PDT slide (Don Superfo Harlequin 128 4B SW4, measured on his render)')
-    print('make_fp_hq: 4 footprints')
+    print('make_fp_hq: 5 footprints')

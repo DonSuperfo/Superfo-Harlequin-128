@@ -9325,7 +9325,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "1fa89ce4-2620-5e42-91de-ec6e0d1e4075")
-		(property "Reference" "#PWR166"
+		(property "Reference" "#PWR169"
 			(at 129.54 110.49 0)
 			(effects
 				(font
@@ -9370,12 +9370,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "309603ed-0cf2-58db-820c-24bfd4557a50")
+			(uuid "19adf1b3-8f5f-5360-a565-81674d36dcb2")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR166")
+					(reference "#PWR169")
 					(unit 1)
 				)
 			)
@@ -9390,7 +9390,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "94f1a6b9-d1d8-5547-9a3e-8c190ddfb5dc")
-		(property "Reference" "#PWR167"
+		(property "Reference" "#PWR170"
 			(at 147.32 135.89 0)
 			(effects
 				(font
@@ -9435,12 +9435,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "11217a92-8b1d-5161-97d7-53a063d7f080")
+			(uuid "c3be7f7b-01f8-5f25-9b85-219d09eaf9e3")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR167")
+					(reference "#PWR170")
 					(unit 1)
 				)
 			)
@@ -9455,7 +9455,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c1d71d24-dd4f-59e7-bdc2-5f7ff35b6f82")
-		(property "Reference" "#PWR168"
+		(property "Reference" "#PWR171"
 			(at 172.72 153.67 0)
 			(effects
 				(font
@@ -9500,12 +9500,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f131ba6-eade-57ec-b23a-2513ab789457")
+			(uuid "d1a78191-05ba-5fc0-ad5c-17109ba6d21a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR168")
+					(reference "#PWR171")
 					(unit 1)
 				)
 			)
@@ -9520,7 +9520,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "7f0a30d7-e1b0-5395-a080-48af3b5befc6")
-		(property "Reference" "#PWR169"
+		(property "Reference" "#PWR172"
 			(at 220.98 171.45 0)
 			(effects
 				(font
@@ -9565,12 +9565,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "19adf1b3-8f5f-5360-a565-81674d36dcb2")
+			(uuid "72d9dd06-01cd-5d0d-9c26-aeee9ccdbfcf")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR169")
+					(reference "#PWR172")
 					(unit 1)
 				)
 			)
@@ -9585,7 +9585,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4dd0dce3-bcbc-5cdf-bf03-c1f125d639b4")
-		(property "Reference" "#PWR170"
+		(property "Reference" "#PWR173"
 			(at 231.14 156.21 0)
 			(effects
 				(font
@@ -9630,12 +9630,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3be7f7b-01f8-5f25-9b85-219d09eaf9e3")
+			(uuid "e6e4f336-39db-5fe1-85fd-101166bc8682")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR170")
+					(reference "#PWR173")
 					(unit 1)
 				)
 			)
@@ -9650,7 +9650,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4cf59d8a-cf09-56f0-958b-d567fc2c52c7")
-		(property "Reference" "#PWR171"
+		(property "Reference" "#PWR174"
 			(at 241.3 156.21 0)
 			(effects
 				(font
@@ -9695,12 +9695,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d1a78191-05ba-5fc0-ad5c-17109ba6d21a")
+			(uuid "d9f0ff38-d10e-5011-be99-b778c47575db")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR171")
+					(reference "#PWR174")
 					(unit 1)
 				)
 			)
@@ -9715,7 +9715,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5e8f0357-bc87-5200-89fc-866171657965")
-		(property "Reference" "#PWR172"
+		(property "Reference" "#PWR175"
 			(at 261.62 130.81 0)
 			(effects
 				(font
@@ -9760,12 +9760,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "72d9dd06-01cd-5d0d-9c26-aeee9ccdbfcf")
+			(uuid "91005147-c624-50ea-bef8-a41fcf613a22")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR172")
+					(reference "#PWR175")
 					(unit 1)
 				)
 			)
@@ -9780,7 +9780,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "729006ba-7f54-5a9f-ad32-fe7c21af0a49")
-		(property "Reference" "#PWR173"
+		(property "Reference" "#PWR176"
 			(at 104.14 173.99 0)
 			(effects
 				(font
@@ -9825,12 +9825,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e4f336-39db-5fe1-85fd-101166bc8682")
+			(uuid "dd7b824f-4457-5461-9881-73ef8d94a2c9")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR173")
+					(reference "#PWR176")
 					(unit 1)
 				)
 			)
@@ -9845,7 +9845,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d5f676a1-c16c-5ce1-bdb3-fa55ec4dd0fa")
-		(property "Reference" "#PWR174"
+		(property "Reference" "#PWR177"
 			(at 279.4 171.45 0)
 			(effects
 				(font
@@ -9890,12 +9890,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9f0ff38-d10e-5011-be99-b778c47575db")
+			(uuid "bbfd2dd3-2170-5731-870b-e8d2a2e6daf5")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR174")
+					(reference "#PWR177")
 					(unit 1)
 				)
 			)
@@ -9910,7 +9910,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d9cb182f-c05e-5d14-b855-89957df9dc1d")
-		(property "Reference" "#PWR175"
+		(property "Reference" "#PWR178"
 			(at 292.1 196.85 0)
 			(effects
 				(font
@@ -9955,12 +9955,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "91005147-c624-50ea-bef8-a41fcf613a22")
+			(uuid "a52c89c3-4453-5d42-8e4c-ef305ddaeb40")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR175")
+					(reference "#PWR178")
 					(unit 1)
 				)
 			)
@@ -9975,7 +9975,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5f81b996-7ff9-5695-b33d-76a41de94e7b")
-		(property "Reference" "#PWR176"
+		(property "Reference" "#PWR179"
 			(at 317.5 196.85 0)
 			(effects
 				(font
@@ -10020,12 +10020,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd7b824f-4457-5461-9881-73ef8d94a2c9")
+			(uuid "062fad68-48a3-5851-84d1-a7c280af7e07")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR176")
+					(reference "#PWR179")
 					(unit 1)
 				)
 			)
@@ -10040,7 +10040,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "dd73bbb6-5531-5447-92eb-707c4d670e24")
-		(property "Reference" "#PWR177"
+		(property "Reference" "#PWR180"
 			(at 330.2 196.85 0)
 			(effects
 				(font
@@ -10085,12 +10085,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bbfd2dd3-2170-5731-870b-e8d2a2e6daf5")
+			(uuid "0f069aef-5fc6-5782-9965-f11022629dc5")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR177")
+					(reference "#PWR180")
 					(unit 1)
 				)
 			)
@@ -10105,7 +10105,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "3c852c7a-13bd-50f4-887f-9baddd6e9ac7")
-		(property "Reference" "#PWR178"
+		(property "Reference" "#PWR181"
 			(at 340.36 207.01 0)
 			(effects
 				(font
@@ -10150,12 +10150,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a52c89c3-4453-5d42-8e4c-ef305ddaeb40")
+			(uuid "0a04df2a-c0f8-53ca-afbe-72dad7f8435a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR178")
+					(reference "#PWR181")
 					(unit 1)
 				)
 			)
@@ -10170,7 +10170,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "22b37d2e-ff57-562f-aae5-447dec637788")
-		(property "Reference" "#PWR179"
+		(property "Reference" "#PWR182"
 			(at 360.68 219.71 0)
 			(effects
 				(font
@@ -10215,12 +10215,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "062fad68-48a3-5851-84d1-a7c280af7e07")
+			(uuid "e35d6acf-5be0-5bbb-8d70-76192d52443a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR179")
+					(reference "#PWR182")
 					(unit 1)
 				)
 			)
@@ -10235,7 +10235,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "1071e800-1aab-5f9c-be51-88770396bc6a")
-		(property "Reference" "#PWR180"
+		(property "Reference" "#PWR183"
 			(at 375.92 219.71 0)
 			(effects
 				(font
@@ -10280,12 +10280,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f069aef-5fc6-5782-9965-f11022629dc5")
+			(uuid "129fee9b-1762-5968-bf19-58e74d376434")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR180")
+					(reference "#PWR183")
 					(unit 1)
 				)
 			)
@@ -10300,7 +10300,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b5d227f1-73bc-51a5-8618-58d4c227e628")
-		(property "Reference" "#PWR181"
+		(property "Reference" "#PWR184"
 			(at 396.24 194.31 0)
 			(effects
 				(font
@@ -10345,12 +10345,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a04df2a-c0f8-53ca-afbe-72dad7f8435a")
+			(uuid "43a53d93-145d-5c13-8845-3f1600496ad5")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR181")
+					(reference "#PWR184")
 					(unit 1)
 				)
 			)
@@ -10365,7 +10365,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e8f85fc5-63d2-5932-9f93-1edd40f0ab80")
-		(property "Reference" "#PWR182"
+		(property "Reference" "#PWR185"
 			(at 424.18 214.63 0)
 			(effects
 				(font
@@ -10410,12 +10410,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e35d6acf-5be0-5bbb-8d70-76192d52443a")
+			(uuid "95ec09e4-138e-5492-b726-b7f7e763b69a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR182")
+					(reference "#PWR185")
 					(unit 1)
 				)
 			)
@@ -10430,7 +10430,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c32232db-c3ed-5b33-a073-cf168f4b10ba")
-		(property "Reference" "#PWR183"
+		(property "Reference" "#PWR186"
 			(at 459.74 229.87 0)
 			(effects
 				(font
@@ -10475,12 +10475,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "129fee9b-1762-5968-bf19-58e74d376434")
+			(uuid "6f979f8a-5ca0-58cf-8238-6f1c4945664e")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR183")
+					(reference "#PWR186")
 					(unit 1)
 				)
 			)
@@ -10495,7 +10495,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "68f67ae6-2afe-56e8-91d5-5a9abc910f65")
-		(property "Reference" "#PWR184"
+		(property "Reference" "#PWR187"
 			(at 469.9 214.63 0)
 			(effects
 				(font
@@ -10540,12 +10540,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "43a53d93-145d-5c13-8845-3f1600496ad5")
+			(uuid "a34a457a-66df-5250-9424-0464d3c7ae67")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR184")
+					(reference "#PWR187")
 					(unit 1)
 				)
 			)
@@ -10560,7 +10560,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "38e8d9bd-5362-597a-a9d1-a8911b9a46d0")
-		(property "Reference" "#PWR185"
+		(property "Reference" "#PWR188"
 			(at 480.06 214.63 0)
 			(effects
 				(font
@@ -10605,12 +10605,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "95ec09e4-138e-5492-b726-b7f7e763b69a")
+			(uuid "ccc8fba0-78a3-5c8f-b7b0-0d24d583be5c")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR185")
+					(reference "#PWR188")
 					(unit 1)
 				)
 			)
@@ -10625,7 +10625,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "877ce302-94c2-5903-843e-6c8a7d2347a5")
-		(property "Reference" "#PWR186"
+		(property "Reference" "#PWR189"
 			(at 500.38 189.23 0)
 			(effects
 				(font
@@ -10670,12 +10670,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f979f8a-5ca0-58cf-8238-6f1c4945664e")
+			(uuid "efe55b09-2912-5c70-b3b4-b33eb550861c")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR186")
+					(reference "#PWR189")
 					(unit 1)
 				)
 			)
@@ -10690,7 +10690,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ef4f6c4a-696c-532f-a0e4-4f4a2e9e023f")
-		(property "Reference" "#PWR187"
+		(property "Reference" "#PWR190"
 			(at 104.14 232.41 0)
 			(effects
 				(font
@@ -10735,12 +10735,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a34a457a-66df-5250-9424-0464d3c7ae67")
+			(uuid "b36456d6-9c89-5efb-a4a3-6d4f6776b317")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR187")
+					(reference "#PWR190")
 					(unit 1)
 				)
 			)
@@ -10755,7 +10755,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "77b93c16-a6ac-54f1-81ac-4f02d5ef25a0")
-		(property "Reference" "#PWR188"
+		(property "Reference" "#PWR191"
 			(at 114.3 255.27 0)
 			(effects
 				(font
@@ -10800,12 +10800,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ccc8fba0-78a3-5c8f-b7b0-0d24d583be5c")
+			(uuid "63d0d0c4-cd95-5ce7-ad7d-5b89920fc590")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR188")
+					(reference "#PWR191")
 					(unit 1)
 				)
 			)
@@ -10820,7 +10820,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "30150555-b25a-5fe5-9eb2-97d147a4227f")
-		(property "Reference" "#PWR189"
+		(property "Reference" "#PWR192"
 			(at 127 255.27 0)
 			(effects
 				(font
@@ -10865,12 +10865,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "efe55b09-2912-5c70-b3b4-b33eb550861c")
+			(uuid "7f6b34e6-01f6-5c30-8940-4fe1e59880be")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR189")
+					(reference "#PWR192")
 					(unit 1)
 				)
 			)
@@ -10885,7 +10885,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8a3ba9f5-5e30-5d4b-bebc-6b4cd2cfcc3c")
-		(property "Reference" "#PWR190"
+		(property "Reference" "#PWR193"
 			(at 139.7 255.27 0)
 			(effects
 				(font
@@ -10930,12 +10930,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b36456d6-9c89-5efb-a4a3-6d4f6776b317")
+			(uuid "c9238f1e-0dcd-5894-9aea-87d11a335cce")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR190")
+					(reference "#PWR193")
 					(unit 1)
 				)
 			)
@@ -10950,7 +10950,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "80f2eda3-1b63-5efc-9cba-96dc7736c124")
-		(property "Reference" "#PWR191"
+		(property "Reference" "#PWR194"
 			(at 152.4 255.27 0)
 			(effects
 				(font
@@ -10995,12 +10995,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "63d0d0c4-cd95-5ce7-ad7d-5b89920fc590")
+			(uuid "43febe36-b533-5c16-8f22-c348d0ffdeb7")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR191")
+					(reference "#PWR194")
 					(unit 1)
 				)
 			)
@@ -11015,7 +11015,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e24fd4b6-b953-54fc-8e23-a8c93b5f77ce")
-		(property "Reference" "#PWR192"
+		(property "Reference" "#PWR195"
 			(at 165.1 255.27 0)
 			(effects
 				(font
@@ -11060,12 +11060,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f6b34e6-01f6-5c30-8940-4fe1e59880be")
+			(uuid "141f6836-d082-54a6-b32c-3da565edd60b")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR192")
+					(reference "#PWR195")
 					(unit 1)
 				)
 			)
@@ -11080,7 +11080,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6505966f-92f1-5a5b-81fd-86f76c1d077e")
-		(property "Reference" "#PWR193"
+		(property "Reference" "#PWR196"
 			(at 177.8 255.27 0)
 			(effects
 				(font
@@ -11125,12 +11125,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9238f1e-0dcd-5894-9aea-87d11a335cce")
+			(uuid "2deeaa6a-e4dd-5287-9aa0-d0f9243ebea2")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR193")
+					(reference "#PWR196")
 					(unit 1)
 				)
 			)
@@ -11145,7 +11145,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "250cccf5-8c5b-59f7-8bf1-20df560dcb11")
-		(property "Reference" "#PWR194"
+		(property "Reference" "#PWR197"
 			(at 190.5 255.27 0)
 			(effects
 				(font
@@ -11190,12 +11190,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "43febe36-b533-5c16-8f22-c348d0ffdeb7")
+			(uuid "fbce7051-ff58-589a-ae93-6b6733e50894")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR194")
+					(reference "#PWR197")
 					(unit 1)
 				)
 			)
@@ -11210,7 +11210,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "9207d186-967f-580a-acb5-6f9b5d009910")
-		(property "Reference" "#PWR195"
+		(property "Reference" "#PWR198"
 			(at 203.2 255.27 0)
 			(effects
 				(font
@@ -11255,12 +11255,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "141f6836-d082-54a6-b32c-3da565edd60b")
+			(uuid "bf85c5cd-ed87-5583-b0cd-af70f7d844bb")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR195")
+					(reference "#PWR198")
 					(unit 1)
 				)
 			)
@@ -11275,7 +11275,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "955cc748-fc0c-550c-9d3b-4edbcc5ad6fe")
-		(property "Reference" "#PWR196"
+		(property "Reference" "#PWR199"
 			(at 215.9 255.27 0)
 			(effects
 				(font
@@ -11320,12 +11320,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2deeaa6a-e4dd-5287-9aa0-d0f9243ebea2")
+			(uuid "650caea1-4808-58d4-baa8-f69534b30c46")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR196")
+					(reference "#PWR199")
 					(unit 1)
 				)
 			)
@@ -11340,7 +11340,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "fc7f606b-1e7c-5cb4-9e2f-54ca091e44c8")
-		(property "Reference" "#PWR197"
+		(property "Reference" "#PWR200"
 			(at 228.6 255.27 0)
 			(effects
 				(font
@@ -11385,12 +11385,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fbce7051-ff58-589a-ae93-6b6733e50894")
+			(uuid "65a07e29-8d0a-5bac-a49e-5813fb6fd21d")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR197")
+					(reference "#PWR200")
 					(unit 1)
 				)
 			)
@@ -11405,7 +11405,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d1d3bd04-e487-5643-a3c9-37323e2718d3")
-		(property "Reference" "#PWR198"
+		(property "Reference" "#PWR201"
 			(at 241.3 255.27 0)
 			(effects
 				(font
@@ -11450,12 +11450,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf85c5cd-ed87-5583-b0cd-af70f7d844bb")
+			(uuid "aa7ce645-6220-5e4d-9476-f65efdd73dc4")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR198")
+					(reference "#PWR201")
 					(unit 1)
 				)
 			)
@@ -11470,7 +11470,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "2d36c171-0a6d-5f50-94c2-517875e264c9")
-		(property "Reference" "#PWR199"
+		(property "Reference" "#PWR202"
 			(at 254 255.27 0)
 			(effects
 				(font
@@ -11515,12 +11515,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "650caea1-4808-58d4-baa8-f69534b30c46")
+			(uuid "6b6c24cc-2772-57c9-8f42-3f26949f55c1")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR199")
+					(reference "#PWR202")
 					(unit 1)
 				)
 			)
@@ -11535,7 +11535,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5803da0a-71a6-5aa0-9d6e-a1199eb12735")
-		(property "Reference" "#PWR200"
+		(property "Reference" "#PWR203"
 			(at 266.7 255.27 0)
 			(effects
 				(font
@@ -11580,12 +11580,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "65a07e29-8d0a-5bac-a49e-5813fb6fd21d")
+			(uuid "ab1ed882-5ecd-533b-adf8-0d73fdd5deea")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR200")
+					(reference "#PWR203")
 					(unit 1)
 				)
 			)
@@ -11600,7 +11600,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "9bebba45-0898-5339-bf5a-676af9c5fa8d")
-		(property "Reference" "#PWR201"
+		(property "Reference" "#PWR204"
 			(at 279.4 255.27 0)
 			(effects
 				(font
@@ -11645,12 +11645,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa7ce645-6220-5e4d-9476-f65efdd73dc4")
+			(uuid "04786b77-b559-5a45-be77-73504eb4287f")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR201")
+					(reference "#PWR204")
 					(unit 1)
 				)
 			)
@@ -11665,7 +11665,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5752e332-27e1-53ac-96be-250cab696752")
-		(property "Reference" "#PWR202"
+		(property "Reference" "#PWR205"
 			(at 292.1 255.27 0)
 			(effects
 				(font
@@ -11710,12 +11710,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b6c24cc-2772-57c9-8f42-3f26949f55c1")
+			(uuid "5e0b2ee8-6d19-5677-ab8f-864360094a5a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR202")
+					(reference "#PWR205")
 					(unit 1)
 				)
 			)
@@ -11730,7 +11730,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "2af61676-6a3a-56fb-99fd-b75b8d4c1c09")
-		(property "Reference" "#PWR203"
+		(property "Reference" "#PWR206"
 			(at 304.8 255.27 0)
 			(effects
 				(font
@@ -11775,12 +11775,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ab1ed882-5ecd-533b-adf8-0d73fdd5deea")
+			(uuid "f52432f7-d541-5880-b6bd-272ba320b5c5")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR203")
+					(reference "#PWR206")
 					(unit 1)
 				)
 			)
@@ -11795,7 +11795,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "3c7361f3-c599-55e6-a80e-d783104d2ab8")
-		(property "Reference" "#PWR204"
+		(property "Reference" "#PWR207"
 			(at 317.5 255.27 0)
 			(effects
 				(font
@@ -11840,12 +11840,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "04786b77-b559-5a45-be77-73504eb4287f")
+			(uuid "bb97f3b0-5f72-5a7c-95bf-0ff88a5c9fd8")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR204")
+					(reference "#PWR207")
 					(unit 1)
 				)
 			)
@@ -11860,7 +11860,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "a225495f-a3f2-5980-8f41-3ee96eaf0234")
-		(property "Reference" "#PWR205"
+		(property "Reference" "#PWR208"
 			(at 330.2 255.27 0)
 			(effects
 				(font
@@ -11905,12 +11905,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5e0b2ee8-6d19-5677-ab8f-864360094a5a")
+			(uuid "53be4497-f93a-5cf8-83a4-922371b22c72")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR205")
+					(reference "#PWR208")
 					(unit 1)
 				)
 			)
@@ -11925,7 +11925,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d616777e-ecd2-5fb3-b57f-3278c2ef859c")
-		(property "Reference" "#PWR206"
+		(property "Reference" "#PWR209"
 			(at 342.9 255.27 0)
 			(effects
 				(font
@@ -11970,12 +11970,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f52432f7-d541-5880-b6bd-272ba320b5c5")
+			(uuid "84b9292b-1849-5858-aff5-6d26e3b8a251")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR206")
+					(reference "#PWR209")
 					(unit 1)
 				)
 			)
@@ -11990,7 +11990,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ccfb2b81-87ee-5544-a34b-85e348c57a1e")
-		(property "Reference" "#PWR207"
+		(property "Reference" "#PWR210"
 			(at 355.6 255.27 0)
 			(effects
 				(font
@@ -12035,12 +12035,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb97f3b0-5f72-5a7c-95bf-0ff88a5c9fd8")
+			(uuid "e9f0a745-5688-5419-b0f1-3c645ba0739c")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR207")
+					(reference "#PWR210")
 					(unit 1)
 				)
 			)
@@ -12055,7 +12055,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b7a8d959-d598-5c08-9894-02c364a4f605")
-		(property "Reference" "#PWR208"
+		(property "Reference" "#PWR211"
 			(at 368.3 255.27 0)
 			(effects
 				(font
@@ -12100,12 +12100,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "53be4497-f93a-5cf8-83a4-922371b22c72")
+			(uuid "34892213-3a22-52a5-9a74-60a529a394a3")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR208")
+					(reference "#PWR211")
 					(unit 1)
 				)
 			)
@@ -12120,7 +12120,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8da3d136-f4b2-52fa-9d0a-00a5b7f16241")
-		(property "Reference" "#PWR209"
+		(property "Reference" "#PWR212"
 			(at 381 255.27 0)
 			(effects
 				(font
@@ -12165,12 +12165,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "84b9292b-1849-5858-aff5-6d26e3b8a251")
+			(uuid "1029bbf4-8606-5e75-9be7-43ddaf4e0ecc")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR209")
+					(reference "#PWR212")
 					(unit 1)
 				)
 			)
@@ -12185,7 +12185,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "acf3c9c7-93ea-5e97-af17-1d2b5cfd7ff9")
-		(property "Reference" "#PWR210"
+		(property "Reference" "#PWR213"
 			(at 104.14 257.81 0)
 			(effects
 				(font
@@ -12230,12 +12230,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e9f0a745-5688-5419-b0f1-3c645ba0739c")
+			(uuid "cb83eaeb-c095-59af-97e2-fed06cc9351a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR210")
+					(reference "#PWR213")
 					(unit 1)
 				)
 			)
@@ -12250,7 +12250,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "a3a92d5d-e17b-54a1-9015-7131993ce211")
-		(property "Reference" "#PWR211"
+		(property "Reference" "#PWR214"
 			(at 114.3 280.67 0)
 			(effects
 				(font
@@ -12295,12 +12295,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "34892213-3a22-52a5-9a74-60a529a394a3")
+			(uuid "e0e0ef3b-f17a-50ab-803f-c56aecd083e8")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR211")
+					(reference "#PWR214")
 					(unit 1)
 				)
 			)
@@ -12315,7 +12315,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6c42825b-3bee-540e-8eb2-bf1906cbdde5")
-		(property "Reference" "#PWR212"
+		(property "Reference" "#PWR215"
 			(at 127 280.67 0)
 			(effects
 				(font
@@ -12360,12 +12360,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1029bbf4-8606-5e75-9be7-43ddaf4e0ecc")
+			(uuid "5fff6661-4fe3-5c70-97f5-629c91c5c8cc")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR212")
+					(reference "#PWR215")
 					(unit 1)
 				)
 			)
@@ -12380,7 +12380,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "cd0caf99-fc0b-5479-a324-380439d8e5ab")
-		(property "Reference" "#PWR213"
+		(property "Reference" "#PWR216"
 			(at 139.7 280.67 0)
 			(effects
 				(font
@@ -12425,12 +12425,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb83eaeb-c095-59af-97e2-fed06cc9351a")
+			(uuid "eeedbf6f-782e-570b-b31c-8bd9225a2500")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR213")
+					(reference "#PWR216")
 					(unit 1)
 				)
 			)
@@ -12445,7 +12445,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "2916107c-b2d9-5a45-a503-6f2f49acfcd7")
-		(property "Reference" "#PWR214"
+		(property "Reference" "#PWR217"
 			(at 152.4 280.67 0)
 			(effects
 				(font
@@ -12490,12 +12490,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0e0ef3b-f17a-50ab-803f-c56aecd083e8")
+			(uuid "daf85f1d-70e1-5de5-bcd3-ab76136ffb2a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR214")
+					(reference "#PWR217")
 					(unit 1)
 				)
 			)
@@ -12510,7 +12510,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5efea18f-084d-5212-8364-090af2dcdeb3")
-		(property "Reference" "#PWR215"
+		(property "Reference" "#PWR218"
 			(at 165.1 280.67 0)
 			(effects
 				(font
@@ -12555,12 +12555,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5fff6661-4fe3-5c70-97f5-629c91c5c8cc")
+			(uuid "d32d5023-bbd1-52ad-8c92-607699ee4eb3")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR215")
+					(reference "#PWR218")
 					(unit 1)
 				)
 			)
@@ -12575,7 +12575,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "54b0fd3a-7110-57ce-b5e6-28b4ed78fe27")
-		(property "Reference" "#PWR216"
+		(property "Reference" "#PWR219"
 			(at 177.8 280.67 0)
 			(effects
 				(font
@@ -12620,12 +12620,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "eeedbf6f-782e-570b-b31c-8bd9225a2500")
+			(uuid "9ece2560-67b2-5795-8b34-ed108b5a3d99")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR216")
+					(reference "#PWR219")
 					(unit 1)
 				)
 			)
@@ -12640,7 +12640,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "27998c4e-2fd1-57be-94e4-d8d966ef6146")
-		(property "Reference" "#PWR217"
+		(property "Reference" "#PWR220"
 			(at 190.5 280.67 0)
 			(effects
 				(font
@@ -12685,12 +12685,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "daf85f1d-70e1-5de5-bcd3-ab76136ffb2a")
+			(uuid "c5063aac-5365-5838-95e7-9d646eb4cf8c")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR217")
+					(reference "#PWR220")
 					(unit 1)
 				)
 			)
@@ -12705,7 +12705,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "459f6674-eb75-5c2e-9408-5b2ff97df962")
-		(property "Reference" "#PWR218"
+		(property "Reference" "#PWR221"
 			(at 203.2 280.67 0)
 			(effects
 				(font
@@ -12750,12 +12750,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d32d5023-bbd1-52ad-8c92-607699ee4eb3")
+			(uuid "3e4ffaee-007c-5d40-9af6-fc53be5b16d7")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR218")
+					(reference "#PWR221")
 					(unit 1)
 				)
 			)
@@ -12770,7 +12770,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "30428995-8111-5dee-a05b-aff29d429059")
-		(property "Reference" "#PWR219"
+		(property "Reference" "#PWR222"
 			(at 215.9 280.67 0)
 			(effects
 				(font
@@ -12815,12 +12815,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ece2560-67b2-5795-8b34-ed108b5a3d99")
+			(uuid "bc58f2e2-f902-5667-a0c1-fd79d7d54640")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR219")
+					(reference "#PWR222")
 					(unit 1)
 				)
 			)
@@ -12835,7 +12835,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c291e2d7-7cac-5654-87a4-45cce5c65084")
-		(property "Reference" "#PWR220"
+		(property "Reference" "#PWR223"
 			(at 228.6 280.67 0)
 			(effects
 				(font
@@ -12880,12 +12880,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5063aac-5365-5838-95e7-9d646eb4cf8c")
+			(uuid "28e54561-2e31-5ed6-b56b-53a82245901a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR220")
+					(reference "#PWR223")
 					(unit 1)
 				)
 			)
@@ -12900,7 +12900,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "a0b36aad-f641-5d25-96f9-a93dd3ccba8b")
-		(property "Reference" "#PWR221"
+		(property "Reference" "#PWR224"
 			(at 241.3 280.67 0)
 			(effects
 				(font
@@ -12945,12 +12945,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e4ffaee-007c-5d40-9af6-fc53be5b16d7")
+			(uuid "64111571-c01e-502d-bb73-28aa711796b4")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR221")
+					(reference "#PWR224")
 					(unit 1)
 				)
 			)
@@ -12965,7 +12965,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8217ce9d-b4b7-5a2f-ae41-5eb98d8b4457")
-		(property "Reference" "#PWR222"
+		(property "Reference" "#PWR225"
 			(at 254 280.67 0)
 			(effects
 				(font
@@ -13010,12 +13010,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bc58f2e2-f902-5667-a0c1-fd79d7d54640")
+			(uuid "21d13334-fd78-57cc-9eb3-7e5fa52adc9e")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR222")
+					(reference "#PWR225")
 					(unit 1)
 				)
 			)
@@ -13030,7 +13030,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "0c923841-e15b-5077-9304-5e5715ed1781")
-		(property "Reference" "#PWR223"
+		(property "Reference" "#PWR226"
 			(at 266.7 280.67 0)
 			(effects
 				(font
@@ -13075,12 +13075,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "28e54561-2e31-5ed6-b56b-53a82245901a")
+			(uuid "3a255a65-3eac-5013-aab8-8654ada38925")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR223")
+					(reference "#PWR226")
 					(unit 1)
 				)
 			)
@@ -13095,7 +13095,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e9d56265-401b-5159-9b46-503ee826561f")
-		(property "Reference" "#PWR224"
+		(property "Reference" "#PWR227"
 			(at 279.4 280.67 0)
 			(effects
 				(font
@@ -13140,12 +13140,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "64111571-c01e-502d-bb73-28aa711796b4")
+			(uuid "ed961a7d-adeb-53f2-ab40-bc5ea9e7f45b")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR224")
+					(reference "#PWR227")
 					(unit 1)
 				)
 			)
@@ -13160,7 +13160,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "888cdfec-2542-57ae-9946-3b1bc533fd92")
-		(property "Reference" "#PWR225"
+		(property "Reference" "#PWR228"
 			(at 292.1 280.67 0)
 			(effects
 				(font
@@ -13205,12 +13205,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "21d13334-fd78-57cc-9eb3-7e5fa52adc9e")
+			(uuid "083007ca-6db7-5c22-b4b1-83cf53fecd3c")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR225")
+					(reference "#PWR228")
 					(unit 1)
 				)
 			)
@@ -13225,7 +13225,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e1d9e922-c8d5-58c1-b919-abb4584b12eb")
-		(property "Reference" "#PWR226"
+		(property "Reference" "#PWR229"
 			(at 304.8 280.67 0)
 			(effects
 				(font
@@ -13270,12 +13270,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3a255a65-3eac-5013-aab8-8654ada38925")
+			(uuid "245236d9-f08c-5935-aa00-f9e8bfc4baa8")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR226")
+					(reference "#PWR229")
 					(unit 1)
 				)
 			)
@@ -13290,7 +13290,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b2497aa0-7363-50b0-a648-3417073137c8")
-		(property "Reference" "#PWR227"
+		(property "Reference" "#PWR230"
 			(at 317.5 280.67 0)
 			(effects
 				(font
@@ -13335,12 +13335,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ed961a7d-adeb-53f2-ab40-bc5ea9e7f45b")
+			(uuid "2899b175-2b59-558a-99c3-ae6d450c2965")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR227")
+					(reference "#PWR230")
 					(unit 1)
 				)
 			)
@@ -13355,7 +13355,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "05035243-2ff2-5401-b5a7-db9b64d0308b")
-		(property "Reference" "#PWR228"
+		(property "Reference" "#PWR231"
 			(at 330.2 280.67 0)
 			(effects
 				(font
@@ -13400,12 +13400,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "083007ca-6db7-5c22-b4b1-83cf53fecd3c")
+			(uuid "077cdbfe-30d3-5289-a9f7-72934ebda189")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR228")
+					(reference "#PWR231")
 					(unit 1)
 				)
 			)
@@ -13420,7 +13420,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b84a3e1d-92cf-59e6-b4ea-0c298d003e0b")
-		(property "Reference" "#PWR229"
+		(property "Reference" "#PWR232"
 			(at 342.9 280.67 0)
 			(effects
 				(font
@@ -13465,12 +13465,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "245236d9-f08c-5935-aa00-f9e8bfc4baa8")
+			(uuid "8fa40dbf-6aba-511d-94b0-8a1b876eeaec")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR229")
+					(reference "#PWR232")
 					(unit 1)
 				)
 			)
@@ -13485,7 +13485,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "7fb7f501-d394-58e4-aab4-82be3d5a505a")
-		(property "Reference" "#PWR230"
+		(property "Reference" "#PWR233"
 			(at 355.6 280.67 0)
 			(effects
 				(font
@@ -13530,12 +13530,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2899b175-2b59-558a-99c3-ae6d450c2965")
+			(uuid "f625c2dc-5b1e-5b6f-bb4d-8441f4f6cf5e")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR230")
+					(reference "#PWR233")
 					(unit 1)
 				)
 			)
@@ -13550,7 +13550,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "7669d551-6ee9-504a-85d4-4b0e8f1c7e86")
-		(property "Reference" "#PWR231"
+		(property "Reference" "#PWR234"
 			(at 368.3 280.67 0)
 			(effects
 				(font
@@ -13595,12 +13595,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "077cdbfe-30d3-5289-a9f7-72934ebda189")
+			(uuid "ef1520d9-0654-5481-ac7c-01e5d456d99b")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR231")
+					(reference "#PWR234")
 					(unit 1)
 				)
 			)
@@ -13615,7 +13615,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6c2c07eb-86a0-53dd-980f-04836dbf7295")
-		(property "Reference" "#PWR232"
+		(property "Reference" "#PWR235"
 			(at 104.14 316.23 0)
 			(effects
 				(font
@@ -13660,12 +13660,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8fa40dbf-6aba-511d-94b0-8a1b876eeaec")
+			(uuid "7d2d2e75-411c-58e8-88cd-85c033804b6f")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR232")
+					(reference "#PWR235")
 					(unit 1)
 				)
 			)
@@ -13680,7 +13680,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "3b248c56-2b84-51b5-b4ed-e67359c4769d")
-		(property "Reference" "#PWR233"
+		(property "Reference" "#PWR236"
 			(at 129.54 303.53 0)
 			(effects
 				(font
@@ -13725,12 +13725,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f625c2dc-5b1e-5b6f-bb4d-8441f4f6cf5e")
+			(uuid "7fad1553-d9f0-5b8e-abf9-e627df306cf4")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR233")
+					(reference "#PWR236")
 					(unit 1)
 				)
 			)
@@ -13745,7 +13745,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d237381f-bd9b-532f-87f6-f9d926099a11")
-		(property "Reference" "#PWR234"
+		(property "Reference" "#PWR237"
 			(at 154.94 303.53 0)
 			(effects
 				(font
@@ -13790,12 +13790,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef1520d9-0654-5481-ac7c-01e5d456d99b")
+			(uuid "d67195eb-9ee6-5347-a5bf-35e1d6fe8f9a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR234")
+					(reference "#PWR237")
 					(unit 1)
 				)
 			)
@@ -13810,7 +13810,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ac819425-f143-5725-a674-40de39c7faf3")
-		(property "Reference" "#PWR235"
+		(property "Reference" "#PWR238"
 			(at 180.34 303.53 0)
 			(effects
 				(font
@@ -13855,12 +13855,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7d2d2e75-411c-58e8-88cd-85c033804b6f")
+			(uuid "db6d378d-f290-5d3c-b933-5d0d83d75abe")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR235")
+					(reference "#PWR238")
 					(unit 1)
 				)
 			)
@@ -13875,7 +13875,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "79dbb1c6-d435-5597-8f42-6396dda78b14")
-		(property "Reference" "#PWR236"
+		(property "Reference" "#PWR239"
 			(at 205.74 303.53 0)
 			(effects
 				(font
@@ -13920,12 +13920,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7fad1553-d9f0-5b8e-abf9-e627df306cf4")
+			(uuid "f2f0a9b9-8f27-58a6-be77-1372c3aa16ca")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR236")
+					(reference "#PWR239")
 					(unit 1)
 				)
 			)
@@ -13940,7 +13940,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "97c5148a-db8e-5822-9025-9eafbb875c44")
-		(property "Reference" "#PWR237"
+		(property "Reference" "#PWR240"
 			(at 231.14 303.53 0)
 			(effects
 				(font
@@ -13985,12 +13985,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d67195eb-9ee6-5347-a5bf-35e1d6fe8f9a")
+			(uuid "38dd3da2-8a1a-5738-bc12-838f999a9e25")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/8630b4d4-701f-5132-a392-f412f4830533"
-					(reference "#PWR237")
+					(reference "#PWR240")
 					(unit 1)
 				)
 			)
@@ -16893,7 +16893,7 @@
 		)
 		(uuid "22fcb034-bfd2-57b7-9451-90dcb46d1624")
 	)
-	(text "Power tree: the Spectrum adapter's 9 V (centre negative) at Don's J4 (VIN_JACK) -> D48 SS34 (a reversed\nadapter blocks) -> +9V (the edge, RS-232's VP) -> U46 TPS54202 (2 A buck in Don's R-78E's place; 0.596 V x\n(1 + R133 100k / R134 13.3k) = 5.08 V) -> +5V (everything of Don's).  FujiNet: +5V OR USB VBUS (F1 1.1 A fuse)\nthrough D49 / D50 SS14 -> +5V_FN -> U90 TLV62569 -> +3V3 (S3, CP2102N, microSD) and U91 AP2112K -> +3V3_RP\n(the RP2354B, the bus buffers).  With the Spectrum off, USB alone runs FujiNet."
+	(text "Power tree: the Spectrum adapter's 9 V (centre negative) at Don's J4 (VIN_JACK) -> D48 SS34 (a reversed\nadapter blocks) -> +9V (the edge) -> U46 TPS54202 (2 A buck in Don's R-78E's place; 0.596 V x\n(1 + R133 100k / R134 13.3k) = 5.08 V) -> +5V (everything of Don's).  FujiNet: +5V OR USB VBUS (F1 1.1 A fuse)\nthrough D49 / D50 SS14 -> +5V_FN -> U90 TLV62569 -> +3V3 (S3, CP2102N, microSD) and U91 AP2112K -> +3V3_RP\n(the RP2354B, the bus buffers).  With the Spectrum off, USB alone runs FujiNet."
 		(exclude_from_sim no)
 		(at 104.14 78.74 0)
 		(effects

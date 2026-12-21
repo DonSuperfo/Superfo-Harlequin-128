@@ -778,6 +778,186 @@
 				)
 			)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016)
+						(xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016)
+						(xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_DIP_x03"
 			(pin_names
 				(offset 0)
@@ -1707,7 +1887,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "fire (released), FujiNet button, +3 (open), card-off pull-ups"
+		(property "Description" "JP_AY (FIRE), FujiNet button, +3 (open), card-off pull-ups"
 			(at 240.03 119.38 90)
 			(effects
 				(font
@@ -1803,7 +1983,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "fire (released), FujiNet button, +3 (open), card-off pull-ups"
+		(property "Description" "JP_AY (FIRE), FujiNet button, +3 (open), card-off pull-ups"
 			(at 240.03 124.46 90)
 			(effects
 				(font
@@ -1899,7 +2079,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "fire (released), FujiNet button, +3 (open), card-off pull-ups"
+		(property "Description" "JP_AY (FIRE), FujiNet button, +3 (open), card-off pull-ups"
 			(at 240.03 129.54 90)
 			(effects
 				(font
@@ -1995,7 +2175,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "fire (released), FujiNet button, +3 (open), card-off pull-ups"
+		(property "Description" "JP_AY (FIRE), FujiNet button, +3 (open), card-off pull-ups"
 			(at 240.03 134.62 90)
 			(effects
 				(font
@@ -2091,7 +2271,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "joystick inputs: held high (released)"
+		(property "Description" "JP_FLASH (RIGHT) and the idle joystick inputs: held high"
 			(at 240.03 139.7 90)
 			(effects
 				(font
@@ -2187,7 +2367,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "joystick inputs: held high (released)"
+		(property "Description" "JP_FLASH (RIGHT) and the idle joystick inputs: held high"
 			(at 240.03 144.78 90)
 			(effects
 				(font
@@ -2283,7 +2463,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "joystick inputs: held high (released)"
+		(property "Description" "JP_FLASH (RIGHT) and the idle joystick inputs: held high"
 			(at 240.03 149.86 90)
 			(effects
 				(font
@@ -2379,7 +2559,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "joystick inputs: held high (released)"
+		(property "Description" "JP_FLASH (RIGHT) and the idle joystick inputs: held high"
 			(at 240.03 154.94 90)
 			(effects
 				(font
@@ -2531,6 +2711,140 @@
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
 					(reference "SW11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 190.5 157.48 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ffd14d3-5046-52ef-a1f7-269095c2645d")
+		(property "Reference" "JP1"
+			(at 190.5 152.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FLASH"
+			(at 190.5 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:SolderJumper_2_Open_1.0x1.5mm"
+			(at 190.5 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "bridge when a flash is fitted in U2: the RP leaves the ROM to it"
+			(at 190.5 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96e44f4e-ba63-5427-87a2-0de4df47830b")
+		)
+		(pin "2"
+			(uuid "40151e09-45e8-55f8-868a-57fa4b7963f3")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 190.5 137.16 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c2dd1c3d-cb1b-5743-855d-bed4adff99dd")
+		(property "Reference" "JP2"
+			(at 190.5 139.954 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AY"
+			(at 190.5 142.494 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:SolderJumper_2_Open_1.0x1.5mm"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "bridge when an AY is fitted in U54: the RP leaves the AY ports and the sound to it"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7a29c580-88e3-5dc6-b8c6-c727a2a70198")
+		)
+		(pin "2"
+			(uuid "c2bf86a9-7f30-549f-87ed-e9e71d0f1ade")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -2728,7 +3042,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b3ea590d-9557-57fa-970d-b493d00b7eb5")
-		(property "Reference" "#PWR112"
+		(property "Reference" "#PWR113"
 			(at 243.84 113.03 90)
 			(effects
 				(font
@@ -2773,12 +3087,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe94fa9e-875c-5eef-a6af-a034fdc55bb9")
+			(uuid "76f2329e-f5f8-507b-baaa-69b16f41fd41")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR112")
+					(reference "#PWR113")
 					(unit 1)
 				)
 			)
@@ -2793,7 +3107,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4b254254-ec3b-5813-800e-5a97452a238a")
-		(property "Reference" "#PWR113"
+		(property "Reference" "#PWR114"
 			(at 243.84 118.11 90)
 			(effects
 				(font
@@ -2838,12 +3152,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "76f2329e-f5f8-507b-baaa-69b16f41fd41")
+			(uuid "d45d11cc-af94-53a4-8e13-70eec15a01df")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR113")
+					(reference "#PWR114")
 					(unit 1)
 				)
 			)
@@ -2858,7 +3172,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "1df01062-707a-5d07-a6b6-3dd71b2a14cd")
-		(property "Reference" "#PWR114"
+		(property "Reference" "#PWR115"
 			(at 243.84 123.19 90)
 			(effects
 				(font
@@ -2903,12 +3217,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d45d11cc-af94-53a4-8e13-70eec15a01df")
+			(uuid "fdaac725-9efc-5792-8c7c-5e6f5497c0f8")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR114")
+					(reference "#PWR115")
 					(unit 1)
 				)
 			)
@@ -2923,7 +3237,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c16ab150-bd71-5478-845a-a5f777875746")
-		(property "Reference" "#PWR115"
+		(property "Reference" "#PWR116"
 			(at 243.84 128.27 90)
 			(effects
 				(font
@@ -2968,12 +3282,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fdaac725-9efc-5792-8c7c-5e6f5497c0f8")
+			(uuid "130cf35b-dd80-562b-bbbd-44458c38a90a")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR115")
+					(reference "#PWR116")
 					(unit 1)
 				)
 			)
@@ -2988,7 +3302,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e7144565-ec0a-5d24-8a08-28bf4ea51717")
-		(property "Reference" "#PWR116"
+		(property "Reference" "#PWR117"
 			(at 243.84 133.35 90)
 			(effects
 				(font
@@ -3033,12 +3347,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "130cf35b-dd80-562b-bbbd-44458c38a90a")
+			(uuid "ef83e23d-a5a5-5737-a613-befb08f0f762")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR116")
+					(reference "#PWR117")
 					(unit 1)
 				)
 			)
@@ -3053,7 +3367,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4ce7b3c3-036a-5c0e-b2b2-c878f46b6bb9")
-		(property "Reference" "#PWR117"
+		(property "Reference" "#PWR118"
 			(at 243.84 138.43 90)
 			(effects
 				(font
@@ -3098,12 +3412,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef83e23d-a5a5-5737-a613-befb08f0f762")
+			(uuid "041a05d5-b8f5-5172-a7a1-2c80b1b778bd")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR117")
+					(reference "#PWR118")
 					(unit 1)
 				)
 			)
@@ -3118,7 +3432,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "3d34c726-fdad-559d-b3e7-82e6ab886324")
-		(property "Reference" "#PWR118"
+		(property "Reference" "#PWR119"
 			(at 243.84 143.51 90)
 			(effects
 				(font
@@ -3163,12 +3477,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "041a05d5-b8f5-5172-a7a1-2c80b1b778bd")
+			(uuid "aa91df34-493c-5342-99e0-eb6d2a3afe17")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR118")
+					(reference "#PWR119")
 					(unit 1)
 				)
 			)
@@ -3183,7 +3497,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4e1feb59-b40c-5214-9157-817fc7d6e73d")
-		(property "Reference" "#PWR119"
+		(property "Reference" "#PWR120"
 			(at 243.84 148.59 90)
 			(effects
 				(font
@@ -3228,12 +3542,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa91df34-493c-5342-99e0-eb6d2a3afe17")
+			(uuid "8c1c395f-a539-5e85-8113-f14280e776da")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR119")
+					(reference "#PWR120")
 					(unit 1)
 				)
 			)
@@ -3248,7 +3562,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "0a9f8f07-3f0c-5d4a-b427-b46e1cf5065f")
-		(property "Reference" "#PWR120"
+		(property "Reference" "#PWR121"
 			(at 289.56 123.19 0)
 			(effects
 				(font
@@ -3293,12 +3607,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c1c395f-a539-5e85-8113-f14280e776da")
+			(uuid "970fe6fb-948e-5561-806a-b394e0dc0d66")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR120")
+					(reference "#PWR121")
 					(unit 1)
 				)
 			)
@@ -3313,7 +3627,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ad0f8734-94d6-57c7-a253-f05cd70f5a6d")
-		(property "Reference" "#PWR121"
+		(property "Reference" "#PWR122"
 			(at 180.34 128.27 90)
 			(effects
 				(font
@@ -3358,12 +3672,142 @@
 			)
 		)
 		(pin "1"
-			(uuid "970fe6fb-948e-5561-806a-b394e0dc0d66")
+			(uuid "3fa0767e-e565-5042-93cb-66950afd0e27")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR121")
+					(reference "#PWR122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 157.48 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a6ab7adb-1eff-588a-86f5-4ae19a56f9c2")
+		(property "Reference" "#PWR123"
+			(at 185.42 163.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.4055 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "666f8a36-c2a4-5f0d-9c38-1b38f3f2ddbd")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
+					(reference "#PWR123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 137.16 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "890e5afd-9092-5756-a22b-d8514d9fb7d1")
+		(property "Reference" "#PWR124"
+			(at 185.42 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.4055 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0692828b-b21f-5005-b431-69cace96fc10")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
+					(reference "#PWR124")
 					(unit 1)
 				)
 			)
@@ -3378,7 +3822,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "269bac0c-3d24-5d8c-9270-9a21855718c8")
-		(property "Reference" "#PWR122"
+		(property "Reference" "#PWR125"
 			(at 185.42 138.43 90)
 			(effects
 				(font
@@ -3423,12 +3867,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3fa0767e-e565-5042-93cb-66950afd0e27")
+			(uuid "987ae62d-1529-5932-afe9-7db9083f151e")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR122")
+					(reference "#PWR125")
 					(unit 1)
 				)
 			)
@@ -3443,7 +3887,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6de1de7a-f2eb-5738-8060-df460604a6a2")
-		(property "Reference" "#PWR123"
+		(property "Reference" "#PWR126"
 			(at 307.34 113.03 0)
 			(effects
 				(font
@@ -3488,12 +3932,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "666f8a36-c2a4-5f0d-9c38-1b38f3f2ddbd")
+			(uuid "5c027d83-1b4b-5d7f-a719-c8be8d52abbf")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR123")
+					(reference "#PWR126")
 					(unit 1)
 				)
 			)
@@ -3508,7 +3952,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ee5eab53-1cda-57b8-8b3a-0f897a109e51")
-		(property "Reference" "#PWR124"
+		(property "Reference" "#PWR127"
 			(at 297.18 92.71 0)
 			(effects
 				(font
@@ -3553,12 +3997,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0692828b-b21f-5005-b431-69cace96fc10")
+			(uuid "7114f626-5031-5820-8e2b-30fc90612daa")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR124")
+					(reference "#PWR127")
 					(unit 1)
 				)
 			)
@@ -3573,7 +4017,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "eff6df70-d3dc-5c10-a8b7-eeda523995b2")
-		(property "Reference" "#PWR125"
+		(property "Reference" "#PWR128"
 			(at 289.56 97.79 0)
 			(effects
 				(font
@@ -3618,12 +4062,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "987ae62d-1529-5932-afe9-7db9083f151e")
+			(uuid "0644d212-61a4-5fa0-a694-c2dbf49bef38")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR125")
+					(reference "#PWR128")
 					(unit 1)
 				)
 			)
@@ -3638,7 +4082,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "aa035571-e669-5e67-82b3-5050ee3d32aa")
-		(property "Reference" "#PWR126"
+		(property "Reference" "#PWR129"
 			(at 302.26 173.99 0)
 			(effects
 				(font
@@ -3683,12 +4127,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c027d83-1b4b-5d7f-a719-c8be8d52abbf")
+			(uuid "969f7a54-5829-51e6-aba2-6663fdc99565")
 		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/bf6a309d-60be-5ca2-add5-37681526557f"
-					(reference "#PWR126")
+					(reference "#PWR129")
 					(unit 1)
 				)
 			)
@@ -3748,17 +4192,6 @@
 			(type default)
 		)
 		(uuid "043a2198-e9e4-5bc8-8699-852366eb00d8")
-	)
-	(wire
-		(pts
-			(xy 236.22 137.16)
-			(xy 292.1 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe51670-6167-5ea0-993f-6144c624a6db")
 	)
 	(wire
 		(pts
@@ -3839,17 +4272,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 157.48)
-			(xy 292.1 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63f66147-0912-5bf6-9eb0-1a25192bf989")
-	)
-	(wire
-		(pts
 			(xy 292.1 116.84)
 			(xy 289.56 116.84)
 		)
@@ -3869,6 +4291,28 @@
 			(type default)
 		)
 		(uuid "db08466d-6938-5344-bd81-352c81f43ad6")
+	)
+	(wire
+		(pts
+			(xy 195.58 157.48)
+			(xy 292.1 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2370ac6f-d0f8-5e2f-9013-6bb1893fe6c3")
+	)
+	(wire
+		(pts
+			(xy 195.58 137.16)
+			(xy 292.1 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa1b98cb-fd2e-5505-9e46-ca18e6531323")
 	)
 	(wire
 		(pts
@@ -4037,6 +4481,18 @@
 		(uuid "0806aa4c-8d74-5ff8-89e6-cf1fc24deb43")
 	)
 	(junction
+		(at 236.22 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16c5f7ab-22d9-58db-bb56-b0507d4a289b")
+	)
+	(junction
+		(at 236.22 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "145f7476-3b6a-55c4-a8b4-a348d554230b")
+	)
+	(junction
 		(at 297.18 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4072,16 +4528,6 @@
 		)
 		(uuid "65f575a5-44fc-5f41-99f9-edac344d51be")
 	)
-	(label "SR_FIRE"
-		(at 237.49 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "14d12ac2-55d1-5ba2-a9b4-39a645da0195")
-	)
 	(label "SR_UP"
 		(at 237.49 142.24 0)
 		(effects
@@ -4112,16 +4558,6 @@
 		)
 		(uuid "6d9f43b7-d76b-5f19-926b-849830cd1b32")
 	)
-	(label "SR_RIGHT"
-		(at 237.49 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bcbe07fd-c4a0-511c-b6ff-620f02491c90")
-	)
 	(label "SR_DIP_OFF"
 		(at 196.85 121.92 0)
 		(effects
@@ -4131,6 +4567,26 @@
 			(justify left bottom)
 		)
 		(uuid "1c74f65f-83ad-5651-bf5c-913a278319c4")
+	)
+	(label "SR_RIGHT"
+		(at 196.85 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40c28fdf-4c78-5b19-bb49-5adae727cb14")
+	)
+	(label "SR_FIRE"
+		(at 196.85 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9761e5c-8dc9-54b7-97b8-4cf4e1d3a6c8")
 	)
 	(label "SR_NMI"
 		(at 196.85 132.08 0)
@@ -4208,7 +4664,7 @@
 		)
 		(uuid "4b887e0e-c5a0-557f-8799-cc908cb66cc8")
 	)
-	(text "The 74LVC165 (GP39-41, polled every 1 ms) as the card's: H (the first bit out) = RIGHT, then LEFT, DOWN, UP,\nFIRE, the FujiNet button, DIP +3, card-off, all low when pressed / closed; SER, the ninth bit, is the card's\nKempston-off DIP.  Here the joystick inputs and +3 idle high (no FujiNet joystick: the Harlequin's Kempston is\nits own, U57 / J9) and SER is tied low (Kempston off): the card's firmware runs unchanged."
+	(text "The 74LVC165 (GP39-41, polled every 1 ms) as the card's: H (the first bit out) = RIGHT, then LEFT, DOWN, UP,\nFIRE, the FujiNet button, DIP +3, card-off, all low when pressed / closed; SER, the ninth bit, is the card's\nKempston-off DIP.  Here the joystick inputs and +3 idle high (no FujiNet joystick: the Harlequin's Kempston is\nits own, U57 / J9) and SER is tied low (Kempston off).  This board's firmware reads RIGHT as JP_FLASH and FIRE\nas JP_AY: bridged, a flash is in U2 / an AY in U54, and the RP leaves the ROM / the AY to it."
 		(exclude_from_sim no)
 		(at 104.14 187.96 0)
 		(effects

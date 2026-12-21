@@ -56,6 +56,7 @@ RENAME = {'VCC': '+5V', 'GND': 'GND', '+9V': '+9V',
 RENAME.update({'NetSW3_2': 'SW3_2', 'NetDN1_1': 'DN1_COM', 'NetSW3_5': 'SW3_5', 'NetSW4_5': 'SW4_5',
                'NetSW4_6': 'SW4_6', 'NetSW4_11': 'SW4_11'})      # labels hq_sheet.py adds for the links
 RENAME.update({'A%d' % idx: 'ZX_A%d' % idx for idx in range(16)})
+RENAME.update({'NetC37_1': 'AY_MIX_R', 'NetC38_1': 'AY_MIX_L'})   # his ACB mix nodes: the RP's AY joins them
 RENAME.update({'D%d' % idx: 'ZX_D%d' % idx for idx in range(8)})
 
 
@@ -76,6 +77,13 @@ CHANGES = {
         'J19': 'three +5V pins, "not use" on his BOM', 'J20': 'three GND pins, "not use" on his BOM',
         'U46': 'RECOM R-78E5.0-1.0 module: a TPS54202 buck (U46) on the same nets',
         'DN1': '5 x 1N4148 network: five 1N4148WS (common anode NetDN1_1)',
+        # RS-232 and the ESP-01 header hang on the AY's port A; the RP plays the AY now and has no pins to spare for
+        # that port, and FujiNet does the network and the printing (user, 2026-12-21)
+        'U32': 'MAX3232: RS-232 dropped', 'J15': 'RJ12 RS-232 socket: dropped', 'J12': 'ESP-01 header: dropped',
+        'R47': 'ESP-01 series (AY port A): dropped', 'R12': 'ESP-01 series (AY port A): dropped',
+        'C41': 'MAX3232 pump: dropped', 'C42': 'MAX3232 pump: dropped', 'C43': 'MAX3232 pump: dropped',
+        'C44': 'MAX3232 pump: dropped', 'C15': 'MAX3232 decoupling: dropped',
+        'R8': 'RS-232 VP feed (+9V): dropped', 'D5': 'RS-232 VP clamp: dropped',
     },
     # (ref, Don's pin) -> our net
     'pins': {
@@ -86,6 +94,10 @@ CHANGES = {
         ('J4', '2'): 'VIN_JACK',         # +9V: the jack feeds the reverse-polarity diode
         ('J4', '3'): 'VIN_JACK',
         ('U3', '2'): 'GND',              # UM61512 (64K, pin 2 NC) -> AS6C1008: its A16 held low
+        ('U54', '14'): NO_CONNECT,       # the AY's port A (IOA7, IOA6, IOA3, IOA2): RS-232 and ESP-01 dropped
+        ('U54', '15'): NO_CONNECT,
+        ('U54', '18'): NO_CONNECT,
+        ('U54', '19'): NO_CONNECT,
     },
     # factory-default links: Don's PCB shorts these switch pads with traces the builder cuts to fit SW3 / SW4
     # (SW3_SW4.pdf; his render shows 2-3 and 5-6 on SW3, the lower throw of each pole on SW4).  Here they are 0R
@@ -131,7 +143,8 @@ CH2G17 = [(1, 6), (3, 4)]
 CH2G07 = [(1, 6), (3, 4)]                    # 74LVC2G07: 1A 1 -> 1Y 6, 2A 3 -> 2Y 4
 STROBES = [('ZX_MREQ_N', 'RP_MREQ_N'), ('ZX_IORQ_N', 'RP_IORQ_N'), ('ZX_RD_N', 'RP_RD_N'),
            ('ZX_WR_N', 'RP_WR_N'), ('ZX_CLK', 'RP_CLK'), ('ZX_INT_N', 'RP_INT_N'),
-           ('ZX_M1_N', 'RP_M1_N'), ('ZX_RESET_N', 'RP_RESET_N'), ('ZX_5V_SNS', 'RP_PWROK')]
+           ('ZX_M1_N', 'RP_M1_N'), ('ZX_RESET_N', 'RP_RESET_N'), ('ZX_5V_SNS', 'RP_PWROK'),
+           ('ZX_ROMCS_N', 'ROMCS_SNS')]              # /ROMCS read back: the RP serves the ROM only while it is low
 STROBE_PKGS = [('U_ST%d' % (kdx + 1), STROBES[2 * kdx:2 * kdx + 2]) for kdx in range(5)]
 rp_of = lambda num: 'RP_' + num[3:]          # ZX_A0 -> RP_A0
 ds_of = lambda num: 'ZX_DS' + num[4:]        # ZX_D0 -> ZX_DS0
@@ -140,13 +153,16 @@ RP_LINES = ([('RP_A%d' % idx2, idx2) for idx2 in range(16)] + [('RP_D%d' % idx2,
             [('RP_MREQ_N', 24), ('RP_IORQ_N', 25), ('RP_RD_N', 26), ('RP_WR_N', 27), ('RP_M1_N', 28),
              ('DRIVE', 29), ('ROMCS_EN', 30), ('A15_DENY', 31), ('RP_CLK', 33),
              ('RP_INT_N', 34), ('RP_RESET_N', 35), ('RESET_PULL', 36), ('NMI_PULL', 37), ('EAR_OUT', 38),
-             ('SR_LOAD', 39), ('SR_CLK', 40), ('SR_DATA', 41), ('RP_PWROK', 42)])
+             ('SR_LOAD', 39), ('SR_CLK', 40), ('SR_DATA', 41), ('RP_PWROK', 42),
+             ('ROMCS_SENSE', 32), ('PWM_R', 44), ('PWM_L', 45)])
 RP_GPIO_NET = {gitem: NO_CONNECT for gitem in RP_GPIO_PIN}
 RP_GPIO_NET.update({gitem: num for num, gitem in RP_LINES})
-RP_GPIO_NET.update({44: 'DBG_TX', 45: 'DBG_RX', 47: 'RP_LED'})
-# GPIO32 is the card's ROM2OE_EN: a +2A/+3's second ROM enable on the edge.  The Harlequin has one ROM chip whose /CE
-# is /ROMCS in every ROM set, so GPIO32 has no net here (the firmware may still drive it: nothing listens)
-assert RP_GPIO_NET[32] is NO_CONNECT
+RP_GPIO_NET.update({47: 'RP_LED'})
+# GPIO32 is the card's ROM2OE_EN (an output); here it reads /ROMCS back through a 2G17 channel and 1k (the card's
+# image driving it would only fight the 1k): Don's decoder pulls /ROMCS low for a ROM read after /MREQ, and an
+# interface on the edge holds it high to page its own ROM in.  GPIO44 / GPIO45, one PWM slice: the AY's PWM, right
+# and left, in the card's debug-UART place (unused by its firmware; GPIO43 / 46 have no escape in the RP's fan-out)
+assert RP_GPIO_NET[32] == 'ROMCS_SENSE'
 GPIO_OF = {num: gitem for num, gitem in RP_LINES}
 RP_UNIT_GPIOS = {1: list(range(16)), 2: list(range(16, 24)) + [29], 3: [24, 25, 26, 27, 28],
                  4: [30, 31, 32, 33, 34, 35, 36, 37, 42]}
@@ -369,24 +385,26 @@ for _sheet_name, _ics in (
         ('ula-video', 'U5 U6 U7 U8 U24 U31 U33 U34 U35 U36 U38 U40 U41 U42 U43 U44'),
         ('video', 'U30 U48 Y2 Y3'),
         ('audio', 'U49 U54'),
-        ('io', 'U32 U57')):
+        ('io', 'U57')):
     for _ref in _ics.split():
         SHEET_OF_IC[_ref] = _sheet_name
 OTHER_IC = {  # ref -> (lib_id, value, footprint, mpn, lcsc, fit, description)
     'U1': ('CPU:Z84C00xxP', 'Z80', DIP(40), 'Z84C0008PEG', '', 'builder',
            'Z80 CPU, 3.5 MHz (any Z84C00 or NMOS Z80); socketed'),
-    'U2': ('Memory_Flash:SST39SF040', 'SST39SF040', DIP(32), 'SST39SF040-70-4C-PHE', '', 'builder',
-           'ROM: 512K flash, eight 64K sets chosen by SW2 (Don Superfo\'s superfo_128_29F040.bin); socketed'),
+    'U2': ('Memory_Flash:SST39SF040', 'SST39SF040', DIP(32), 'SST39SF040-70-4C-PHE', '', 'dnp',
+           'option, not fitted: the RP2354B serves the ROM.  Fit a 512K flash (eight 64K sets by SW2, Don Superfo\'s '
+           'superfo_128_29F040.bin) in a socket and bridge JP_FLASH to use it'),
     'U3': ('Memory_RAM:AS6C1008-xxP', 'AS6C1008', DIP(32), 'AS6C1008-55PCN', '', 'builder',
            'RAM 0x8000-0xFFFF and the 128K pages (was a UM61512, 64K: A16 held low); socketed'),
     'U8': ('Memory_RAM:AS6C1008-xxP', 'AS6C1008', DIP(32), 'AS6C1008-55PCN', '', 'builder',
            'video RAM: 0x4000-0x7FFF and the shadow screen (was HM628128); socketed'),
-    'U32': ('Interface_UART:MAX3232', 'MAX3232', SO16, 'MAX3232EIDR', 'C193666', 'jlc', 'RS-232 on J15 (AY port bits)'),
     'U48': (LIB + ':AD724', 'AD724JR', FOOTPRINT('SOIC-16W_7.5x10.3mm_P1.27mm'), 'AD724JRZ', '', 'builder',
             'RGB to PAL / NTSC encoder (no JLC stock: builder)'),
     'U49': ('Comparator:LM311', 'LM311', FOOTPRINT('SOIC-8_3.9x4.9mm_P1.27mm'), 'LM311DR', 'C12597', 'jlc',
             'EAR comparator (open collector; was DIP-8)'),
-    'U54': (LIB + ':AY-3-8910', 'AY-3-8910', DIP(40), 'AY-3-8910', '', 'builder', 'PSG; socketed'),
+    'U54': (LIB + ':AY-3-8910', 'AY-3-8910', DIP(40), 'AY-3-8910', '', 'dnp',
+            'option, not fitted: the RP2354B plays the AY.  Fit an AY-3-8910 / YM2149 in a socket and bridge JP_AY '
+            'to use it'),
     'Y1': ('Device:Crystal', '28.375MHz', FOOTPRINT('Crystal_HC49-4H_Vertical'), 'LFXTAL024588', '', 'builder',
            'master clock: 4 x the 7.09 MHz pixel clock'),
     'Y2': ('Device:Crystal', '4.433619MHz', FOOTPRINT('Crystal_HC49-4H_Vertical'), 'S1C44336ZWJAC', 'C2149367', 'builder',
@@ -419,16 +437,12 @@ CONN = {  # ref -> (sheet, lib_id, value, footprint, fit, mpn, lcsc, description
             '', 'jumper: +5V on joystick pin 5 (not fitted)'),
     'J11': ('io', 'Connector_Generic:Conn_01x02', 'GND pin 7', FOOTPRINT('PinHeader_1x02_P2.54mm_Vertical'), 'dnp', '',
             '', 'jumper: GND on joystick pin 7 (not fitted)'),
-    'J12': ('io', 'Connector_Generic:Conn_02x04_Odd_Even', 'ESP-01', FOOTPRINT('PinHeader_2x04_P2.54mm_Vertical'), 'dnp',
-            '', '', 'ESP8266 ESP-01 header on the AY port (option, not fitted)'),
-    'J15': ('io', 'Connector:RJ12', 'RS-232', FOOTPRINT('RJ12_Amphenol_54601-x06_Horizontal'), 'builder',
-            '54601-906WPLF', '', 'RS-232 (U32), 6P6C (his BOM: Digi-Key 553-2258-ND)'),
     'J18': ('video', 'Connector_Generic:Conn_01x03', 'COMP/CSYNC', FOOTPRINT('PinHeader_1x03_P2.54mm_Vertical'),
             'builder', 'PZ254V-11-03P', 'C2937625', 'jumper: J8 pin 4 = composite (1-2) or CSYNC (2-3)'),
     'SW1': ('cpu', 'Switch:SW_Push', 'RESET', FOOTPRINT('SW_Tactile_SPST_Angled_PTS645Vx83-2LFS'), 'builder',
             'PTS645VL832 LFS', '', 'RESET, right-angle, through the case\'s left side (48K+)'),
     'SW2': ('paging', 'Switch:SW_DIP_x03', 'ROM set', FOOTPRINT('SW_DIP_SPSTx03_SMD_P2.54mm_HX'), 'jlc', '2.54-3P TPGT',
-            'C7421520', 'ROM set: A16-A18 of the flash'),
+            'C7421520', 'ROM set of a fitted flash (its A16-A18); the RP\'s own set is chosen in CONFIG'),
     'SW3': ('ula-timing', 'Switch:SW_DPDT_x2', '48K/128K', FOOTPRINT('SW_DPDT_Slide_Angled_HQ'), 'dnp', '', '',
             '48K / 128K timing (option: remove its two 0R links to fit it)'),
     'SW4': ('video', LIB + ':SW_4PDT', 'PAL/NTSC', FOOTPRINT('SW_4PDT_Slide_Angled_HQ'), 'dnp', '', '',
@@ -453,7 +467,7 @@ for _sheet_name, _refs_here in (
         ('video', _refs('R', (18, 31), 34, (38, 43), 48, 49) + _refs('C', 22, 23, 24, 25, 28, 35, 40)),
         ('audio', _refs('R', 33, 35, 36, 44, 45, 46, (50, 55), 74, 75) + _refs('C', 7, 31, 32, 34, 36, 37, 38) +
          _refs('D', 23, 24)),
-        ('io', _refs('R', 8, 12, 37, 47, 62) + _refs('D', 5, (6, 9), (15, 22)) + _refs('C', (41, 44))),
+        ('io', _refs('R', 37, 62) + _refs('D', (6, 9), (15, 22))),
         ('power', _refs('C', 3, 6, 27, 29))):
     for _ref in _refs_here:
         assert _ref not in PASSIVE_SHEET, _ref
@@ -537,6 +551,8 @@ def build_harlequin():
         else:
             raise SystemExit('design.py: no rule for Don\'s %s (%s)' % (ref, value))
     for ref, (_function, lib_id, val, footprint, fit, mpn, lcsc, desc) in CONN.items():
+        if ref in CHANGES['removed']:
+            continue
         sheet(HQ_SHEET)
         pad_map = JACK_PINS if ref in ('J5', 'J6') else J8_PINS if ref == 'J8' else None
         prefix = 'SW' if ref.startswith('SW') else 'J'
@@ -549,6 +565,15 @@ def build_harlequin():
         add('D', 'Diode:1N4148WS', '1N4148WS', FOOTPRINT('D_SOD-323'), {1: hq_net('DN1', str(pin)),
             2: hq_net('DN1', '1')}, mpn='1N4148WS', lcsc='C2128', desc='Harlequin DN1 pin %d (was a 5 x 1N4148 '
             'network): the 312-line count AND' % pin, key='D_DN1_%d' % pin)
+    # the RP's AY into his ACB mix nodes (his R54 / R55 1k to GND load them): 2.2k + 3.3 nF each, drawn on his
+    # sheet beside the links; a fitted AY still drives R50-R53 and sees 2.2k + 6.6 nF more on each node
+    for side in 'RL':
+        sheet(HQ_SHEET)
+        resistor('2.2k', 'AY_PWM_' + side, 'AY_MIX_' + side, desc='the RP\'s AY into his %s mix node' % side,
+                 key='R_AY' + side, ref={'R': 'R140', 'L': 'R141'}[side])
+        sheet(HQ_SHEET)
+        capacitor('3.3nF', 'AY_MIX_' + side, desc='second RC pole of the RP\'s AY (%s)' % side, key='C_AY' + side,
+                  ref={'R': 'C151', 'L': 'C152'}[side])
     # SW3 / SW4's factory-default links
     for sw_ref, pin_a, pin_b, what in CHANGES['links']:
         sheet(HQ_SHEET)
@@ -557,7 +582,7 @@ def build_harlequin():
     # a 100 nF at every chip Don's decouplers do not cover
     covered = set(DECOUPLE_ORDER)
     for ref in sorted(SHEET_OF_IC, key=order):
-        if ref in covered or ref.startswith('Y') or ref in ('U32', 'U48', 'U49'):
+        if ref in covered or ref.startswith('Y') or ref in ('U48', 'U49'):
             continue
         sheet('power')
         capacitor('100nF', '+5V', desc='%s decoupling (new: one per chip)' % ref, key='C_DEC_%s' % ref)
@@ -640,6 +665,8 @@ for key, chans in STROBE_PKGS:
         mpn='SN74LVC2G17DBVR', lcsc='C10429', desc='Schmitt receivers: ' + ', '.join(num[3:] for num, _unused in chans),
         key=key, datasheet=TI_val % 'sn74lvc2g17')
     capacitor('100nF', RP_RAIL, desc='%s decoupling' % key, key='C_' + key[2:])
+resistor('1k', 'ROMCS_SNS', 'ROMCS_SENSE', desc='/ROMCS read-back series: the card\'s image drives GP32',
+         key='R_RCSNS', ref='R137')
 resistor('10k', '+5V', 'ZX_5V_SNS', desc='+5V sense divider (top; 4.5 V at the Schmitt input)', key='R_5VSH')
 resistor('100k', 'ZX_5V_SNS', 'GND', desc='+5V sense divider (bottom)', key='R_5VSL')
 capacitor('10uF', RP_RAIL, desc='bus-buffer bulk (+3V3_RP)', key='C_BUFBULK')
@@ -670,6 +697,12 @@ capacitor('100nF', RP_RAIL, desc='74LVC2G07 decoupling', key='C_RS')
 resistor('220R', 'RESET_PD', 'ZX_RESET_N', desc='/RESET pull series: limits C1\'s discharge current', key='R_RSTS')
 resistor('4.7k', 'RESET_PULL', 'GND', desc='RESET_PULL pull-down: off through reset', key='R_RSTPD')
 resistor('4.7k', 'NMI_PULL', 'GND', desc='NMI_PULL pull-down: off through reset', key='R_NMIPD')
+# the AY, played by the RP: two PWM outputs (GP44 right, GP45 left: A + C and B + C, mixed in firmware as his
+# 1k / 2.2k resistors mix them), each 2.2k + 3.3 nF here, then 2.2k + 3.3 nF into his mix node (his sheet)
+resistor('2.2k', 'PWM_R', 'AY_PWM_R', desc='AY right PWM: first RC (with C_PWMR)', key='R_PWMR', ref='R138')
+capacitor('3.3nF', 'AY_PWM_R', desc='AY right PWM: first RC', key='C_PWMR', ref='C149')
+resistor('2.2k', 'PWM_L', 'AY_PWM_L', desc='AY left PWM: first RC (with C_PWML)', key='R_PWML', ref='R139')
+capacitor('3.3nF', 'AY_PWM_L', desc='AY left PWM: first RC', key='C_PWML', ref='C150')
 LA_NETS = ['RP_MREQ_N', 'RP_RD_N', 'DRIVE', 'DB_OE_N', 'ROMCS_EN', 'A15_DENY', 'RP_A0', 'RP_A15', 'RP_D0', 'RP_D7']
 la_pins = {2 * idx + 1: net for idx, net in enumerate(LA_NETS)}
 la_pins.update({2 * idx + 2: 'GND' for idx in range(10)})
@@ -680,6 +713,11 @@ add('J', '%s:LA_Probe_2x10' % LIB, 'LA probe', FOOTPRINT('PinHeader_2x10_P2.54mm
 sheet('ports')
 # the 74LVC165 as the card's: the joystick inputs idle high (the Harlequin's Kempston is its own, U57 / J9), the
 # FujiNet button, DIP +3 open, card-off, Kempston-off held low
+# what is fitted in Don's sockets: bridged = fitted, the RP stays off it (read on the '165's RIGHT and FIRE)
+add('JP', 'Jumper:SolderJumper_2_Open', 'FLASH', FOOTPRINT('SolderJumper_2_Open_1.0x1.5mm'), {1: 'SR_RIGHT', 2: 'GND'},
+    desc='bridge when a flash is fitted in U2: the RP leaves the ROM to it', bom=False, key='JP_FLASH', ref='JP1')
+add('JP', 'Jumper:SolderJumper_2_Open', 'AY', FOOTPRINT('SolderJumper_2_Open_1.0x1.5mm'), {1: 'SR_FIRE', 2: 'GND'},
+    desc='bridge when an AY is fitted in U54: the RP leaves the AY ports and the sound to it', bom=False, key='JP_AY', ref='JP2')
 add('U', '%s:74LVC165_Fn' % LIB, '74LVC165A', FOOTPRINT('TSSOP-16_4.4x5mm_P0.65mm'),
     {1: 'SR_LOAD', 2: 'SR_CLK', 3: 'SR_UP', 4: 'SR_DOWN', 5: 'SR_LEFT', 6: 'SR_RIGHT', 7: NO_CONNECT, 8: 'GND',
      9: 'SR_DATA', 10: 'GND', 11: 'SR_DIP_OFF', 12: 'SR_DIP_PLUS3', 13: 'SR_NMI', 14: 'SR_FIRE',
@@ -687,10 +725,10 @@ add('U', '%s:74LVC165_Fn' % LIB, '74LVC165A', FOOTPRINT('TSSOP-16_4.4x5mm_P0.65m
     mpn='SN74LVC165APWR', lcsc='C41558098', desc='FujiNet button, card-off DIP and fixed settings into one shift '
     'register (GP39-41); SER (pin 10) = Kempston-off, tied low', key='U_SR', datasheet=TI_val % 'sn74lvc165a')
 capacitor('100nF', RP_RAIL, desc='74LVC165 decoupling', key='C_SR')
-res_array('4x10k', ['SR_RIGHT', 'SR_LEFT', 'SR_DOWN', 'SR_UP'], RP_RAIL, desc='joystick inputs: held high (released)',
-          key='RN_SR1')
+res_array('4x10k', ['SR_RIGHT', 'SR_LEFT', 'SR_DOWN', 'SR_UP'], RP_RAIL,
+          desc='JP_FLASH (RIGHT) and the idle joystick inputs: held high', key='RN_SR1')
 res_array('4x10k', ['SR_FIRE', 'SR_NMI', 'SR_DIP_PLUS3', 'SR_DIP_OFF'], RP_RAIL,
-          desc='fire (released), FujiNet button, +3 (open), card-off pull-ups', key='RN_SR2')
+          desc='JP_AY (FIRE), FujiNet button, +3 (open), card-off pull-ups', key='RN_SR2')
 # the FujiNet button: right-angle on the left edge beside RESET (the 48K+ case's side), as the card's NMI button
 add('SW', 'Switch:SW_Push', 'FUJINET', FOOTPRINT('SW_Tactile_SPST_Angled_PTS645Vx83-2LFS'),
     {1: 'SR_NMI', 2: 'GND'}, mpn='PTS645VL832 LFS', desc='FujiNet button: the NMI menu; hold 2 s to leave SpectraNet', key='SW_FN',
@@ -706,8 +744,8 @@ sheet('rp-core')
 resistor('680R', 'RP_LED', 'RP_LED_A', desc='LED series (~2 mA)', key='R_LED')
 add('D', 'Device:LED', 'red', FOOTPRINT('LED_0603_1608Metric'), {1: 'GND', 2: 'RP_LED_A'},
     mpn='KT-0603R', lcsc='C2286', desc='RP activity LED (GP47)', key='D_LED')
-test_pad('DBG_TX', 'DBG_TX', desc='test pad: GP44, debug UART TX (3.3 V)', key='TP_DBGTX')
-test_pad('DBG_RX', 'DBG_RX', desc='test pad: GP45, debug UART RX (3.3 V)', key='TP_DBGRX')
+test_pad('PWM_R', 'PWM_R', desc="test pad: GP44, the AY's right PWM (3.3 V, 244 kHz)", key='TP_PWMR')
+test_pad('PWM_L', 'PWM_L', desc="test pad: GP45, the AY's left PWM (3.3 V, 244 kHz)", key='TP_PWML')
 NARROW = (5, 10, 15, 24, 29, 32, 41, 50, 51, 76)
 for pin in RP_IOVDD_PINS:
     capacitor('100nF/0402' if pin in NARROW else '100nF', RP_IO_RAIL, desc='IOVDD decoupling (pin %d)' % pin,
@@ -866,7 +904,8 @@ PWR_FLAG_NETS = ['GND', 'VBUS', '+9V', '+5V', FN_5V, '+3V3', 'DVDD', 'VREG_AVDD'
 RAIL_NETS = ['GND', 'VBUS', '+9V', '+5V', FN_5V, '+3V3', RP_RAIL, 'DVDD']
 
 # ---- references: Don's kept; the rest numbered above his highest ----------------------------------------------------
-REF_START = {'C': 50, 'R': 100, 'U': 70, 'D': 40, 'J': 30, 'SW': 10, 'Y': 10, 'L': 1, 'F': 1, 'RN': 7, 'TP': 1, 'Q': 10}
+REF_START = {'C': 50, 'R': 100, 'U': 70, 'D': 40, 'J': 30, 'SW': 10, 'Y': 10, 'L': 1, 'F': 1, 'RN': 7, 'TP': 1, 'Q': 10,
+             'JP': 1}
 _count = dict(REF_START)
 _taken = {part.ref for part in PARTS if part.ref}
 for pnt in PARTS:

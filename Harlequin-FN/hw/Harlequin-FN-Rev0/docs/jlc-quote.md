@@ -1,5 +1,9 @@
 # JLCPCB quote, 2026-12-21
 
+**Stale since the RP took the ROM and the AY (later 2026-12-21):** the BOM lost the MAX3232 (U32), its four pump caps,
+C15, R8, R12, R47 and D5, and gained five resistors and four 3.3 nF caps (all JLC basic parts): 389 assembled parts,
+99 BOM lines. Re-quote before ordering. The builder no longer needs a flash or an AY.
+
 From `exports/jlcpcb/` (gerbers, BOM, CPL) on JLC's order page. Not ordered: the quote is saved in the account's
 Projects > Quotes; nothing is in the cart.
 

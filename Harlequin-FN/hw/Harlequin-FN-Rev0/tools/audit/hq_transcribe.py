@@ -30,8 +30,8 @@ def fail(msg):
 
 def our_pads(ref, pin):
     """Don's (ref, pin) -> [(our ref, our pad)]; [] = documented as dropped."""
-    if ref in ('J5A', 'J19', 'J20'):
-        return []
+    if ref in design.CHANGES['removed'] and ref not in ('U46', 'DN1'):
+        return []                                            # dropped outright (CHANGES says why)
     if ref == 'DN1':
         diodes = [design.KEY['D_DN1_%d' % num] for num in range(2, 7)]
         if pin == '1':

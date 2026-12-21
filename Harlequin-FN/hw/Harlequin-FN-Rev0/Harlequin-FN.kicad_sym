@@ -1117,8 +1117,8 @@
 		)
 		(symbol "RP2354B_Split_5_1"
 			(rectangle
-				(start -15.24 15.24)
-				(end 15.24 -15.24)
+				(start -15.24 17.78)
+				(end 15.24 -17.78)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -1128,7 +1128,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 12.7 0)
+				(at -17.78 15.24 0)
 				(length 2.54)
 				(name "GPIO38"
 					(effects
@@ -1146,7 +1146,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 7.62 0)
+				(at -17.78 10.16 0)
 				(length 2.54)
 				(name "GPIO39"
 					(effects
@@ -1164,7 +1164,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 5.08 0)
+				(at -17.78 7.62 0)
 				(length 2.54)
 				(name "GPIO40/ADC0"
 					(effects
@@ -1182,7 +1182,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 2.54 0)
+				(at -17.78 5.08 0)
 				(length 2.54)
 				(name "GPIO41/ADC1"
 					(effects
@@ -1200,7 +1200,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 12.7 180)
+				(at 17.78 15.24 180)
 				(length 2.54)
 				(name "GPIO44/ADC4"
 					(effects
@@ -1236,7 +1236,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -2.54 180)
+				(at 17.78 -5.08 180)
 				(length 2.54)
 				(name "GPIO47/ADC7"
 					(effects
@@ -1254,7 +1254,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -10.16 180)
+				(at 17.78 -12.7 180)
 				(length 2.54)
 				(name "GPIO43/ADC3"
 					(effects
@@ -1272,7 +1272,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -12.7 180)
+				(at 17.78 -15.24 180)
 				(length 2.54)
 				(name "GPIO46/ADC6"
 					(effects

@@ -34,6 +34,7 @@ STOCK = {
     'Regulator_Linear': ['AP2112K-3.3'],
     'Regulator_Switching': ['TLV62569DBV', 'TPS54202DDC'],
     'Switch': ['SW_Push', 'SW_DIP_x03'],
+    'Jumper': ['SolderJumper_2_Open'],
     'Transistor_BJT': ['UMH3N'],
     'Power_Protection': ['USBLC6-2SC6'],
     'power': ['GND', '+5V', '+3V3', '+1V1', 'VBUS', 'PWR_FLAG', '+9V'],   # rail symbols (Value = net name)

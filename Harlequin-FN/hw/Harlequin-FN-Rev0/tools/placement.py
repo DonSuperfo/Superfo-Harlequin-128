@@ -1,8 +1,8 @@
 """Component placement for gen_pcb.py: key -> (x, y, rot), in KiCad's frame (board mm + harlequin_mech.BOARD_ORIGIN).
 
 Floorplan (board mm: x from the left edge, y from the rear, the rear at the top; harlequin_mech.py has the fixed parts):
-  rear band     Don's connectors where his case openings are (mini-DIN, DE9, the jacks, RS-232, the edge's fingers, the
-                9 V jack); behind the jack the TPS54202 that replaces his R-78E module
+  rear band     Don's connectors where his case openings are (mini-DIN, DE9, the jacks, the edge's fingers, the 9 V
+                jack; his RS-232 is left off); behind the jack the TPS54202 that replaces his R-78E module
   upper right   his CPU block placed like his board, in sockets: Z80, the flash, the AS6C1008; the paging logic (U50, U58,
                 U60, U61) in a column at the right edge
   upper middle  his video RAM (socket) and the logic around it in two rows (his U33 ... U44 order); the AY across
@@ -235,7 +235,6 @@ def do_board(pins):
     pins.put_c('U50', 199.5, 68.0, 0)
     pins.put_c('U61', 207.5, 68.5, 0)
     pins.put_c('U49', 76.0, 17.5, 0)                  # the EAR comparator behind the jacks
-    pins.put_c('U32', 108.5, 18.5, 90)                # RS-232 beside its jack
     pins.put_c('U48', 21.0, 95.0, 0)                  # AD724 by the PAL / NTSC slide
     pins.put_c('Y2', 9.5, 95.0, 90)
     pins.put_c('Y3', 16.5, 121.0, 0)
@@ -256,6 +255,19 @@ def do_board(pins):
     pins.put_c('L_BUCK5', 195.5, 24.0, 0)
     pins.put_c('C6', 195.5, 29.5, 0)
     do_fujinet(pins)
+    # the RP's ROM and AY parts (2026-12-21): where tools/rom_ay_fix.py found room on the routed board -- the /ROMCS
+    # sense resistor, the PWM RCs near the RP, the second RCs on Don's mix nodes, the two "fitted" jumpers
+    pins.put('R_RCSNS', 136.9375, 119.0500, 270)
+    pins.put('R_PWMR', 150.3000, 108.1500, 180)
+    pins.put('R_PWML', 162.5000, 105.3500, 0)
+    pins.put('C_PWMR', 144.8750, 114.1500, 180)
+    pins.put('C_PWML', 165.7250, 105.3500, 0)
+    pins.put('R_AYR', 99.5676, 57.6073, 180)
+    pins.put('C_AYR', 77.9395, 61.0088, 90)
+    pins.put('R_AYL', 105.1784, 58.5312, 180)
+    pins.put('C_AYL', 108.3535, 58.5312, 0)
+    pins.put('JP_FLASH', 157.2535, 128.4322, 180)
+    pins.put('JP_AY', 158.7355, 112.0932, 0)
 
 
 def do_fujinet(pins):
@@ -511,7 +523,7 @@ ISLANDS = [('+3V3_RP',
 # parts allowed past the outline (west, north, east, south, mm): the rear connectors' fronts, the left-edge buttons
 # and slides, the S3's antenna tip, the USB-C's mouth
 OVERHANG = {'J8': (0.2, 0.6, 0.2, 0.2), 'J9': (0.2, 6.5, 0.2, 0.2), 'J5': (0.2, 3.5, 0.2, 0.2),
-            'J6': (0.2, 3.5, 0.2, 0.2), 'J15': (0.2, 0.7, 0.2, 0.2), 'J4': (0.2, 1.7, 0.2, 0.2),
+            'J6': (0.2, 3.5, 0.2, 0.2), 'J4': (0.2, 1.7, 0.2, 0.2),
             'J3': (0.2, 0.4, 0.2, 0.2), 'SW1': (0.3, 0.2, 0.2, 0.2), 'SW_FN': (0.3, 0.2, 0.2, 0.2),
             'SW3': (3.6, 0.2, 0.2, 0.2), 'SW4': (3.6, 0.2, 0.2, 0.2), 'U_S3': (0.2, 0.2, 0.7, 0.2),
             'J_USB': (0.2, 0.2, 0.2, 1.2)}

@@ -47,9 +47,9 @@ cfg = {
                    "FujiNet's side of every line is a 74LVC buffer / Schmitt gate (5 V tolerant, Ioff)."},
         {'rule_id': 'EP-AUD', 'components': refs_of('J_USB'),
          'reason': 'USB-C: the USBLC6-2SC6 clamps D+, D- and VBUS; CC1 / CC2 carry only the 5.1k Rd.'},
-        {'rule_id': 'EP-AUD', 'components': ['J8', 'J9', 'J5', 'J6', 'J15', 'J18'],
-         'reason': "Don Superfo's rear connectors as his Harlequin 128 4B has them (RGB, Kempston, MIC, EAR, RS-232 "
-                   "behind its MAX3232, the sync jumper): his circuit, unchanged."},
+        {'rule_id': 'EP-AUD', 'components': ['J8', 'J9', 'J5', 'J6', 'J18'],
+         'reason': "Don Superfo's rear connectors as his Harlequin 128 4B has them (RGB, Kempston, MIC, EAR, the "
+                   "sync jumper): his circuit, unchanged."},
         {'rule_id': 'DC-002', 'components': refs_of('U_AUTOPROG'),
          'reason': 'UMH3N is a dual pre-biased transistor (auto-program); it has no supply pin to decouple.'},
         {'rule_id': 'PU-001', 'components': refs_of('U_UART'),
@@ -59,7 +59,7 @@ cfg = {
          'reason': "Deliberate rule areas: each hole and fiducial sits in its own clear circle (the analyzer checks "
                    "the circle's bounding box; KiCad DRC checks the circle and passes); the finger band's keep-outs "
                    "are the fingers'; the S3's is Espressif's antenna keep-out in its own footprint."},
-        {'rule_id': 'PM-002', 'components': ['J8', 'J9', 'J5', 'J6', 'J15', 'J4', 'J18', 'SW1', 'SW3', 'SW4'] +
+        {'rule_id': 'PM-002', 'components': ['J8', 'J9', 'J5', 'J6', 'J4', 'J18', 'SW1', 'SW3', 'SW4'] +
                                             refs_of('SW_FN', 'J_USB', 'J_SD', 'U_S3'),
          'reason': "At the board's edges by design: Don's rear connectors at the 48K case's openings, RESET and the "
                    "FujiNet button at the left side, his option slides; USB-C and microSD on the front edge (inside "

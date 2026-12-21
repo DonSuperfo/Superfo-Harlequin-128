@@ -28,7 +28,7 @@ OX_val, OY_val = harlequin_mech.BOARD_ORIGIN
 MARGIN_X, MARGIN_Y = (PAGE_W - harlequin_mech.BOARD_W) / 2, 34.0
 
 # what to draw and how to name it: design key -> label
-LABELS = {'J8': 'RGB (mini-DIN 9)', 'J9': 'JOYSTICK (DE9)', 'J5': 'MIC', 'J6': 'EAR', 'J15': 'RS-232',
+LABELS = {'J8': 'RGB (mini-DIN 9)', 'J9': 'JOYSTICK (DE9)', 'J5': 'MIC', 'J6': 'EAR',
           'J4': '9V', 'J18': 'J18', 'J3': 'EDGE FINGERS (KEY POS. 5)', 'SW1': 'RESET', 'SW_FN': 'FujiNet',
           'SW3': 'SW3 48K/128K (option)', 'SW4': 'SW4 PAL/NTSC (option)', 'SW2': 'ROM DIP', 'J1': 'KB 8',
           'J21': 'KB 8 alt', 'J2': 'KB 5', 'J22': 'KB 5 alt', 'U_S3': 'ESP32-S3 (antenna ->)', 'J_USB': 'USB-C',

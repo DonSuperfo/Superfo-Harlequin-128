@@ -7,7 +7,7 @@ tools/export.py zipped for JLCPCB, checked against tools/harlequin_mech.py, tool
   2. Edge.Cuts: Don's Harlequin 128 4B outline, harlequin_mech BOARD_W x BOARD_H, where gen_pcb puts it
   3. the NPTH drill: exactly the case holes where placement.HOLES has them, Don's 3.175 / 4.877 mm drilled by the
      stock 3.2 / 4.9 mm hole footprints (sizes within 0.05 mm) (the connectors' own
-     unplated pegs, the RJ12's 3.25 mm pair among them, are taken from the board and left out)
+     unplated pegs are taken from the board and left out)
   4. the edge fingers (J3, the Spectrum's expansion edge): 27 pads flashed on F.Cu (the B row) and 27 on B.Cu (the
      A row) at 2.54 mm, none at position 5 (the key slot), each with a mask opening on its side and no paste, their
      outer ends 0.5 mm in from the rear edge (the bevel), position 1 at the west end

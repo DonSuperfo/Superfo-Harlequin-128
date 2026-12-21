@@ -12,7 +12,7 @@ Files in this folder, all from `tools/export.py`, checked by `tools/audit/check_
 1. **The fit.** Print `fab/fit-gauge-48k.pdf` at 100 % (both scale bars 100 mm), cut it out, lay it in the 48K /
    48K+ case base: holes on the posts, the fingers in the rear slot, each rear connector at its opening.
 2. **The edge.** `tools/audit/edge_pinout.py` passes: J3 against the Spectrum's edge (MAME, the +3 manual, k1).
-3. **Stock** (`python3 tools/audit/sourcing.py`; `docs/sourcing.md`, 2026-12-19). Short at JLCPCB for 5 boards:
+3. **Stock** (`python3 tools/audit/sourcing.py`; `docs/sourcing.md`, 2026-12-21). Short at JLCPCB for 5 boards:
    none.
 
 ## Board options
@@ -31,7 +31,7 @@ Files in this folder, all from `tools/export.py`, checked by `tools/audit/check_
 ### PCBWay specifics
 
 1. PCB: the options above, 4 layers, no via-in-pad process (the exposed pads' vias stay open).
-2. Assembly: turnkey, SMD top side only, 390 parts per board; PCBWay sources every line by MPN.
+2. Assembly: turnkey, SMD top side only, 389 parts per board; PCBWay sources every line by MPN.
 3. In the order notes: "Check the orientation of the ICs and the polarity of the LEDs against Assembly-top.pdf:
    - U71 (RP2354B, QFN-80), U85 (ESP32-S3-WROOM-1, its antenna over the right edge), J32 (USB-C,
      its mouth on the front edge), J31 (microSD, its slot on the front edge), L1 (AOTA 2016, polarity dot),
@@ -39,6 +39,6 @@ Files in this folder, all from `tools/export.py`, checked by `tools/audit/check_
 
 ## The builder's parts (not assembled by the fab)
 
-22 parts, like Don's kits: J1, J2, J4, J5, J6, J8, J9, J15, J18, RN1, RN2, RN3, SW1, SW10, U1, U2, U3, U8, U48, U54, Y1, Y2 -- the sockets (Z80, flash, the two AS6C1008, the AY), the AD724, the
+19 parts, like Don's kits: J1, J2, J4, J5, J6, J8, J9, J18, RN1, RN2, RN3, SW1, SW10, U1, U3, U8, U48, Y1, Y2 -- the sockets (Z80, flash, the two AS6C1008, the AY), the AD724, the
 crystals, the keyboard tails, the rear jacks, RESET and the FujiNet button, the SIP pull-up networks. Their MPNs are in
-`Harlequin-FN-Rev0-BOM.csv` (Notes: builder). Not fitted (DNP): J7, J10, J11, J12, J21, J22, J30, SW3, SW4, Y3.
+`Harlequin-FN-Rev0-BOM.csv` (Notes: builder). Not fitted (DNP): J7, J10, J11, J21, J22, J30, SW3, SW4, U2, U54, Y3.

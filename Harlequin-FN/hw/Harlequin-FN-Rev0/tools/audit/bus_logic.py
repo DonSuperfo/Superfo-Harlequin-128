@@ -16,11 +16,15 @@ a fight), from the parts' data-sheet functions, not from design.py:
 and Don's side of the board, from his circuit (the Z80 by its data-sheet pins, the edge J3 by Sinclair's names):
   the Z80 drives A0-A15 and the strobes, D0-D7 in writes; CLK and /INT are driven; /RESET and /NMI sit on his 10k
       pull-ups (R6, R3); his decoder (U22, a 74HC32) drives the flash's /CE = /ROMCS through R7 (470R): low for a
-      read of 0000h-3FFFh, high otherwise; the flash drives D0-D7 while /CE is low in such a read
+      read of 0000h-3FFFh, high otherwise; a flash in U2 (an option: JP_FLASH bridged) drives D0-D7 while /CE is low
+      in such a read; an interface on the edge holding /ROMCS high drives D itself; an AY in U54 (JP_AY) drives D in a
+      read of FFFDh
   FujiNet: +5V_FN is +5V OR USB: with the Spectrum on, FujiNet is powered (on, or the RP in reset); with it off,
       FujiNet may run on USB alone
   the RP (pico/zxspectrum/firmware, main.c / zx_card.h): every pin an input but its outputs; DRIVE high and D0-D7
       out only while it answers a read, released after /RD rises; ROMCS_EN and A15_DENY high while its window is in;
+      a read of 0000h-3FFFh with its window out it answers from the ROM set only with U2 empty and ROMCS_SENSE (GP32,
+      /ROMCS through a 2G17 and 1k) low; FFFDh with U54 empty (board fujizx_harlequin: main.c, zx_card.h);
       RESET / NMI pulls low but for a pulse; in reset every pin floats (their 4.7k pull-downs hold them low)
 Checks, per cycle: no net with two drivers that disagree; the RP reads the address, the strobes and (whenever it is
 not driving) the data bus; FujiNet drives D0-D7 only while it answers a read and lets go when /RD rises even with
@@ -39,7 +43,7 @@ sys.dont_write_bytecode = True
 import edge_pinout                 # noqa: E402  (MAME's exp.h table: the edge, independent of design.py)
 
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
-FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-zx'))
+FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
 CARD = 'pico/zxspectrum/firmware/include/zx_card.h'
 fails = 0
 count = 0
@@ -86,6 +90,7 @@ class Board:
         pin = lambda ref, num: node_net.get((ref, str(num)))
         self.parent = {}
         self.pulls = []          # (net, rail net, ohms)
+        self.series = []         # (net, net, ohms): 1k and up between two signals, a weak link
         self.gates = []          # (kind, [input nets], output net, supply net)
         self.xcvrs = []          # (dir net, oe net, [(a net, b net)], supply net)
         self.rails = {'GND', '+3V3_RP', '+3V3', '+5V', '+5V_FN', 'VBUS'}
@@ -107,6 +112,8 @@ class Board:
                 elif (end_a in self.rails) != (end_b in self.rails):
                     rail, sig = (end_a, end_b) if end_a in self.rails else (end_b, end_a)
                     self.pulls.append((sig, rail, rval))
+                elif end_a not in self.rails:
+                    self.series.append((end_a, end_b, rval))
             if val == '74LVC245A':
                 chans = [(pin(ref, 2 + bit), pin(ref, 18 - bit)) for bit in range(8)]
                 self.xcvrs.append((pin(ref, 1), pin(ref, 19), chans, pin(ref, 20)))
@@ -145,6 +152,7 @@ class Board:
         def as_in(level):
             return level if level in '01' else 'U'
 
+        driven = set()               # nets strongly driven in the last round
         for _round in range(60):
             strong, weak = {}, {}
             for net, level in strong_ext.items():
@@ -153,6 +161,10 @@ class Board:
                 weak.setdefault(root(net), []).append((rval, level))
             for net, rail, rval in self.pulls:
                 weak.setdefault(root(net), []).append((rval, rails.get(rail, '0')))
+            for net_a, net_b, rval in self.series:
+                for src, dst in ((net_a, net_b), (net_b, net_a)):
+                    if root(src) in driven and root(dst) not in driven and value(src) in '01':
+                        weak.setdefault(root(dst), []).append((rval, value(src)))
             for kind, ins, out, sup in self.gates:
                 if value(sup) != '1':
                     continue                                  # unpowered: the output floats
@@ -203,9 +215,10 @@ class Board:
                     best = min(rval for rval, _unused_l in weak[net])
                     levels2 = {layer for rval, layer in weak[net] if rval == best}
                     new[net] = levels2.pop() if len(levels2) == 1 else 'X'
-            if new == val:
+            if new == val and set(strong) == driven:
                 return value, clash, strong
             val = new
+            driven = set(strong)
         raise SystemExit('bus_logic: no fixed point (a loop in the glue?)')
 
 
@@ -237,15 +250,15 @@ def main():
     rp_data = [gpio[define('ZX_D0_PIN') + kdx] for kdx in range(8)]
     zx_addr = [zx_net('A%d' % kdx) for kdx in range(16)]
     zx_data = [zx_net('D%d' % kdx) for kdx in range(8)]
-    chk('the RP\'s ROM2OE GPIO (the card\'s +2A / +3 enable) has no net here', define('ZX_ROM2OE_PIN') not in gpio
-        or gpio[define('ZX_ROM2OE_PIN')].startswith('unconnected'))
+    sense = gitem('ROMCS_SENSE')
     strobes = {'/MREQ': 'MREQ', '/IORQ': 'IORQ', '/RD': 'RD', '/WR': 'WR', '/M1': 'M1'}
     bits = lambda val, num=8: ['01'[(val >> kdx) & 1] for kdx in range(num)]
-    CPU, OURS, ROM, ULA = 0x3C, 0x96, 0xF3, 0xFF
+    CPU, OURS, ROM, ULA, IFACE, PSG = 0x3C, 0x96, 0xF3, 0xFF, 0x5A, 0x7E
 
     def scene(name, zx_on=True, card='on', cycle='mread', addr=0x0066, window=False, answer=False, late=False,
-              deny=None, pulls=(0, 0), expect=None):
-        """card: on / reset.  cycle: m1 / mread / refresh / mwrite / ioread / iowrite / inta / idle."""
+              deny=None, pulls=(0, 0), expect=None, flash=False, iface=False, ay_fit=False):
+        """card: on / reset.  cycle: m1 / mread / refresh / mwrite / ioread / iowrite / inta / idle.  flash / ay_fit:
+        Don's chip fitted in U2 / U54; iface: an interface on the edge pages its own ROM in (/ROMCS high)."""
         rails = {'GND': '0', '+3V3_RP': '1', '+3V3': '1', '+5V_FN': '1', '+5V': '1' if zx_on else '0'}
         strong, weak = {}, {}
         levels = {'m1': (0, 1, 0, 1, 0), 'mread': (0, 1, 0, 1, 1), 'refresh': (0, 1, 1, 1, 0),
@@ -261,6 +274,14 @@ def main():
             strong[zx_net('CLK')] = '1'
             strong[zx_net('/INT')] = '1'
             weak[romcs] = ('0' if rom_area else '1', 470)             # his decoder (U22) through R7
+            if iface:
+                strong[romcs] = '1'
+                if rom_area:
+                    for net, bit in zip(zx_data, bits(IFACE)):
+                        strong[net] = bit
+            if ay_fit and cycle == 'ioread' and (addr & 0xC002) == 0xC000:   # U56 / U51: BC1 high, BDIR low
+                for net, bit in zip(zx_data, bits(PSG)):
+                    strong[net] = bit
             if cycle in ('mwrite', 'iowrite'):
                 for net, bit in zip(zx_data, bits(CPU)):
                     strong[net] = bit
@@ -270,6 +291,14 @@ def main():
         else:
             for net in zx_addr + zx_data + [zx_net(strobe) for strobe in strobes]:
                 weak[net] = ('0', 1e3)                          # an unpowered Spectrum: its lines near 0 V
+        must_answer = answer is None
+        if card == 'on' and zx_on and rom_area and not window and not flash:
+            value, _unused_c, _unused_d = board.solve(rails, strong, weak)       # the ROM set: /ROMCS read back
+            answer = value(sense) == '0'
+        if must_answer:
+            chk('%s: the RP serves the ROM set (ROMCS_SENSE low)' % name, bool(answer))
+        if card == 'on' and zx_on and ay_fit is False and cycle == 'ioread' and (addr & 0xC003) == 0xC001:
+            answer = True                                       # the RP's AY: FFFD on an odd port
         if card == 'on':
             strong[gitem('ROMCS')] = '01'[window]
             strong[gitem('DENY')] = '01'[window if deny is None else deny]
@@ -281,7 +310,7 @@ def main():
                 for net, bit in zip(rp_data, bits(OURS)):
                     strong[net] = bit
         value, clash, drivers = board.solve(rails, strong, weak)
-        if zx_on and rom_area and value(romcs) == '0':          # the flash: on D while its /CE is low
+        if zx_on and rom_area and flash and value(romcs) == '0':    # the flash: on D while its /CE is low
             for net, bit in zip(zx_data, bits(ROM)):
                 strong[net] = bit
             value, clash, drivers = board.solve(rails, strong, weak)
@@ -301,6 +330,8 @@ def main():
                 chk('%s the RP reads %02X on its data pins' % (tag, expect), [value(num) for num in rp_data] == bits(expect))
         if card == 'on' and zx_on and window:
             chk('%s /ROMCS held high (the flash off)' % tag, value(romcs) == '1')
+        if card == 'on' and zx_on:
+            chk('%s ROMCS_SENSE (GP32) reads /ROMCS (%s)' % (tag, value(romcs)), value(sense) == value(romcs))
         for sig, idx in (('/RESET', 0), ('/NMI', 1)):
             dval = [layer for kval, layer in drivers.get(board.find(zx_net(sig)), []) if kval != 'ext']
             chk('%s %s: FujiNet never drives it high' % (tag, sig), '1' not in dval)
@@ -321,8 +352,19 @@ def main():
     scene('M1 refresh after it, core1 still driving', cycle='refresh', addr=0x007F, window=True, late=True)
     scene('read in the window, FujiNet answers', cycle='mread', addr=0x1234, window=True, answer=True)
     scene('read in the window, /RD risen, core1 late', cycle='idle', addr=0x1234, window=True, late=True)
-    scene('read of the flash ROM (window out)', cycle='mread', addr=0x0556, expect=ROM)
-    scene('M1 of the flash ROM (window out)', cycle='m1', addr=0x0000, expect=ROM)
+    scene('read of the ROM, U2 empty: the RP answers from the set', cycle='mread', addr=0x0556, answer=None)
+    scene('M1 of the ROM, U2 empty: the RP answers from the set', cycle='m1', addr=0x0000, answer=None)
+    scene('read of the ROM, a flash in U2 (JP_FLASH): the flash answers', cycle='mread', addr=0x0556, expect=ROM,
+          flash=True)
+    scene('M1 of the ROM, a flash in U2 (JP_FLASH): the flash answers', cycle='m1', addr=0x0000, expect=ROM, flash=True)
+    scene('read of the ROM, an interface on the edge holding /ROMCS high', cycle='mread', addr=0x0556, expect=IFACE,
+          iface=True)
+    scene('M1 of the ROM, an interface holding /ROMCS high, a flash in U2', cycle='m1', addr=0x0008, expect=IFACE,
+          iface=True, flash=True)
+    scene('I/O read of the AY (FFFD), U54 empty: the RP answers', cycle='ioread', addr=0xFFFD)
+    scene('I/O read of the AY (FFFD), an AY in U54 (JP_AY): it answers', cycle='ioread', addr=0xFFFD, expect=PSG,
+          ay_fit=True)
+    scene('I/O read of FFFC (even): the ULA\'s, the RP stays off', cycle='ioread', addr=0xFFFC, expect=ULA)
     scene('write to RAM', cycle='mwrite', addr=0x8000, expect=CPU)
     scene('write into the window (FujiNet RAM)', cycle='mwrite', addr=0x3F00, window=True, expect=CPU)
     scene('I/O read of a FujiNet port, FujiNet answers', cycle='ioread', addr=0x283B, answer=True)
@@ -332,7 +374,9 @@ def main():
     scene('a read above 8000h, A15_DENY up (window in)', cycle='mread', addr=0x8000, window=True)
     scene('/RESET pulled', cycle='idle', pulls=(1, 0))
     scene('/NMI pulled', cycle='idle', pulls=(0, 1))
-    scene('RP in reset, the Spectrum reading its ROM', card='reset', cycle='mread', addr=0x0556)
+    scene('RP in reset, the Spectrum reading its ROM (a flash in U2)', card='reset', cycle='mread', addr=0x0556,
+          flash=True)
+    scene('RP in reset, U2 empty: no ROM, nothing drives', card='reset', cycle='mread', addr=0x0556)
     scene('RP in reset, a read below 8000h (edge A15 = 0)', card='reset', cycle='mread', addr=0x2000)
     scene('Spectrum off, FujiNet on USB and idle', zx_on=False, cycle='idle')
     # the data buffer's OE* = DRIVE . /RD: listens unless driving, lets go at /RD's rise

@@ -70,7 +70,7 @@
 	)
 	(sheet
 		(at 30.48 33.02)
-		(size 50.8 149.86)
+		(size 50.8 157.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -95,7 +95,7 @@
 			)
 		)
 		(property "Sheetfile" "harlequin.kicad_sch"
-			(at 30.48 183.48 0)
+			(at 30.48 191.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -483,6 +483,26 @@
 				(justify right)
 			)
 		)
+		(pin "AY_PWM_R" input
+			(at 81.28 180.34 0)
+			(uuid "d0bfb3b3-5eb4-51f0-aa9a-cb6d76a1c6ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AY_PWM_L" input
+			(at 81.28 182.88 0)
+			(uuid "ce4e2035-14e1-549b-abbd-f942021f1ea6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854"
@@ -493,7 +513,7 @@
 	)
 	(sheet
 		(at 132.08 63.5)
-		(size 50.8 119.38)
+		(size 50.8 127)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -518,7 +538,7 @@
 			)
 		)
 		(property "Sheetfile" "zx-bus.kicad_sch"
-			(at 132.08 183.48 0)
+			(at 132.08 191.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -896,6 +916,26 @@
 				(justify left)
 			)
 		)
+		(pin "AY_PWM_R" output
+			(at 132.08 180.34 180)
+			(uuid "5846e36a-1d96-5aba-af01-25c30ba9e4f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AY_PWM_L" output
+			(at 132.08 182.88 180)
+			(uuid "d8243279-62a7-51df-ac9c-2956c61500e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "RP_A[0..15]" output
 			(at 182.88 68.58 0)
 			(uuid "dbbc5984-1584-553d-8ddb-94bc9e9b98ed")
@@ -1006,8 +1046,18 @@
 				(justify right)
 			)
 		)
+		(pin "ROMCS_SENSE" output
+			(at 182.88 104.14 0)
+			(uuid "41f2d5d6-99b5-54c7-bd6e-83dd58e42aa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(pin "DRIVE" input
-			(at 182.88 106.68 0)
+			(at 182.88 109.22 0)
 			(uuid "846245d4-a97a-55ee-8372-cf99308156bc")
 			(effects
 				(font
@@ -1017,7 +1067,7 @@
 			)
 		)
 		(pin "ROMCS_EN" input
-			(at 182.88 109.22 0)
+			(at 182.88 111.76 0)
 			(uuid "4a7e934c-a6e9-5937-952f-c99be4fe4247")
 			(effects
 				(font
@@ -1027,7 +1077,7 @@
 			)
 		)
 		(pin "A15_DENY" input
-			(at 182.88 111.76 0)
+			(at 182.88 114.3 0)
 			(uuid "e7febbe3-4a9d-5998-8ee4-0b84557cd7fc")
 			(effects
 				(font
@@ -1037,7 +1087,7 @@
 			)
 		)
 		(pin "RESET_PULL" input
-			(at 182.88 114.3 0)
+			(at 182.88 116.84 0)
 			(uuid "b1ada5eb-2629-5710-9590-75b3ddc75c62")
 			(effects
 				(font
@@ -1047,7 +1097,7 @@
 			)
 		)
 		(pin "NMI_PULL" input
-			(at 182.88 116.84 0)
+			(at 182.88 119.38 0)
 			(uuid "20115386-eb7a-5ad7-bffb-4db26aec8cd2")
 			(effects
 				(font
@@ -1057,8 +1107,28 @@
 			)
 		)
 		(pin "EAR_OUT" input
-			(at 182.88 121.92 0)
+			(at 182.88 124.46 0)
 			(uuid "47e4d315-1ea9-5ef3-b119-0a976c56f039")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_R" input
+			(at 182.88 127 0)
+			(uuid "0d04001f-2cb2-535f-b95f-8accf053a827")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_L" input
+			(at 182.88 129.54 0)
+			(uuid "72c4ec6d-fa57-59a6-b447-9c0fbef9347d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1076,7 +1146,7 @@
 	)
 	(sheet
 		(at 233.68 63.5)
-		(size 63.5 71.12)
+		(size 63.5 78.74)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1101,7 +1171,7 @@
 			)
 		)
 		(property "Sheetfile" "rp-core.kicad_sch"
-			(at 233.68 135.22 0)
+			(at 233.68 142.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1219,8 +1289,18 @@
 				(justify left)
 			)
 		)
+		(pin "ROMCS_SENSE" input
+			(at 233.68 104.14 180)
+			(uuid "3239c5e5-b29e-52b4-92db-9d2ac5b3e086")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "DRIVE" output
-			(at 233.68 106.68 180)
+			(at 233.68 109.22 180)
 			(uuid "6935ccae-f9f1-5c70-81ef-dcdd5e2073bc")
 			(effects
 				(font
@@ -1230,7 +1310,7 @@
 			)
 		)
 		(pin "ROMCS_EN" output
-			(at 233.68 109.22 180)
+			(at 233.68 111.76 180)
 			(uuid "39fc9daa-8355-5bda-bf21-9d34d92a8e28")
 			(effects
 				(font
@@ -1240,7 +1320,7 @@
 			)
 		)
 		(pin "A15_DENY" output
-			(at 233.68 111.76 180)
+			(at 233.68 114.3 180)
 			(uuid "02b560bf-cbdf-5dea-85b8-cb775cbdb406")
 			(effects
 				(font
@@ -1250,7 +1330,7 @@
 			)
 		)
 		(pin "RESET_PULL" output
-			(at 233.68 114.3 180)
+			(at 233.68 116.84 180)
 			(uuid "c4cb909b-26c0-5e88-971b-e39d883fb066")
 			(effects
 				(font
@@ -1260,7 +1340,7 @@
 			)
 		)
 		(pin "NMI_PULL" output
-			(at 233.68 116.84 180)
+			(at 233.68 119.38 180)
 			(uuid "7453391b-c0d6-5b5b-a960-588620fce2e0")
 			(effects
 				(font
@@ -1270,8 +1350,28 @@
 			)
 		)
 		(pin "EAR_OUT" output
-			(at 233.68 121.92 180)
+			(at 233.68 124.46 180)
 			(uuid "b408106a-4808-5095-ab63-bd2bd2775387")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_R" output
+			(at 233.68 127 180)
+			(uuid "e3fc0093-9a51-5bbc-9e4a-0ad232f931af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_L" output
+			(at 233.68 129.54 180)
+			(uuid "e4b20ef8-2c72-54ac-af48-b9cf8c7b13fd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2066,6 +2166,28 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 180.34)
+			(xy 132.08 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd4b0c3-3826-56e6-9cf4-e9dbaa056c89")
+	)
+	(wire
+		(pts
+			(xy 81.28 182.88)
+			(xy 132.08 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5aa4253-4c4e-5059-b5cd-bb6d0b44e26e")
+	)
+	(wire
+		(pts
 			(xy 182.88 78.74)
 			(xy 233.68 78.74)
 		)
@@ -2165,14 +2287,14 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 106.68)
-			(xy 233.68 106.68)
+			(xy 182.88 104.14)
+			(xy 233.68 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0389fe2c-7026-5f25-8a7f-5e7aedb7110f")
+		(uuid "0fbfef8e-c3a4-5210-ad4f-4ce2b46b0135")
 	)
 	(wire
 		(pts
@@ -2220,14 +2342,47 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 121.92)
-			(xy 233.68 121.92)
+			(xy 182.88 119.38)
+			(xy 233.68 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c49cc4c2-28fc-55aa-82e7-539dc40abb13")
+		(uuid "18517d72-e194-5774-9503-bfa29347b831")
+	)
+	(wire
+		(pts
+			(xy 182.88 124.46)
+			(xy 233.68 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647bebc0-643d-56ad-88f8-83cb98b22f3e")
+	)
+	(wire
+		(pts
+			(xy 182.88 127)
+			(xy 233.68 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcd33968-0f14-5099-a298-f905d185da7a")
+	)
+	(wire
+		(pts
+			(xy 182.88 129.54)
+			(xy 233.68 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4442e28-01b7-53af-b313-62a224c26ee3")
 	)
 	(wire
 		(pts
@@ -2857,6 +3012,26 @@
 		)
 		(uuid "7eea064d-a279-5b56-91dd-3b9b60fcc14a")
 	)
+	(label "AY_PWM_R"
+		(at 83.82 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4b19496-5e02-5e1d-9bdd-dcae97f93153")
+	)
+	(label "AY_PWM_L"
+		(at 83.82 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7ab9dd6-05c1-5f78-8138-dcc50136c6a7")
+	)
 	(label "RP_A[0..15]"
 		(at 185.42 68.58 0)
 		(effects
@@ -2967,17 +3142,17 @@
 		)
 		(uuid "1b9570be-dff5-5329-adc1-a4882e25060e")
 	)
-	(label "DRIVE"
-		(at 185.42 106.68 0)
+	(label "ROMCS_SENSE"
+		(at 185.42 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1f646779-fde5-503a-8c4b-a2719eebc556")
+		(uuid "f2d7a3ad-6b2b-5b82-8eac-95bc69bb93d0")
 	)
-	(label "ROMCS_EN"
+	(label "DRIVE"
 		(at 185.42 109.22 0)
 		(effects
 			(font
@@ -2985,9 +3160,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b5238131-f841-5e0a-af71-11af4a1709c1")
+		(uuid "d1c99928-fab7-5b18-bd14-acb99bc97933")
 	)
-	(label "A15_DENY"
+	(label "ROMCS_EN"
 		(at 185.42 111.76 0)
 		(effects
 			(font
@@ -2995,9 +3170,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e2401015-ed69-5e25-9d15-add66b7fc34b")
+		(uuid "4f9ef837-f0f5-5bc0-b145-bbf5d7d1514c")
 	)
-	(label "RESET_PULL"
+	(label "A15_DENY"
 		(at 185.42 114.3 0)
 		(effects
 			(font
@@ -3005,9 +3180,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "128a49c6-4f7d-53fb-9382-e1413ab63203")
+		(uuid "d95ae274-ac96-592a-8057-ca2e6cb2abe8")
 	)
-	(label "NMI_PULL"
+	(label "RESET_PULL"
 		(at 185.42 116.84 0)
 		(effects
 			(font
@@ -3015,17 +3190,47 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ced2a64c-7339-53fc-8a8b-13799282ec45")
+		(uuid "2096287c-c37e-5411-98d5-ec8a4f82e94c")
 	)
-	(label "EAR_OUT"
-		(at 185.42 121.92 0)
+	(label "NMI_PULL"
+		(at 185.42 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4e014a1c-a288-5b7a-97d6-29b506108f3e")
+		(uuid "ba899e93-e8b8-5f5c-8023-2fbd578ced07")
+	)
+	(label "EAR_OUT"
+		(at 185.42 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6682606-a23e-570f-be20-7fe1d2684fe1")
+	)
+	(label "PWM_R"
+		(at 185.42 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "266b36ce-5a20-5fd8-9173-4d02843d5103")
+	)
+	(label "PWM_L"
+		(at 185.42 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea77ca06-21e4-5914-9aeb-cb845dc13285")
 	)
 	(label "USB_DP"
 		(at 298.45 68.58 0)
@@ -3148,16 +3353,16 @@
 		)
 		(uuid "69f75a47-61c0-569f-b8ba-c551981071f5")
 	)
-	(text "Harlequin-FN Rev0: Don Superfo's Superfo Harlequin 128 Issue 4B (a ZX Spectrum 128 clone, 74HC logic for the ULA), re-laid\nout in SMD for a 48K / 48K+ case, with FujiNet (RP2354B + ESP32-S3, the FujiNet-ZX Rev0 card's circuit) on the board.\n\n  harlequin  Don's schematic, redrawn from his print (tools/hq_sheet.py): his symbols, wires and labels, his names; our\n             changes drawn in: EAR cut for the XOR (EAR_CMP / Ear), the edge's A15 from the gate (ZX_A15_EDGE), the jack to\n             VIN_JACK, U3 pin 2 low, DN1 as five 1N4148WS, SW3 / SW4's factory links as 0R, J5A / J19 / J20 / U46 off\n  zx-bus     the Z80 bus into the RP: 74LVC245A address and data buffers, 74LVC2G17 strobes, /ROMCS (74LVC1G126),\n             /RESET and /NMI (74LVC2G07), the edge's A15 gate (74AHCT1G32), the EAR XOR (74AHCT1G86), the LA header\n  rp-core    the RP2354B: GPIOs, supplies, core regulator, crystal, SWD, RUN / BOOTSEL, USB to the S3\n  ports      the 74LVC165: FujiNet button, card-off DIP, the card's fixed settings\n  fujinet    ESP32-S3-WROOM-1, microSD, the WS2812 status LED\n  usb        USB-C, CP2102N, auto-program\n  power      9 V in, the TPS54202 (+5V), +5V_FN (board OR USB), TLV62569 (+3V3), AP2112K (+3V3_RP); per-chip decoupling\n\nThe RP2354B GPIO map and the S3's are the card's: the FujiNet-ZX firmware runs unchanged (tools/check_nets.py).\nRoot wires carry our names (ZX_A0, ...); his sheet's pins carry his (A0, ...): KiCad names each net by the root label."
+	(text "Harlequin-FN Rev0: Don Superfo's Superfo Harlequin 128 Issue 4B (a ZX Spectrum 128 clone, 74HC logic for the ULA), re-laid\nout in SMD for a 48K / 48K+ case, with FujiNet (RP2354B + ESP32-S3, the FujiNet-ZX Rev0 card's circuit) on the board.\n\n  harlequin  Don's schematic, redrawn from his print (tools/hq_sheet.py): his symbols, wires and labels, his names; our\n             changes drawn in: EAR cut for the XOR (EAR_CMP / Ear), the edge's A15 from the gate (ZX_A15_EDGE), the jack to\n             VIN_JACK, U3 pin 2 low, DN1 as five 1N4148WS, SW3 / SW4's factory links as 0R, J5A / J19 / J20 / U46 off;\n             RS-232 (U32, J15) and the ESP-01 header off; the flash (U2) and the AY (U54) options, not fitted: the RP\n             serves the ROM and plays the AY into his mix nodes (AY_PWM_R / L)\n  zx-bus     the Z80 bus into the RP: 74LVC245A address and data buffers, 74LVC2G17 strobes, /ROMCS (74LVC1G126)\n             and its read-back, /RESET and /NMI (74LVC2G07), the edge's A15 gate (74AHCT1G32), the EAR XOR (74AHCT1G86),\n             the AY's PWM filters, the LA header\n  rp-core    the RP2354B: GPIOs, supplies, core regulator, crystal, SWD, RUN / BOOTSEL, USB to the S3\n  ports      the 74LVC165: FujiNet button, card-off DIP, JP_FLASH / JP_AY, the card's fixed settings\n  fujinet    ESP32-S3-WROOM-1, microSD, the WS2812 status LED\n  usb        USB-C, CP2102N, auto-program\n  power      9 V in, the TPS54202 (+5V), +5V_FN (board OR USB), TLV62569 (+3V3), AP2112K (+3V3_RP); per-chip decoupling\n\nThe RP2354B GPIO map and the S3's are the card's, plus GP32 (/ROMCS read back) and GP43 / GP46 (the AY's PWM): the\nfirmware's fujizx_harlequin board (tools/check_nets.py).\nRoot wires carry our names (ZX_A0, ...); his sheet's pins carry his (A0, ...): KiCad names each net by the root label."
 		(exclude_from_sim no)
-		(at 30.48 203.2 0)
+		(at 30.48 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
-		(uuid "d5cabedd-4425-50a9-8ec8-c2832e9e66f1")
+		(uuid "0c3c487d-47b7-56d2-8c41-855c68392ef1")
 	)
 	(sheet_instances
 		(path "/"

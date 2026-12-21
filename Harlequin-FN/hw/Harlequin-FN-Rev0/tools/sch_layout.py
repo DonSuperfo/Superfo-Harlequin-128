@@ -26,7 +26,7 @@ GRID = 2.54
 RP_LEFT = {1: list(range(16)), 2: list(range(16, 24)) + [None, 29], 3: [24, 25, 26, 27, 28],
            4: [30, 31, 32, 33, 34, 35, 36, 37, None, 42], 5: [38, None, 39, 40, 41]}
 SPARE_GPIOS = [gpio for gpio in design.RP_UNIT_GPIOS[5] if design.RP_GPIO_NET[gpio] is None]
-RP_RIGHT = {5: [44, None, None, 45, None, None, 47, None, None] + SPARE_GPIOS}
+RP_RIGHT = {5: [44, None, None, None, 45, None, None, None, 47, None, None] + SPARE_GPIOS}
 
 
 def j1pad(ref, num):
@@ -493,10 +493,13 @@ def zx_bus(page):
     pwr_pin(page, page.pin_end('U_DOE', 3), 'GND')
     vcc_cap(page, page.pin_end('U_DOE', 5), 'C_DOE', side=-1)
     # ---- the strobes, CLK, /INT, /RESET and the +5V sense: nine Schmitt channels (five 74LVC2G17s; the fifth's
-    # second channel spare).  The +5V row: +5V -> 10k -> ZX_5V_SNS (100k to GND) -> the channel.
+    # second channel reads /ROMCS back, drawn with its driver).  The +5V row: +5V -> 10k -> ZX_5V_SNS (100k to GND)
+    # -> the channel.
     x_v = snap(x_h + 4 * GRID)                      # /RESET's drop to its driver below
     reset_tap = rd_line = None
     for idx, (n_in, n_out) in enumerate(design.STROBES):
+        if n_in == 'ZX_ROMCS_N':                 # drawn on /ROMCS's own line, with its driver below
+            continue
         ypos = row(R_ST + 2 * idx)
         pkg, chan = design.STROBE_PKGS[idx // 2][0], idx % 2
         a_pad, y_pad = design.CH2G17[chan]
@@ -535,16 +538,6 @@ def zx_bus(page):
               "Strobes, CLK, /INT, /RESET and the board's +5V (10k / 100k: 4.5 V at 5 V) into Schmitt receivers "
               "(5 V-tolerant, Ioff):\nthe RP never sees 5 V, and with FujiNet unpowered (USB off) the bus cannot back-feed "
               "it.", 1.27)
-    a_pad, y_pad = design.CH2G17[1]                  # the spare channel: input to GND, output open
-    yvals = row(R_ST + 2 * len(design.STROBES))
-    dval = pin_place(page, 'U_ST5', 2, a_pad, (x_bi, yvals), fields='abovebelow')
-    dval['hide_fields'] = ('Value',)
-    second = dval['body']
-    ctr_x = round((second[0] + second[2]) / 2, 3)
-    dval['fields'] = [(ctr_x, round(second[1] + 1.0, 3), None), (ctr_x, round(second[1] + 1.0, 3), None)]
-    page.wire(page.pin_end('U_ST5', a_pad, 2), (snap(x_bi - 2 * GRID), yvals))
-    page.rail((snap(x_bi - 2 * GRID), yvals), 'GND', 270)
-    page.nc(page.pin_end('U_ST5', y_pad, 2))
     for kval, (pkg, chans) in enumerate(design.STROBE_PKGS):   # supply units in a row under the strobes
         fit(page, pkg, 5, (snap(x_bo + (2 + 12 * kval) * GRID), row(R_ST + 23)), {5: SOUTH}, unit=3, fields='right')
         pwr_pin(page, page.pin_end(pkg, 2, 3), 'GND')
@@ -585,6 +578,24 @@ def zx_bus(page):
     x_m = snap(x_bi + 2 * GRID)
     fit(page, 'U_ROMCS', 4, (x_m, row(R_RN + 21)), {4: NORTH, 2: SOUTH, 1: EAST}, fields='left')
     page.wire((x_h, y_romcs), (x_m, y_romcs), page.pin_end('U_ROMCS', 4))
+    # /ROMCS read back: the fifth 74LVC2G17's second channel on the same line, 1k in series to GP32 (the card's
+    # image drives GP32): the RP serves the ROM only while Don's decoder holds /ROMCS low and nothing on the edge
+    # holds it high
+    a_pad, y_pad = design.CH2G17[1]
+    dval = pin_place(page, 'U_ST5', 2, a_pad, (snap(x_m + 16 * GRID), y_romcs), fields='abovebelow')
+    dval['hide_fields'] = ('Value',)
+    second = dval['body']
+    ctr_x = round((second[0] + second[2]) / 2, 3)
+    dval['fields'] = [(ctr_x, round(second[1] + 1.0, 3), None), (ctr_x, round(second[1] + 1.0, 3), None)]
+    page.wire((x_m, y_romcs), page.pin_end('U_ST5', a_pad, 2))
+    sense_out = page.pin_end('U_ST5', y_pad, 2)
+    hres(page, 'R_RCSNS', (snap(sense_out[0] + 8 * GRID), y_romcs))
+    page.wire(sense_out, page.pin_end('R_RCSNS', 1))
+    page.label((snap(sense_out[0] + 1.27), y_romcs), 'ROMCS_SNS', 'R')
+    rcs_out = page.pin_end('R_RCSNS', 2)
+    page.wire(rcs_out, (x_e, y_romcs))
+    page.label((snap(rcs_out[0] + 1.27), y_romcs), 'ROMCS_SENSE', 'R')
+    page.hlabel(Pt(x_e, y_romcs, 1, 0), 'ROMCS_SENSE', 'R', 'output')
     pwr_pin(page, page.pin_end('U_ROMCS', 2), design.RP_RAIL, 2 * GRID)
     pwr_pin(page, page.pin_end('U_ROMCS', 3), 'GND')
     vcc_cap(page, page.pin_end('U_ROMCS', 5), 'C_ROMCS')
@@ -600,7 +611,8 @@ def zx_bus(page):
     route2['fields'] = [(snap(x_pull + 17.78), snap(pin_en[1] + GRID), 'left'),
                         (snap(x_pull + 22.84), snap(pin_en[1] + GRID), 'left')]
     page.text((snap(x_h + 3 * GRID), row(R_RN + 18)),
-              "/ROMCS: the flash's /CE behind Don's R7;\nheld HIGH, it pages the ROM out in every ROM set", 1.27)
+              "/ROMCS: the flash's /CE behind Don's R7;\nheld HIGH, it pages the ROM out in every ROM set;\n"
+              "read back, it says when the RP serves it", 1.27)
     # ---- EAR: the comparator (EAR_CMP, from Don's sheet) XOR the RP's tape out (EAR_OUT) -> EAR (his port FE buffer)
     y_ear = row(R_RN + 38)
     ins, gout = gate(page, 'U_EARX', 1, (snap(x_h + 8 * GRID), y_ear), mirror='y', fields='above')
@@ -685,6 +697,30 @@ def zx_bus(page):
         fit(page, 'C_A15', 1, (start[0], snap(start[1] - GRID)), {1: SOUTH}, fields='right')
         page.wire(start, page.pin_end('C_A15', 1))
         pwr_pin(page, page.pin_end('C_A15', 2), 'GND')
+    # ---- the AY, played by the RP (U54 not fitted): its PWM from rp-core (GP44 right, GP45 left) through 2.2k +
+    # 3.3 nF, on to Don's mix nodes (2.2k + 3.3 nF more there, his R54 / R55 1k to GND under them).  In the band
+    # between ROMCS_EN and EAR_OUT: the right channel runs on past the left one's end and drops its cap there
+    x_rc = snap(x_e - 20 * GRID)
+    tee_x = {'R': snap(x_rc - 28 * GRID), 'L': snap(x_rc - 10 * GRID)}
+    for idx, side in enumerate('RL'):
+        ypos = row(R_RN + 28 + 3 * idx)
+        page.hlabel(Pt(x_e, ypos, 1, 0), 'PWM_' + side, 'R', 'input')
+        dval = fit(page, 'R_PWM' + side, 1, (x_rc, ypos), {1: EAST})
+        ctr_x = (page.pin_end('R_PWM' + side, 1)[0] + page.pin_end('R_PWM' + side, 2)[0]) / 2
+        dval['fields'] = [(round(ctr_x - 0.635, 3), snap(ypos - 2.54), 'right'),
+                          (round(ctr_x + 0.635, 3), snap(ypos - 2.54), 'left')]
+        page.wire((x_e, ypos), page.pin_end('R_PWM' + side, 1))
+        page.label((snap(x_e - 1.27), ypos), 'PWM_' + side, 'L')
+        x_tee = tee_x[side]
+        x_ay = snap(x_tee - 6 * GRID)
+        page.wire(page.pin_end('R_PWM' + side, 2), (x_tee, ypos), (x_ay, ypos))
+        tee_cap(page, 'C_PWM' + side, (x_tee, ypos))
+        page.label((snap(x_ay + 1.27), ypos), 'AY_PWM_' + side, 'R')
+        page.hlabel(Pt(x_ay, ypos, -1, 0), 'AY_PWM_' + side, 'L', 'output')
+    page.text((snap(tee_x['L'] + 6 * GRID), row(R_RN + 34)),
+              "The AY, played by the RP (U54 not fitted): its PWM through 2.2k + 3.3 nF\nhere, then 2.2k + 3.3 nF into "
+              "Don's mix nodes (harlequin), whose 1k\n(R54 / R55) to GND loads them as it loads the AY's own channels.",
+              1.27)
     return page
 
 
@@ -717,7 +753,7 @@ def ports(page):
         rows[net] = (ypos, pin)
         key, unit = pu_unit[net]
         side_res(page, key, unit, (x_pd, ypos), design.RP_RAIL, upper=True, show='left' if unit == 1 else False)
-        if net not in ('SR_DIP_OFF', 'SR_NMI'):
+        if net not in ('SR_DIP_OFF', 'SR_NMI', 'SR_FIRE', 'SR_RIGHT'):
             page.wire((x_pd, ypos), pin)
             page.label((snap(x_pd + 1.27), ypos), net, 'R')
     # SER (the card's Kempston-off DIP): tied low -- the Harlequin answers port 1F itself
@@ -729,6 +765,13 @@ def ports(page):
     page.rail(page.pin_end('SW_FNOFF', 6), 'GND', 270)
     for pad in (2, 3, 4, 5):
         page.nc(page.pin_end('SW_FNOFF', pad))
+    # what is fitted in Don's sockets: a solder jumper to GND each, bridged = fitted (RIGHT: the flash; FIRE: the AY)
+    for key, net, where in (('JP_FLASH', 'SR_RIGHT', 'above'), ('JP_AY', 'SR_FIRE', 'below')):
+        ypos, pin = rows[net]                      # FIRE's fields below: the FujiNet button sits on the row above
+        fit(page, key, 1, (x_src, ypos), {1: EAST}, fields=where)
+        page.wire(page.pin_end(key, 1), pin)
+        page.label((snap(x_src + 1.27), ypos), net, 'R')
+        page.rail(page.pin_end(key, 2), 'GND', 270)
     # the FujiNet button, closing to GND
     ypos = rows['SR_NMI'][0]
     fn_sw = fit(page, 'SW_FN', 1, (x_src, ypos), {1: EAST}, fields='above')
@@ -759,7 +802,8 @@ def ports(page):
               "The 74LVC165 (GP39-41, polled every 1 ms) as the card's: H (the first bit out) = RIGHT, then LEFT, DOWN, UP,\n"
               "FIRE, the FujiNet button, DIP +3, card-off, all low when pressed / closed; SER, the ninth bit, is the card's\n"
               "Kempston-off DIP.  Here the joystick inputs and +3 idle high (no FujiNet joystick: the Harlequin's Kempston is\n"
-              "its own, U57 / J9) and SER is tied low (Kempston off): the card's firmware runs unchanged.", 1.27)
+              "its own, U57 / J9) and SER is tied low (Kempston off).  This board's firmware reads RIGHT as JP_FLASH and FIRE\n"
+              "as JP_AY: bridged, a flash is in U2 / an AY in U54, and the RP leaves the ROM / the AY to it.", 1.27)
     return page
 
 
@@ -938,7 +982,7 @@ def power(page):
     rval = lambda kval: design.KEY[kval]
     page.text((x_start, 25.4),
               "Power tree: the Spectrum adapter's 9 V (centre negative) at Don's J4 (VIN_JACK) -> %s SS34 (a reversed\n"
-              "adapter blocks) -> +9V (the edge, RS-232's VP) -> U46 TPS54202 (2 A buck in Don's R-78E's place; 0.596 V x\n"
+              "adapter blocks) -> +9V (the edge) -> U46 TPS54202 (2 A buck in Don's R-78E's place; 0.596 V x\n"
               "(1 + %s 100k / %s 13.3k) = 5.08 V) -> +5V (everything of Don's).  FujiNet: +5V OR USB VBUS (%s 1.1 A fuse)\n"
               "through %s / %s SS14 -> +5V_FN -> %s TLV62569 -> +3V3 (S3, CP2102N, microSD) and %s AP2112K -> +3V3_RP\n"
               "(the RP2354B, the bus buffers).  With the Spectrum off, USB alone runs FujiNet."
@@ -1159,11 +1203,14 @@ def ports_rp(page, x_5v, x_l, y_5v):
         page.label((snap(pnt[0] - 1.27), pnt[1]), net, 'L')
         page.hlabel(Pt(x_l, pnt[1], -1, 0), net, 'L', kind)
     gpio_pin = lambda gitem: page.pin_end(UNIT, design.RP_GPIO_PIN[gitem], 5)
-    for gitem, testpad, net in ((44, 'TP_DBGTX', 'DBG_TX'), (45, 'TP_DBGRX', 'DBG_RX')):
-        pnt = gpio_pin(gitem)
+    for gitem, testpad, net in ((44, 'TP_PWMR', 'PWM_R'), (45, 'TP_PWML', 'PWM_L')):    # the AY's PWM: a probe
+        pnt = gpio_pin(gitem)                                    # pad, and down and out to its RC on zx-bus
         fit(page, testpad, 1, (snap(pnt[0] + 15.24), pnt[1]), {1: WEST}, fields='right')
         page.wire(pnt, page.pin_end(testpad, 1))
         page.label((snap(pnt[0] + 1.27), pnt[1]), net, 'R')
+        tee = (snap(pnt[0] + 7.62), pnt[1])
+        out = page.wire(tee, (tee[0], snap(pnt[1] + 2 * GRID)), (snap(pnt[0] + 22.86), snap(pnt[1] + 2 * GRID)))
+        page.hlabel(Pt(out[0], out[1], 1, 0), net, 'R', 'output')
     pnt = gpio_pin(47)                                     # GP47 -> 680R -> red LED -> GND
     hres(page, 'R_LED', (snap(pnt[0] + 12.7), pnt[1]))
     page.wire(pnt, page.pin_end('R_LED', 1))
@@ -1505,16 +1552,20 @@ out in SMD for a 48K / 48K+ case, with FujiNet (RP2354B + ESP32-S3, the FujiNet-
 
   harlequin  Don's schematic, redrawn from his print (tools/hq_sheet.py): his symbols, wires and labels, his names; our
              changes drawn in: EAR cut for the XOR (EAR_CMP / Ear), the edge's A15 from the gate (ZX_A15_EDGE), the jack to
-             VIN_JACK, U3 pin 2 low, DN1 as five 1N4148WS, SW3 / SW4's factory links as 0R, J5A / J19 / J20 / U46 off
-  zx-bus     the Z80 bus into the RP: 74LVC245A address and data buffers, 74LVC2G17 strobes, /ROMCS (74LVC1G126),
-             /RESET and /NMI (74LVC2G07), the edge's A15 gate (74AHCT1G32), the EAR XOR (74AHCT1G86), the LA header
+             VIN_JACK, U3 pin 2 low, DN1 as five 1N4148WS, SW3 / SW4's factory links as 0R, J5A / J19 / J20 / U46 off;
+             RS-232 (U32, J15) and the ESP-01 header off; the flash (U2) and the AY (U54) options, not fitted: the RP
+             serves the ROM and plays the AY into his mix nodes (AY_PWM_R / L)
+  zx-bus     the Z80 bus into the RP: 74LVC245A address and data buffers, 74LVC2G17 strobes, /ROMCS (74LVC1G126)
+             and its read-back, /RESET and /NMI (74LVC2G07), the edge's A15 gate (74AHCT1G32), the EAR XOR (74AHCT1G86),
+             the AY's PWM filters, the LA header
   rp-core    the RP2354B: GPIOs, supplies, core regulator, crystal, SWD, RUN / BOOTSEL, USB to the S3
-  ports      the 74LVC165: FujiNet button, card-off DIP, the card's fixed settings
+  ports      the 74LVC165: FujiNet button, card-off DIP, JP_FLASH / JP_AY, the card's fixed settings
   fujinet    ESP32-S3-WROOM-1, microSD, the WS2812 status LED
   usb        USB-C, CP2102N, auto-program
   power      9 V in, the TPS54202 (+5V), +5V_FN (board OR USB), TLV62569 (+3V3), AP2112K (+3V3_RP); per-chip decoupling
 
-The RP2354B GPIO map and the S3's are the card's: the FujiNet-ZX firmware runs unchanged (tools/check_nets.py).
+The RP2354B GPIO map and the S3's are the card's, plus GP32 (/ROMCS read back) and GP43 / GP46 (the AY's PWM): the
+firmware's fujizx_harlequin board (tools/check_nets.py).
 Root wires carry our names (ZX_A0, ...); his sheet's pins carry his (A0, ...): KiCad names each net by the root label."""
 
 
@@ -1523,9 +1574,10 @@ POWER_NOTE = """Rails, joined by their power symbols on every sheet: GND, +9V, +
 # the Spectrum side of the RP, top to bottom on zx-bus's right and rp-core's left (None = a 2.54 gap)
 ZX_RP = [('RP_A[0..15]', 'output'), None, ('RP_D[0..7]', 'bidirectional'), None, ('RP_MREQ_N', 'output'),
          ('RP_IORQ_N', 'output'), ('RP_RD_N', 'output'), ('RP_WR_N', 'output'), ('RP_M1_N', 'output'), None,
-         ('RP_CLK', 'output'), ('RP_INT_N', 'output'), ('RP_RESET_N', 'output'), ('RP_PWROK', 'output'), None,
+         ('RP_CLK', 'output'), ('RP_INT_N', 'output'), ('RP_RESET_N', 'output'), ('RP_PWROK', 'output'),
+         ('ROMCS_SENSE', 'output'), None,
          ('DRIVE', 'input'), ('ROMCS_EN', 'input'), ('A15_DENY', 'input'), ('RESET_PULL', 'input'),
-         ('NMI_PULL', 'input'), None, ('EAR_OUT', 'input')]
+         ('NMI_PULL', 'input'), None, ('EAR_OUT', 'input'), ('PWM_R', 'input'), ('PWM_L', 'input')]
 
 
 def root(root_sheet, sheets):
@@ -1539,8 +1591,10 @@ def root(root_sheet, sheets):
     don = {val: key for key, val in hq_val.ours.items()}
     zx_left = ([('ZX_A15_EDGE', outp), None] + [(num, inp) for num in design.ADDR_W] + [None] +
                [(num, inp) for num in design.ADDR_E] + [None] + [(num, bidir) for num in design.DATA] + [None] +
-               [(num, bidir if num == 'ZX_RESET_N' else inp) for num, _out in design.STROBES[:-1]] + [None] +
-               [('ZX_NMI_N', outp), ('ZX_ROMCS_N', outp), None, ('EAR_FE', outp), ('EAR_CMP', inp)])
+               [(num, bidir if num == 'ZX_RESET_N' else inp) for num, _out in design.STROBES
+                if num not in ('ZX_5V_SNS', 'ZX_ROMCS_N')] + [None] +
+               [('ZX_NMI_N', outp), ('ZX_ROMCS_N', outp), None, ('EAR_FE', outp), ('EAR_CMP', inp), None,
+                ('AY_PWM_R', outp), ('AY_PWM_L', outp)])
     x_hq, x_zx, x_rp = 30.48, 132.08, 233.68
     y_top, y_zx = 33.02, 63.5
     height = lambda pins: snap(10.16 + 2.54 * len(pins))

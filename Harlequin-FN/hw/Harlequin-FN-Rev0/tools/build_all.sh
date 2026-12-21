@@ -3,12 +3,14 @@
 # (tools/hq_sheet.py) with our changes drawn in, the FujiNet sheets from tools/design.py + tools/sch_layout.py (drawing
 # checks, netlist parity), KiCad ERC; then the audits: his netlist against design.py (hq_transcribe) and against the
 # drawn sheet (hq_schematic), J3 against the Spectrum's edge (edge_pinout), the netlist against the FujiNet-ZX
-# firmware (check_nets), the bus glue through every Z80 cycle (bus_logic, and its mutation test), the margins.
+# firmware (check_nets), the bus glue through every Z80 cycle (bus_logic, and its mutation test), Don's port
+# decode against the firmware's (hq_decode), the margins.
 # Then the board: LAYOUT=1 regenerates and re-routes it (gen_pcb.py, tools/route_board.sh: hours); without it the
 # routed board on disk is checked as it stands: DRC + parity, the via audit, the layout claims, the fab packages
 # (export.py) and their gates (check_fab.py runs check_gerbers.py and edge_pinout.py).
 # Needs KiCad 10, Python 3 (+ numpy, scipy, pymupdf).
-# check_nets.py / bus_logic.py read $FUJINET_FIRMWARE (default ~/Workspace/fn-zx): pico/zxspectrum's zx_card.h, main.c.
+# check_nets.py / bus_logic.py read $FUJINET_FIRMWARE (default ~/Workspace/fn-harlequin, fujinet-firmware branch
+# zx-harlequin, board fujizx_harlequin): pico/zxspectrum's zx_card.h, main.c.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1           # no __pycache__ in tools/
@@ -24,7 +26,8 @@ kicad-cli sch erc --severity-error --exit-code-violations Harlequin-FN-Rev0.kica
 python3 tools/audit/edge_pinout.py | tail -1  # J3 vs the Spectrum's edge (MAME exp.h, +3 manual ch. 10, k1)
 python3 tools/check_nets.py | tail -1         # netlist vs the FujiNet-ZX firmware (independent of design.py)
 python3 tools/audit/bus_logic.py | tail -1    # the buffers and gates through every Z80 cycle, the RP in reset
-python3 tools/audit/bus_logic_mutants.py | tail -1   # ... and that gate fails on seven broken netlists
+python3 tools/audit/bus_logic_mutants.py | tail -1   # ... and that gate fails on nine broken netlists
+python3 tools/audit/hq_decode.py | tail -1   # Don's port decode as gates = the firmware's, all 65536 ports
 python3 tools/audit/margins.py | tail -1      # levels, loads, read timing, /ROMCS, EAR, /RESET, power
 # ---- the board ----------------------------------------------------------------------------------------------------
 if [ "${LAYOUT:-0}" = 1 ]; then

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bring the routed board's footprint fields (Value, MPN, Manufacturer, LCSC, Datasheet, Description) in
+"""Bring the routed board's footprint fields (Value, MPN, Manufacturer, LCSC, Datasheet, Description, DNP) in
 step with design.py without touching any copper or position: for a sourcing change (an MPN or LCSC code)
 after the board was routed.  The schematic is regenerated first (tools/gen_sch.py); DRC with
 --schematic-parity then proves the two agree.
@@ -28,9 +28,16 @@ for footprint in findall(tree, 'footprint'):
             'Datasheet': datasheet, 'Description': part.desc}
     for prop in findall(footprint, 'property'):
         kval = str(prop[1])
-        if kval in want and want[kval] and str(prop[2]) != want[kval]:
+        if kval in want and want[kval] and str(prop[2]).replace('\\"', '"') != want[kval]:   # the file escapes quotes
             prop[2] = Q(want[kval])
             num += 1
+    attr = find(footprint, 'attr')                  # Do-not-populate follows design.py too (an option socket)
+    if attr and getattr(part, 'dnp', False) != ('dnp' in attr[1:]):
+        if 'dnp' in attr[1:]:
+            attr.remove('dnp')
+        else:
+            attr.append('dnp')
+        num += 1
 # footprint graphics (silk / fab / courtyard, never pads) from the library, for footprints whose drawing
 # changed after routing; and the board's gr_text items from gen_pcb
 import gen_pcb as gen_pcb

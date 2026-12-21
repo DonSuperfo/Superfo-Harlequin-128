@@ -8,6 +8,8 @@
   deny_low     the edge's A15 gate's DENY input tied low (an interface on J3 is not held off in FujiNet's window)
   reset_pp     the /RESET / /NMI driver a push-pull 74LVC2G17 instead of the open-drain 74LVC2G07
   addr_dir     an address '245's DIR on GND (the RP never sees those address lines)
+  sense_gnd    the /ROMCS read-back channel's input on GND (the RP serves the ROM set over an interface's ROM)
+  sense_open   the /ROMCS read-back's 1k left out (GP32 floats: the RP can't tell when to serve)
 
 Usage: python3 tools/audit/bus_logic_mutants.py      exit 1 unless every mutant fails the gate
 """
@@ -55,6 +57,8 @@ def main():
     g126 = sorted(key for key, val in comps.items() if val == '74LVC1G126')[0]
     g32 = next(key for key, val in comps.items() if val == '74AHCT1G32' and 'A15_DENY' in (node_net[(key, '1')], node_net[(key, '2')]))
     g07 = next(key for key, val in comps.items() if val == '74LVC2G07')
+    sense = next((ref, pin) for (ref, pin), net in node_net.items() if net == 'ZX_ROMCS_N' and comps.get(ref) == '74LVC2G17')
+    sense_r = next(ref for (ref, pin), net in node_net.items() if net == 'ROMCS_SENSE' and comps.get(ref) == '1k')
     mutants = {'oe_rail': lambda tval: move_node(tval, data, '19', '+3V3_RP'),
                'oe_rd': lambda tval: move_node(tval, data, '19', 'RP_RD_N'),
                'dir_gnd': lambda tval: move_node(tval, data, '1', 'GND'),
@@ -62,7 +66,9 @@ def main():
                'deny_low': lambda tval: move_node(tval, g32, next(pin for pin in ('1', '2')
                                                              if node_net[(g32, pin)] == 'A15_DENY'), 'GND'),
                'reset_pp': lambda tval: set_value(tval, g07, '74LVC2G17'),
-               'addr_dir': lambda tval: move_node(tval, addr, '1', 'GND')}
+               'addr_dir': lambda tval: move_node(tval, addr, '1', 'GND'),
+               'sense_gnd': lambda tval: move_node(tval, sense[0], sense[1], 'GND'),
+               'sense_open': lambda tval: set_value(tval, sense_r, 'DNP')}
     bad = 0
     for name, val in mutants.items():
         tval = ElementTree.parse(base)

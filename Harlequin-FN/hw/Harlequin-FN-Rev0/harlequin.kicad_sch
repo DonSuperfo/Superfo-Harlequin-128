@@ -918,156 +918,6 @@
 				)
 			)
 		)
-		(symbol "Harlequin-Don:C15"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin C15 (U32 decoupling)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "C15_1_1"
-				(polyline
-					(pts
-						(xy 0.0099 1.2622)
-						(xy 0.0099 0.77)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2791 -0.5099)
-						(xy 2.2989 -0.5099)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2791 0.77)
-						(xy 2.2989 0.77)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.0099 -1.2729)
-						(xy 0.0099 -0.5099)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Harlequin-Don:C16"
 			(pin_numbers
 				(hide yes)
@@ -5026,606 +4876,6 @@
 				)
 				(pin passive line
 					(at 0 -3.81 90)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:C41"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin C41"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "C41_1_1"
-				(polyline
-					(pts
-						(xy -1.2729 -0.0093)
-						(xy -0.756 -0.0093)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4992 -2.2983)
-						(xy 0.4992 2.2796)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.756 -2.2983)
-						(xy -0.756 2.2796)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2622 -0.0093)
-						(xy 0.4992 -0.0093)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:C42"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin C42"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "C42_1_1"
-				(polyline
-					(pts
-						(xy -1.2729 0.0005)
-						(xy -0.756 0.0005)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4992 -2.2885)
-						(xy 0.4992 2.2894)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.756 -2.2885)
-						(xy -0.756 2.2894)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2622 0.0005)
-						(xy 0.4992 0.0005)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:C43"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin C43"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "C43_1_1"
-				(polyline
-					(pts
-						(xy -1.2726 -0.0044)
-						(xy -0.7558 -0.0044)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4994 -2.2934)
-						(xy 0.4994 2.2845)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.7558 -2.2934)
-						(xy -0.7558 2.2845)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2625 -0.0044)
-						(xy 0.4994 -0.0044)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:C44"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin C44"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "C44_1_1"
-				(polyline
-					(pts
-						(xy -1.2726 0.0051)
-						(xy -0.7558 0.0051)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4994 -2.2838)
-						(xy 0.4994 2.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.7558 -2.2838)
-						(xy -0.7558 2.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2625 0.0051)
-						(xy 0.4994 0.0051)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
 					(length 2.54)
 					(name "~"
 						(effects
@@ -9920,238 +9170,6 @@
 				)
 			)
 		)
-		(symbol "Harlequin-Don:D5"
-			(pin_numbers
-				(hide no)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "12V"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:D_SOD-323"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin D5: clamps VP (RS-232 +V) at 12 V (was 1N4742A)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "D5_1_1"
-				(polyline
-					(pts
-						(xy 0.0073 1.2554)
-						(xy -0.7557 1.7723)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.0073 -1.2797)
-						(xy 0.0073 1.2554)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.5424 0.0002)
-						(xy 2.0255 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.0255 -1.2797)
-						(xy 2.0255 1.2554)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.0255 1.2554)
-						(xy 0.0073 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.0073 0.0002)
-						(xy 2.0255 -1.2797)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.7703 -1.7719)
-						(xy 0.0073 -1.2797)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.0073 0.0002)
-						(xy -2.5278 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.0684 0.4924)
-						(xy 2.5424 0.0002)
-						(xy 4.0684 -0.5167)
-						(xy 4.0684 0.4924)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.0538 0.0002)
-						(xy -2.5278 0.4924)
-						(xy -2.5278 -0.5167)
-						(xy -4.0538 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 0 0)
-					(length 3.81)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Harlequin-Don:D6"
 			(pin_numbers
 				(hide yes)
@@ -11437,582 +10455,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:J12"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "ESP-01"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:PinHeader_2x04_P2.54mm_Vertical"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "ESP8266 ESP-01 header on the AY port (option, not fitted)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "J12_1_1"
-				(rectangle
-					(start -5.0832 6.3453)
-					(end 5.0818 -6.3548)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 9.1429 -2.2937)
-						(xy 11.1857 -0.2509)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 9.1429 -0.2509)
-						(xy 11.1857 -2.2937)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -11.1625 0.2414)
-						(xy -9.1442 2.2842)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -11.1625 2.2842)
-						(xy -9.1442 0.2414)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "1"
-					(at -3.3356 2.9832 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "2"
-					(at 2.3744 2.9832 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "3"
-					(at -3.3356 0.4235 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "4"
-					(at 2.3744 0.4235 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "5"
-					(at -3.3356 -2.1362 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "6"
-					(at 2.3744 -2.1362 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "7"
-					(at -3.3356 -4.4991 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "8"
-					(at 2.3744 -4.4991 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(pin passive line
-					(at -10.16 3.81 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 3.81 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 1.27 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 1.27 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -1.27 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -1.27 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -3.81 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -3.81 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:J15"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "RS-232"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:RJ12_Amphenol_54601-x06_Horizontal"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "RS-232 (U32), 6P6C (his BOM: Digi-Key 553-2258-ND)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "J15_1_1"
-				(rectangle
-					(start -1.2725 8.8757)
-					(end 6.3573 -8.8946)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "1"
-					(at 0.5734 5.5629 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "2"
-					(at 0.5734 3.0031 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "3"
-					(at 0.5734 0.4434 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "4"
-					(at 0.5734 -2.1163 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "5"
-					(at 0.5734 -4.676 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "6"
-					(at 0.5734 -7.0388 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(pin passive line
-					(at -6.35 6.35 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 3.81 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 1.27 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -1.27 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -3.81 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -6.35 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -19334,221 +17776,6 @@
 					(pts
 						(xy -1.5197 -0.0029)
 						(xy -2.5287 -0.0029)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:R12"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "470R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin R12"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "R12_1_1"
-				(polyline
-					(pts
-						(xy 2.5516 -0.0146)
-						(xy 1.5178 -0.0146)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.5178 -0.0146)
-						(xy 1.2717 -0.5069)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2717 -0.5069)
-						(xy 0.7548 0.5022)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.7548 0.5022)
-						(xy 0.2626 -0.5069)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.2626 -0.5069)
-						(xy -0.2543 0.5022)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.2543 0.5022)
-						(xy -0.7711 -0.5069)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.7711 -0.5069)
-						(xy -1.2634 0.5022)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2634 0.5022)
-						(xy -1.5342 -0.0146)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.5342 -0.0146)
-						(xy -2.5432 -0.0146)
 					)
 					(stroke
 						(width 0)
@@ -27512,221 +25739,6 @@
 				)
 			)
 		)
-		(symbol "Harlequin-Don:R47"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "470R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin R47"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "R47_1_1"
-				(polyline
-					(pts
-						(xy 2.5516 -0.0097)
-						(xy 1.5178 -0.0097)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.5178 -0.0097)
-						(xy 1.2717 -0.502)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2717 -0.502)
-						(xy 0.7548 0.5071)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.7548 0.5071)
-						(xy 0.2626 -0.502)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.2626 -0.502)
-						(xy -0.2543 0.5071)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.2543 0.5071)
-						(xy -0.7711 -0.502)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.7711 -0.502)
-						(xy -1.2634 0.5071)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2634 0.5071)
-						(xy -1.5342 -0.0097)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.5342 -0.0097)
-						(xy -2.5432 -0.0097)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Harlequin-Don:R48"
 			(pin_numbers
 				(hide yes)
@@ -34594,221 +32606,6 @@
 				)
 			)
 		)
-		(symbol "Harlequin-Don:R8"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "150R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Harlequin R8"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "R8_1_1"
-				(polyline
-					(pts
-						(xy 2.5522 0.0002)
-						(xy 1.5185 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.5185 0.0002)
-						(xy 1.2723 -0.5167)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2723 -0.5167)
-						(xy 0.7555 0.4924)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.7555 0.4924)
-						(xy 0.2632 -0.5167)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.2632 -0.5167)
-						(xy -0.2536 0.4924)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.2536 0.4924)
-						(xy -0.7705 -0.5167)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.7705 -0.5167)
-						(xy -1.2627 0.4924)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2627 0.4924)
-						(xy -1.5335 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.5335 0.0002)
-						(xy -2.5426 0.0002)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Harlequin-Don:R9"
 			(pin_numbers
 				(hide yes)
@@ -37141,7 +34938,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "ROM set: A16-A18 of the flash"
+			(property "Description" "ROM set of a fitted flash (its A16-A18); the RP's own set is chosen in CONFIG"
 				(at 0 0 0)
 				(effects
 					(font
@@ -53256,7 +51053,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "ROM: 512K flash, eight 64K sets chosen by SW2 (Don Superfo's superfo_128_29F040.bin); socketed"
+			(property "Description" "option, not fitted: the RP2354B serves the ROM.  Fit a 512K flash (eight 64K sets by SW2, Don Superfo's superfo_128_29F040.bin) in a socket and bridge JP_FLASH to use it"
 				(at 0 0 0)
 				(effects
 					(font
@@ -66750,1059 +64547,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Harlequin-Don:U32"
-			(pin_numbers
-				(hide no)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "MAX3232"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Harlequin-FN:SOIC-16_3.9x9.9mm_P1.27mm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "RS-232 on J15 (AY port bits)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(symbol "U32_1_1"
-				(rectangle
-					(start -8.878 19.0358)
-					(end 8.8922 -19.0646)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.4182 -5.8476)
-						(xy 8.8922 -6.3644)
-						(xy 10.4182 -6.8567)
-						(xy 10.4182 -5.8476)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.404 -0.7773)
-						(xy -8.878 -1.2696)
-						(xy -10.404 -1.7865)
-						(xy -10.404 -0.7773)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.404 4.3175)
-						(xy -8.878 3.8006)
-						(xy -10.404 3.3083)
-						(xy -10.404 4.3175)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.4182 -10.9177)
-						(xy 8.8922 -11.4346)
-						(xy 10.4182 -11.9515)
-						(xy 10.4182 -10.9177)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.404 -6.3644)
-						(xy -8.878 -5.8476)
-						(xy -8.878 -6.8567)
-						(xy -10.404 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.404 -11.4346)
-						(xy -8.878 -10.9177)
-						(xy -8.878 -11.9515)
-						(xy -10.404 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.4182 3.8006)
-						(xy 8.8922 4.3175)
-						(xy 8.8922 3.3083)
-						(xy 10.4182 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.4182 -1.2696)
-						(xy 8.8922 -0.7773)
-						(xy 8.8922 -1.7865)
-						(xy 10.4182 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.2961 -4.3215)
-						(xy -1.7896 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.7896 -6.3644)
-						(xy 2.2961 -8.3826)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.2961 -8.3826)
-						(xy 2.2961 -4.3215)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.8922 -6.3644)
-						(xy 2.2961 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.878 -6.3644)
-						(xy -2.2819 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2819 1.7824)
-						(xy 1.7792 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.7792 3.8006)
-						(xy -2.2819 5.8434)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2819 5.8434)
-						(xy -2.2819 1.7824)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.878 3.8006)
-						(xy -2.2819 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.8922 3.8006)
-						(xy 2.2961 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.173 3.8006)
-						(xy 2.173 3.899)
-						(xy 2.1238 3.9482)
-						(xy 2.0253 3.9482)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.0253 3.9482)
-						(xy 1.9515 3.9482)
-						(xy 1.8776 3.899)
-						(xy 1.8776 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.8776 3.8006)
-						(xy 1.8776 3.7268)
-						(xy 1.9515 3.6529)
-						(xy 2.0253 3.6529)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.0253 3.6529)
-						(xy 2.1238 3.6529)
-						(xy 2.173 3.7268)
-						(xy 2.173 3.8006)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2819 -3.3124)
-						(xy 1.7792 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.7792 -1.2696)
-						(xy -2.2819 0.7486)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.2819 0.7486)
-						(xy -2.2819 -3.3124)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.878 -1.2696)
-						(xy -2.2819 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.8922 -1.2696)
-						(xy 2.2961 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.0253 -9.3918)
-						(xy -2.0357 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.0357 -11.4346)
-						(xy 2.0253 -13.4775)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.0253 -13.4775)
-						(xy 2.0253 -9.3918)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.6461 -11.4346)
-						(xy 2.0253 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -9.1488 -11.4346)
-						(xy -2.528 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.1342 -11.4346)
-						(xy -2.1342 -11.3608)
-						(xy -2.208 -11.287)
-						(xy -2.2819 -11.287)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.2819 -11.287)
-						(xy -2.3803 -11.287)
-						(xy -2.4295 -11.3608)
-						(xy -2.4295 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.4295 -11.4346)
-						(xy -2.4295 -11.5085)
-						(xy -2.3803 -11.5823)
-						(xy -2.2819 -11.5823)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.2819 -11.5823)
-						(xy -2.208 -11.5823)
-						(xy -2.1342 -11.5085)
-						(xy -2.1342 -11.4346)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.173 -1.2696)
-						(xy 2.173 -1.1958)
-						(xy 2.1238 -1.122)
-						(xy 2.0253 -1.122)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.0253 -1.122)
-						(xy 1.9515 -1.122)
-						(xy 1.8776 -1.1958)
-						(xy 1.8776 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.8776 -1.2696)
-						(xy 1.8776 -1.3681)
-						(xy 1.9515 -1.4173)
-						(xy 2.0253 -1.4173)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.0253 -1.4173)
-						(xy 2.1238 -1.4173)
-						(xy 2.173 -1.3681)
-						(xy 2.173 -1.2696)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -1.888 -6.3644)
-						(xy -1.888 -6.266)
-						(xy -1.9373 -6.1921)
-						(xy -2.0357 -6.1921)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.0357 -6.1921)
-						(xy -2.1096 -6.1921)
-						(xy -2.1834 -6.266)
-						(xy -2.1834 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.1834 -6.3644)
-						(xy -2.1834 -6.4383)
-						(xy -2.1096 -6.5121)
-						(xy -2.0357 -6.5121)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -2.0357 -6.5121)
-						(xy -1.9373 -6.5121)
-						(xy -1.888 -6.4383)
-						(xy -1.888 -6.3644)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "C1+"
-					(at -7.0075 15.8214 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "VCC"
-					(at 2.4438 15.8214 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "C1-"
-					(at -7.0075 13.2617 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "V+"
-					(at 4.2159 13.2617 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "C2+"
-					(at -7.0075 10.702 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "C2-"
-					(at -7.0075 8.1423 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "GND"
-					(at -7.0075 -17.2579 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(text "V-"
-					(at 4.8066 -17.2579 0)
-					(effects
-						(font
-							(size 1.55 1.55)
-						)
-						(justify left bottom)
-					)
-				)
-				(pin passive line
-					(at -13.97 16.51 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 13.97 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 13.97 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 11.43 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 8.89 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -16.51 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -1.27 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -11.43 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -11.43 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -1.27 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 3.81 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -6.35 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -6.35 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 3.81 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -16.51 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 16.51 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -85667,7 +82411,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "PSG; socketed"
+			(property "Description" "option, not fitted: the RP2354B plays the AY.  Fit an AY-3-8910 / YM2149 in a socket and bridge JP_AY to use it"
 				(at 0 0 0)
 				(effects
 					(font
@@ -98920,6 +95664,163 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -99668,108 +96569,6 @@
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:C15")
-		(at 175.26 467.36 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "304bea83-3205-5375-9ef1-a2994eb68203")
-		(property "Reference" "C15"
-			(at 177.8296 464.9292 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "100nF"
-			(at 177.8296 470.0486 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin C15 (U32 decoupling)"
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 175.26 467.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "63d0b856-c5df-5993-b27e-9534e9c0fa8e")
-		)
-		(pin "2"
-			(uuid "e9b2db10-a367-5fd1-95ed-e84dbd3bdf24")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -102422,414 +99221,6 @@
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
 					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:C41")
-		(at 533.4 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "532b238a-34b7-5bab-93eb-ea93504c49eb")
-		(property "Reference" "C41"
-			(at 529.6905 75.853 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "100nF"
-			(at 534.8099 75.853 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin C41"
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 533.4 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f7e7a0bf-1057-51ea-8b86-1209160c7fcb")
-		)
-		(pin "2"
-			(uuid "b9652699-bbe7-56c1-9fe8-8eac7b5e5822")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "C41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:C42")
-		(at 533.4 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "86953d69-a2c2-558f-8189-65f720ccafc3")
-		(property "Reference" "C42"
-			(at 529.6905 80.9724 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "100nF"
-			(at 534.8099 80.9724 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin C42"
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 533.4 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fd5ea4cc-811a-5d03-946a-06f4e08373c7")
-		)
-		(pin "2"
-			(uuid "ce224975-1458-5e51-85f4-8f99ec9d33cc")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:C43")
-		(at 571.5 78.74 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "320fa6c0-45b8-5c14-aca0-d42189dfb7c3")
-		(property "Reference" "C43"
-			(at 567.6923 78.4127 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "100nF"
-			(at 572.8117 78.4127 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin C43"
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 571.5 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "128db423-747f-5322-8881-b863117afcc0")
-		)
-		(pin "2"
-			(uuid "aed89e33-a0e8-52a7-9fd4-707d28865fe7")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:C44")
-		(at 571.5 109.22 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5321f5f2-673f-503d-b0d4-f3802031ddf4")
-		(property "Reference" "C44"
-			(at 567.6923 108.7354 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "100nF"
-			(at 572.8117 108.7354 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin C44"
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 571.5 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bdcdaaa0-ea1b-575a-9051-6987ff14457a")
-		)
-		(pin "2"
-			(uuid "116c406e-aedc-5c60-bf6b-43bb27574d83")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -105692,108 +102083,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Harlequin-Don:D5")
-		(at 590.55 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "aa9044f3-2045-50e2-9d7f-002546d34fd4")
-		(property "Reference" "D5"
-			(at 590.5327 116.4146 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "12V"
-			(at 588.1699 122.7154 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:D_SOD-323"
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin D5: clamps VP (RS-232 +V) at 12 V (was 1N4742A)"
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "BZT52C12S"
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14643"
-			(at 590.55 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4325ef4e-be27-5662-8942-c833ef49bb16")
-		)
-		(pin "1"
-			(uuid "0389f014-9e56-57ef-a95c-132fc34a502e")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Harlequin-Don:D6")
 		(at 565.15 142.24 0)
 		(unit 1)
@@ -106450,200 +102739,6 @@
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
 					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:J12")
-		(at 480.06 123.19 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "eb36e4c0-679f-5b3d-bfc8-8967b39da59b")
-		(property "Reference" "J12"
-			(at 474.9523 116.2688 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "ESP-01"
-			(at 474.9523 131.627 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:PinHeader_2x04_P2.54mm_Vertical"
-			(at 480.06 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "ESP8266 ESP-01 header on the AY port (option, not fitted)"
-			(at 480.06 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9d2408ec-19ae-587b-a76f-5dd3fde65ca9")
-		)
-		(pin "2"
-			(uuid "3a2ba9a4-d379-5728-af88-1b5a4a1afaa9")
-		)
-		(pin "3"
-			(uuid "88e64dd2-1497-51a6-9dd9-51689b73cd67")
-		)
-		(pin "4"
-			(uuid "a267e38e-6608-518f-aa15-bae767681fdc")
-		)
-		(pin "5"
-			(uuid "510e2ede-4487-5482-bced-fb120a767311")
-		)
-		(pin "6"
-			(uuid "3c38ed9e-031e-50c4-826d-f4d077a2c2a0")
-		)
-		(pin "7"
-			(uuid "f46d0bd6-2dd5-581f-b564-44a1b6ad8c42")
-		)
-		(pin "8"
-			(uuid "4d3cb21b-ba9b-560b-bab7-9aeb9abc062f")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:J15")
-		(at 590.55 95.25 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "027937a1-7a91-54b4-a0fb-4a5f5e8a9dc9")
-		(property "Reference" "J15"
-			(at 589.3513 85.9461 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "RS-232"
-			(at 589.3513 106.2268 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:RJ12_Amphenol_54601-x06_Horizontal"
-			(at 590.55 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 590.55 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "RS-232 (U32), 6P6C (his BOM: Digi-Key 553-2258-ND)"
-			(at 590.55 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "54601-906WPLF"
-			(at 590.55 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Amphenol ICC (FCI)"
-			(at 590.55 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e29824a6-1121-5d36-bebe-c3cd78b820d5")
-		)
-		(pin "2"
-			(uuid "a35a492d-66aa-5911-a55d-fb535f94c417")
-		)
-		(pin "3"
-			(uuid "aac8891f-5fcd-5dd5-9d47-8c80e819b4fe")
-		)
-		(pin "4"
-			(uuid "3dc63981-4f72-5474-8873-fada903eb6aa")
-		)
-		(pin "5"
-			(uuid "041a7c45-0b42-51ba-9f9c-fc7c9ebc9e81")
-		)
-		(pin "6"
-			(uuid "fe1eb1c8-fa65-5879-ad9d-ec0b5f106c99")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -108629,108 +104724,6 @@
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Harlequin-Don:R12")
-		(at 464.82 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e82d11b9-def1-5ac9-b468-c404dd297979")
-		(property "Reference" "R12"
-			(at 459.7909 123.9479 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "470R"
-			(at 466.0917 123.9479 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin R12"
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "0603WAF4700T5E"
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C23179"
-			(at 464.82 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4f09d941-d700-5050-b277-21280c3c48fa")
-		)
-		(pin "2"
-			(uuid "2d211e95-26d4-5578-a979-1c95be85d315")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -112511,108 +108504,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Harlequin-Don:R47")
-		(at 464.82 127 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "91aa2b0f-d108-5127-9bcc-8ed25f7cf4a8")
-		(property "Reference" "R47"
-			(at 459.7909 126.5076 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "470R"
-			(at 466.0917 126.5076 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin R47"
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "0603WAF4700T5E"
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C23179"
-			(at 464.82 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2b296cdf-ab8a-5a8c-b3e0-ca5e0f48c156")
-		)
-		(pin "2"
-			(uuid "336c0cd2-1604-5d21-a70c-b1b27d0c9987")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "R47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Harlequin-Don:R48")
 		(at 53.34 149.86 0)
 		(unit 1)
@@ -115877,108 +111768,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Harlequin-Don:R8")
-		(at 579.12 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "03a54ff8-4b48-5039-9776-24eb1c9bac32")
-		(property "Reference" "R8"
-			(at 576.3559 118.0409 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "150R"
-			(at 576.3559 122.1758 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Harlequin R8"
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "0603WAF1500T5E"
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C22808"
-			(at 579.12 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3c68d8a0-97cb-5f72-8e69-628e0c936b18")
-		)
-		(pin "2"
-			(uuid "6322ac1d-3006-5245-96f1-da9e268406c2")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Harlequin-Don:R9")
 		(at 302.26 132.08 0)
 		(unit 1)
@@ -116588,7 +112377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ROM set: A16-A18 of the flash"
+		(property "Description" "ROM set of a fitted flash (its A16-A18); the RP's own set is chosen in CONFIG"
 			(at 523.24 200.66 0)
 			(effects
 				(font
@@ -119976,7 +115765,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e5e759ac-b85f-5ada-bad6-518b347f87fb")
 		(property "Reference" "U2"
 			(at 436.9505 149.3481 0)
@@ -120016,7 +115805,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ROM: 512K flash, eight 64K sets chosen by SW2 (Don Superfo's superfo_128_29F040.bin); socketed"
+		(property "Description" "option, not fitted: the RP2354B serves the ROM.  Fit a 512K flash (eight 64K sets by SW2, Don Superfo's superfo_128_29F040.bin) in a socket and bridge JP_FLASH to use it"
 			(at 444.5 180.34 0)
 			(effects
 				(font
@@ -124879,150 +120668,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Harlequin-Don:U32")
-		(at 552.45 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "34d33c42-33b3-5c27-bcb6-a28b48c76ead")
-		(property "Reference" "U32"
-			(at 543.2766 73.1475 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "MAX3232"
-			(at 543.2766 113.7091 0)
-			(effects
-				(font
-					(size 1.55 1.55)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Harlequin-FN:SOIC-16_3.9x9.9mm_P1.27mm"
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "RS-232 on J15 (AY port bits)"
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "MAX3232EIDR"
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C193666"
-			(at 552.45 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ec320b5d-560a-5a78-b5bd-ca68ae5658f7")
-		)
-		(pin "2"
-			(uuid "356520f2-18e1-5475-8b3d-599b1de57a5b")
-		)
-		(pin "3"
-			(uuid "93d3c564-8711-5977-9331-841211f55a53")
-		)
-		(pin "4"
-			(uuid "ce66241b-fda1-573c-8fe4-0c42954b8e9b")
-		)
-		(pin "5"
-			(uuid "4c8c99e5-07ac-5cc3-a85b-29da5aae561e")
-		)
-		(pin "6"
-			(uuid "582aae1d-0d75-5ad2-afd0-398e2613747a")
-		)
-		(pin "7"
-			(uuid "de6fb0f3-0b47-57b3-a290-38f021a25eb8")
-		)
-		(pin "8"
-			(uuid "c5d2e377-34c4-5dbd-a6e0-d966ff69bba7")
-		)
-		(pin "9"
-			(uuid "9cf8e9f8-b18d-504b-a295-3dfdf2d34ff6")
-		)
-		(pin "10"
-			(uuid "438974eb-53e0-5c1f-a0a1-b2e742fbbca0")
-		)
-		(pin "11"
-			(uuid "cfab3ed8-946e-584c-9587-3166cd117b86")
-		)
-		(pin "12"
-			(uuid "fca9537e-f558-5570-ae42-a712845499ed")
-		)
-		(pin "13"
-			(uuid "c65edb37-6a26-5b6d-9486-5684343f455b")
-		)
-		(pin "14"
-			(uuid "70585f29-9d5d-5318-ab19-af05937c0e2f")
-		)
-		(pin "15"
-			(uuid "66a8505d-4279-529e-8243-8a59ceed8bb0")
-		)
-		(pin "16"
-			(uuid "881fa977-be82-522f-b7e9-88ff9b18d00f")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "U32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Harlequin-Don:U33")
 		(at 121.92 226.06 0)
 		(unit 1)
@@ -129165,7 +124810,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "99b35e73-2dee-5a17-9f97-d92ee485e589")
 		(property "Reference" "U54"
 			(at 421.7891 72.3599 0)
@@ -129205,7 +124850,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "PSG; socketed"
+		(property "Description" "option, not fitted: the RP2354B plays the AY.  Fit an AY-3-8910 / YM2149 in a socket and bridge JP_AY to use it"
 			(at 429.26 97.79 0)
 			(effects
 				(font
@@ -133216,6 +128861,414 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 698.5 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "27fd1f98-a602-55f1-8c1c-9775ea41275e")
+		(property "Reference" "R140"
+			(at 695.96 142.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 697.23 147.78 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "the RP's AY into his R mix node"
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 698.5 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bbbc613e-b982-5b7d-8a35-1a8a9819c9d8")
+		)
+		(pin "2"
+			(uuid "c140e126-169a-5c1b-b07f-369c7d742fe5")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "R140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 715.01 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d6acff43-8b66-5cb6-b465-167a675247eb")
+		(property "Reference" "C151"
+			(at 717.55 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "3.3nF"
+			(at 717.55 149.86 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "second RC pole of the RP's AY (R)"
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B332KB8NNNC"
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1613"
+			(at 715.01 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "972e2fb5-c83e-5391-8880-50aac046ca09")
+		)
+		(pin "2"
+			(uuid "a284ed9e-14ce-5829-a18e-c7ed55589f08")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "C151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 698.5 160.02 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d35b3a87-90cf-577e-8d22-23fc05f677f3")
+		(property "Reference" "R141"
+			(at 695.96 158.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 697.23 163.02 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:R_0603_1608Metric"
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "the RP's AY into his L mix node"
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 698.5 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6dae0b3c-489d-564c-9bb4-5d96379f69b9")
+		)
+		(pin "2"
+			(uuid "b39a15ae-09b3-57ce-93bd-8ede6d6c8317")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "R141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 715.01 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "093ef8bc-d5d0-56ed-bffc-21648356553e")
+		(property "Reference" "C152"
+			(at 717.55 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "3.3nF"
+			(at 717.55 165.1 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Harlequin-FN:C_0603_1608Metric"
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "second RC pole of the RP's AY (L)"
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B332KB8NNNC"
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1613"
+			(at 715.01 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16ba22fe-f037-5a6f-8236-042fca9ac48f")
+		)
+		(pin "2"
+			(uuid "db0b1f19-61b1-5684-af4c-9173d8a608e7")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "C152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 393.7 256.54 0)
 		(unit 1)
@@ -135770,75 +131823,6 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 566.42 73.66 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "6d0cd36d-3cd6-5119-8b33-884f3b291822")
-		(property "Reference" "#PWR1038"
-			(at 566.42 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 566.42 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 566.42 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 566.42 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d274ed75-eed4-50a6-a7f7-3b6eb2410100")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
 		(at 548.64 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -135846,7 +131830,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e924d705-0c11-530a-9592-ca9309b03747")
-		(property "Reference" "#PWR1039"
+		(property "Reference" "#PWR1038"
 			(at 548.64 154.94 0)
 			(effects
 				(font
@@ -135900,7 +131884,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1039")
+					(reference "#PWR1038")
 					(unit 1)
 				)
 			)
@@ -135915,7 +131899,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "fedd0f85-0881-5523-a0ae-0bdeaf1a969d")
-		(property "Reference" "#PWR1040"
+		(property "Reference" "#PWR1039"
 			(at 414.02 190.5 0)
 			(effects
 				(font
@@ -135969,7 +131953,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1040")
+					(reference "#PWR1039")
 					(unit 1)
 				)
 			)
@@ -135984,7 +131968,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "57acf4c2-6126-575a-9a6c-cdec88f43c8f")
-		(property "Reference" "#PWR1041"
+		(property "Reference" "#PWR1040"
 			(at 302.26 86.36 0)
 			(effects
 				(font
@@ -136038,7 +132022,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1041")
+					(reference "#PWR1040")
 					(unit 1)
 				)
 			)
@@ -136053,7 +132037,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "460de30f-c6f2-5967-a555-23950bb31531")
-		(property "Reference" "#PWR1042"
+		(property "Reference" "#PWR1041"
 			(at 60.96 134.62 0)
 			(effects
 				(font
@@ -136107,76 +132091,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+9V")
-		(at 574.04 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "20e7913d-035c-58b1-b400-1a229563a7d8")
-		(property "Reference" "#PWR1043"
-			(at 574.04 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "+9V"
-			(at 574.04 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 574.04 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 574.04 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 574.04 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "47d026c1-30b0-5dec-961b-14011797b40c")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1043")
+					(reference "#PWR1041")
 					(unit 1)
 				)
 			)
@@ -136191,7 +132106,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "c315f2f7-d43b-5431-a7c3-e01df7230824")
-		(property "Reference" "#PWR1044"
+		(property "Reference" "#PWR1042"
 			(at 353.06 124.46 0)
 			(effects
 				(font
@@ -136245,7 +132160,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1044")
+					(reference "#PWR1042")
 					(unit 1)
 				)
 			)
@@ -136260,7 +132175,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "f53dbb4c-b454-5644-9920-d44e77744cb1")
-		(property "Reference" "#PWR1045"
+		(property "Reference" "#PWR1043"
 			(at 604.52 175.26 0)
 			(effects
 				(font
@@ -136314,7 +132229,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1045")
+					(reference "#PWR1043")
 					(unit 1)
 				)
 			)
@@ -136329,7 +132244,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ab6d573d-54a5-5fc1-a29d-63128b0bc4e2")
-		(property "Reference" "#PWR1046"
+		(property "Reference" "#PWR1044"
 			(at 523.24 391.16 0)
 			(effects
 				(font
@@ -136383,7 +132298,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1046")
+					(reference "#PWR1044")
 					(unit 1)
 				)
 			)
@@ -136398,7 +132313,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "7dc728b5-ee33-59de-bde4-81cf3c0fa716")
-		(property "Reference" "#PWR1047"
+		(property "Reference" "#PWR1045"
 			(at 513.08 187.96 0)
 			(effects
 				(font
@@ -136453,7 +132368,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1047")
+					(reference "#PWR1045")
 					(unit 1)
 				)
 			)
@@ -136468,7 +132383,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "07561dce-300d-5fb5-a57f-a2886a8d4e10")
-		(property "Reference" "#PWR1048"
+		(property "Reference" "#PWR1046"
 			(at 353.06 185.42 0)
 			(effects
 				(font
@@ -136523,7 +132438,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1048")
+					(reference "#PWR1046")
 					(unit 1)
 				)
 			)
@@ -136538,7 +132453,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4dca7cd3-2eb4-53dc-80cc-f24b90098564")
-		(property "Reference" "#PWR1049"
+		(property "Reference" "#PWR1047"
 			(at 314.96 246.38 0)
 			(effects
 				(font
@@ -136593,7 +132508,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1049")
+					(reference "#PWR1047")
 					(unit 1)
 				)
 			)
@@ -136608,7 +132523,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "4b0bf8ea-241f-5c6b-80a2-c6dfbabd228b")
-		(property "Reference" "#PWR1050"
+		(property "Reference" "#PWR1048"
 			(at 223.52 279.4 0)
 			(effects
 				(font
@@ -136663,7 +132578,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1050")
+					(reference "#PWR1048")
 					(unit 1)
 				)
 			)
@@ -136678,7 +132593,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "a8b7df30-e016-522c-a7d6-07c2b2f6a383")
-		(property "Reference" "#PWR1051"
+		(property "Reference" "#PWR1049"
 			(at 314.96 281.94 0)
 			(effects
 				(font
@@ -136733,7 +132648,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1051")
+					(reference "#PWR1049")
 					(unit 1)
 				)
 			)
@@ -136748,7 +132663,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "dc4d3bb1-f41b-5004-b183-ee60561316fc")
-		(property "Reference" "#PWR1052"
+		(property "Reference" "#PWR1050"
 			(at 292.1 429.26 0)
 			(effects
 				(font
@@ -136803,7 +132718,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1052")
+					(reference "#PWR1050")
 					(unit 1)
 				)
 			)
@@ -136818,7 +132733,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "f5000f7f-3aef-582e-9009-55e64ae16154")
-		(property "Reference" "#PWR1053"
+		(property "Reference" "#PWR1051"
 			(at 162.56 284.48 0)
 			(effects
 				(font
@@ -136873,7 +132788,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1053")
+					(reference "#PWR1051")
 					(unit 1)
 				)
 			)
@@ -136888,7 +132803,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "df0f5a6c-ada6-5646-8413-8b5f7a491c5b")
-		(property "Reference" "#PWR1054"
+		(property "Reference" "#PWR1052"
 			(at 132.08 243.84 0)
 			(effects
 				(font
@@ -136943,7 +132858,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1054")
+					(reference "#PWR1052")
 					(unit 1)
 				)
 			)
@@ -136958,7 +132873,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b6da7e09-4618-5f5f-ac19-a637d13ef3a8")
-		(property "Reference" "#PWR1055"
+		(property "Reference" "#PWR1053"
 			(at 137.16 289.56 0)
 			(effects
 				(font
@@ -137013,7 +132928,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1055")
+					(reference "#PWR1053")
 					(unit 1)
 				)
 			)
@@ -137028,7 +132943,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "55b98a52-6cd4-5da7-b2ae-3def7cb4a2cd")
-		(property "Reference" "#PWR1056"
+		(property "Reference" "#PWR1054"
 			(at 162.56 314.96 0)
 			(effects
 				(font
@@ -137083,7 +132998,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1056")
+					(reference "#PWR1054")
 					(unit 1)
 				)
 			)
@@ -137098,7 +133013,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "fe935789-0b68-5f35-9b5c-a7be3583150f")
-		(property "Reference" "#PWR1057"
+		(property "Reference" "#PWR1055"
 			(at 157.48 205.74 0)
 			(effects
 				(font
@@ -137153,7 +133068,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1057")
+					(reference "#PWR1055")
 					(unit 1)
 				)
 			)
@@ -137168,7 +133083,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d9997c68-8655-534a-807f-7750b8612a2b")
-		(property "Reference" "#PWR1058"
+		(property "Reference" "#PWR1056"
 			(at 134.62 175.26 0)
 			(effects
 				(font
@@ -137223,7 +133138,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1058")
+					(reference "#PWR1056")
 					(unit 1)
 				)
 			)
@@ -137238,7 +133153,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "baa02457-404a-5adc-bd34-f2ce5d6ed46b")
-		(property "Reference" "#PWR1059"
+		(property "Reference" "#PWR1057"
 			(at 231.14 76.2 0)
 			(effects
 				(font
@@ -137293,7 +133208,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1059")
+					(reference "#PWR1057")
 					(unit 1)
 				)
 			)
@@ -137308,7 +133223,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "115c9410-f1eb-5aa5-b137-4c41bb227fb4")
-		(property "Reference" "#PWR1060"
+		(property "Reference" "#PWR1058"
 			(at 289.56 101.6 0)
 			(effects
 				(font
@@ -137363,7 +133278,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1060")
+					(reference "#PWR1058")
 					(unit 1)
 				)
 			)
@@ -137378,7 +133293,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8f4bf60d-11ab-5bb8-90ab-b7be252ae5b4")
-		(property "Reference" "#PWR1061"
+		(property "Reference" "#PWR1059"
 			(at 243.84 88.9 0)
 			(effects
 				(font
@@ -137433,7 +133348,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1061")
+					(reference "#PWR1059")
 					(unit 1)
 				)
 			)
@@ -137448,7 +133363,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "af434ccd-deb0-56c9-9517-9aeb84278f4b")
-		(property "Reference" "#PWR1062"
+		(property "Reference" "#PWR1060"
 			(at 203.2 101.6 0)
 			(effects
 				(font
@@ -137503,7 +133418,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1062")
+					(reference "#PWR1060")
 					(unit 1)
 				)
 			)
@@ -137518,7 +133433,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "2752b4d9-3e78-5934-b020-0faf0625eee8")
-		(property "Reference" "#PWR1063"
+		(property "Reference" "#PWR1061"
 			(at 314.96 96.52 0)
 			(effects
 				(font
@@ -137573,7 +133488,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1063")
+					(reference "#PWR1061")
 					(unit 1)
 				)
 			)
@@ -137588,7 +133503,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "865d4c1a-9157-5ea8-893f-774593df7cc2")
-		(property "Reference" "#PWR1064"
+		(property "Reference" "#PWR1062"
 			(at 111.76 175.26 0)
 			(effects
 				(font
@@ -137643,7 +133558,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1064")
+					(reference "#PWR1062")
 					(unit 1)
 				)
 			)
@@ -137658,7 +133573,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "32e7ce8e-acac-5af4-b225-f4d3154760c4")
-		(property "Reference" "#PWR1065"
+		(property "Reference" "#PWR1063"
 			(at 78.74 175.26 0)
 			(effects
 				(font
@@ -137713,7 +133628,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1065")
+					(reference "#PWR1063")
 					(unit 1)
 				)
 			)
@@ -137728,7 +133643,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "aba9fc87-35a2-5ad3-964f-0df9c4638d5e")
-		(property "Reference" "#PWR1066"
+		(property "Reference" "#PWR1064"
 			(at 121.92 101.6 0)
 			(effects
 				(font
@@ -137783,7 +133698,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1066")
+					(reference "#PWR1064")
 					(unit 1)
 				)
 			)
@@ -137798,7 +133713,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "753b74e2-82ab-5ce6-948e-a74b066bcc55")
-		(property "Reference" "#PWR1067"
+		(property "Reference" "#PWR1065"
 			(at 50.8 109.22 0)
 			(effects
 				(font
@@ -137853,7 +133768,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1067")
+					(reference "#PWR1065")
 					(unit 1)
 				)
 			)
@@ -137868,7 +133783,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "214aae96-47b1-572f-9086-5da49184038d")
-		(property "Reference" "#PWR1068"
+		(property "Reference" "#PWR1066"
 			(at 139.7 81.28 0)
 			(effects
 				(font
@@ -137923,7 +133838,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1068")
+					(reference "#PWR1066")
 					(unit 1)
 				)
 			)
@@ -137938,7 +133853,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "f6f6c9d1-6bf9-5cf1-af23-9d0df32dfacd")
-		(property "Reference" "#PWR1069"
+		(property "Reference" "#PWR1067"
 			(at 129.54 81.28 0)
 			(effects
 				(font
@@ -137993,7 +133908,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1069")
+					(reference "#PWR1067")
 					(unit 1)
 				)
 			)
@@ -138008,7 +133923,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "35932213-4439-5daf-8e96-26366011b912")
-		(property "Reference" "#PWR1070"
+		(property "Reference" "#PWR1068"
 			(at 149.86 109.22 0)
 			(effects
 				(font
@@ -138063,7 +133978,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1070")
+					(reference "#PWR1068")
 					(unit 1)
 				)
 			)
@@ -138078,7 +133993,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "afc9e980-276d-598e-bc01-d9e69307043a")
-		(property "Reference" "#PWR1071"
+		(property "Reference" "#PWR1069"
 			(at 274.32 93.98 0)
 			(effects
 				(font
@@ -138133,7 +134048,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1071")
+					(reference "#PWR1069")
 					(unit 1)
 				)
 			)
@@ -138148,7 +134063,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "079b03a4-74d0-5e31-9a6f-e1af2583eada")
-		(property "Reference" "#PWR1072"
+		(property "Reference" "#PWR1070"
 			(at 58.42 152.4 0)
 			(effects
 				(font
@@ -138203,7 +134118,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1072")
+					(reference "#PWR1070")
 					(unit 1)
 				)
 			)
@@ -138218,7 +134133,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "154f913c-7d09-5262-85e1-7a4b5324bf69")
-		(property "Reference" "#PWR1073"
+		(property "Reference" "#PWR1071"
 			(at 38.1 383.54 0)
 			(effects
 				(font
@@ -138273,7 +134188,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1073")
+					(reference "#PWR1071")
 					(unit 1)
 				)
 			)
@@ -138288,7 +134203,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6c830c4f-c4f0-569b-a711-c18b098c045f")
-		(property "Reference" "#PWR1074"
+		(property "Reference" "#PWR1072"
 			(at 370.84 241.3 0)
 			(effects
 				(font
@@ -138343,7 +134258,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1074")
+					(reference "#PWR1072")
 					(unit 1)
 				)
 			)
@@ -138358,7 +134273,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "0663b6ef-f75e-5113-84c1-a6b4ba0737c3")
-		(property "Reference" "#PWR1075"
+		(property "Reference" "#PWR1073"
 			(at 497.84 93.98 0)
 			(effects
 				(font
@@ -138413,7 +134328,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1075")
+					(reference "#PWR1073")
 					(unit 1)
 				)
 			)
@@ -138428,7 +134343,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e938dda3-d2d2-5fe0-81c8-69c67982c80e")
-		(property "Reference" "#PWR1076"
+		(property "Reference" "#PWR1074"
 			(at 220.98 477.52 0)
 			(effects
 				(font
@@ -138483,7 +134398,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1076")
+					(reference "#PWR1074")
 					(unit 1)
 				)
 			)
@@ -138498,7 +134413,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "99119d0a-811c-58ea-83de-5c3b878a8a22")
-		(property "Reference" "#PWR1077"
+		(property "Reference" "#PWR1075"
 			(at 477.52 429.26 0)
 			(effects
 				(font
@@ -138553,7 +134468,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1077")
+					(reference "#PWR1075")
 					(unit 1)
 				)
 			)
@@ -138568,7 +134483,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8f62c4ea-c562-52f9-83bd-b052af5a13f1")
-		(property "Reference" "#PWR1078"
+		(property "Reference" "#PWR1076"
 			(at 495.3 429.26 0)
 			(effects
 				(font
@@ -138623,7 +134538,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1078")
+					(reference "#PWR1076")
 					(unit 1)
 				)
 			)
@@ -138638,7 +134553,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "cb576743-6417-506f-9c15-02c414bf3212")
-		(property "Reference" "#PWR1079"
+		(property "Reference" "#PWR1077"
 			(at 474.98 104.14 0)
 			(effects
 				(font
@@ -138693,7 +134608,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1079")
+					(reference "#PWR1077")
 					(unit 1)
 				)
 			)
@@ -138708,7 +134623,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "a6483897-6519-5aea-951f-c0f34eedd21b")
-		(property "Reference" "#PWR1080"
+		(property "Reference" "#PWR1078"
 			(at 76.2 474.98 0)
 			(effects
 				(font
@@ -138763,7 +134678,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1080")
+					(reference "#PWR1078")
 					(unit 1)
 				)
 			)
@@ -138778,7 +134693,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "8e4992aa-11c6-5764-bb6b-e5a0167673ec")
-		(property "Reference" "#PWR1081"
+		(property "Reference" "#PWR1079"
 			(at 63.5 474.98 0)
 			(effects
 				(font
@@ -138833,7 +134748,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1081")
+					(reference "#PWR1079")
 					(unit 1)
 				)
 			)
@@ -138848,7 +134763,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "002339e9-2aa1-5e57-b72f-ea53cfa06cb1")
-		(property "Reference" "#PWR1082"
+		(property "Reference" "#PWR1080"
 			(at 109.22 474.98 0)
 			(effects
 				(font
@@ -138903,7 +134818,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1082")
+					(reference "#PWR1080")
 					(unit 1)
 				)
 			)
@@ -138918,7 +134833,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "7a910640-3500-59c9-8458-efb4adab3452")
-		(property "Reference" "#PWR1083"
+		(property "Reference" "#PWR1081"
 			(at 513.08 205.74 0)
 			(effects
 				(font
@@ -138973,7 +134888,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1083")
+					(reference "#PWR1081")
 					(unit 1)
 				)
 			)
@@ -138988,7 +134903,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "33a5149b-67f3-57a6-8b01-bb4d2acad941")
-		(property "Reference" "#PWR1084"
+		(property "Reference" "#PWR1082"
 			(at 154.94 149.86 0)
 			(effects
 				(font
@@ -139043,217 +134958,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 576.58 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "ec8ad4b0-a2e7-5ad2-993b-5207a89a2625")
-		(property "Reference" "#PWR1085"
-			(at 576.58 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 576.58 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 576.58 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 576.58 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 576.58 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a280abe4-2e35-5629-8e68-81ddf01fbb62")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 579.12 111.76 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "3616c89a-d597-558d-89df-76ebb3fbcb54")
-		(property "Reference" "#PWR1086"
-			(at 579.12 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 579.12 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 579.12 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 579.12 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 579.12 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9285ce46-f2c2-57af-be44-58628454b3a0")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1086")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 538.48 111.76 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "a2975254-add0-5b3d-b8ce-8eab80b199fb")
-		(property "Reference" "#PWR1087"
-			(at 538.48 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 538.48 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 538.48 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "31aafa55-63d6-5efc-9aee-8f6f17b769ea")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1087")
+					(reference "#PWR1082")
 					(unit 1)
 				)
 			)
@@ -139268,7 +134973,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "1d1c19d1-ee13-5177-b7d3-20ac3f091b59")
-		(property "Reference" "#PWR1088"
+		(property "Reference" "#PWR1083"
 			(at 574.04 190.5 0)
 			(effects
 				(font
@@ -139323,7 +135028,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1088")
+					(reference "#PWR1083")
 					(unit 1)
 				)
 			)
@@ -139338,7 +135043,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b4427f08-8733-51ab-895b-7b9e1be7bbb4")
-		(property "Reference" "#PWR1089"
+		(property "Reference" "#PWR1084"
 			(at 579.12 154.94 0)
 			(effects
 				(font
@@ -139393,7 +135098,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1089")
+					(reference "#PWR1084")
 					(unit 1)
 				)
 			)
@@ -139408,7 +135113,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "90941a51-58ae-5dce-923a-39d63600426a")
-		(property "Reference" "#PWR1090"
+		(property "Reference" "#PWR1085"
 			(at 462.28 381 0)
 			(effects
 				(font
@@ -139463,7 +135168,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1090")
+					(reference "#PWR1085")
 					(unit 1)
 				)
 			)
@@ -139478,7 +135183,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b80d90c2-d15a-5643-86b8-93828be471aa")
-		(property "Reference" "#PWR1091"
+		(property "Reference" "#PWR1086"
 			(at 350.52 469.9 0)
 			(effects
 				(font
@@ -139533,7 +135238,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1091")
+					(reference "#PWR1086")
 					(unit 1)
 				)
 			)
@@ -139548,7 +135253,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "38bbc40e-4267-5b8a-9eaa-7fd65dac805e")
-		(property "Reference" "#PWR1092"
+		(property "Reference" "#PWR1087"
 			(at 567.69 383.54 0)
 			(effects
 				(font
@@ -139603,7 +135308,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1092")
+					(reference "#PWR1087")
 					(unit 1)
 				)
 			)
@@ -139618,7 +135323,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "33d1b527-eae1-5b33-9eda-bdba24e9e657")
-		(property "Reference" "#PWR1093"
+		(property "Reference" "#PWR1088"
 			(at 444.5 119.38 0)
 			(effects
 				(font
@@ -139673,7 +135378,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1093")
+					(reference "#PWR1088")
 					(unit 1)
 				)
 			)
@@ -139688,7 +135393,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "5d336ef1-247e-595e-85d1-787bcb36b7d4")
-		(property "Reference" "#PWR1094"
+		(property "Reference" "#PWR1089"
 			(at 77.47 140.97 0)
 			(effects
 				(font
@@ -139743,77 +135448,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 599.44 121.92 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "deea378f-f2ff-5b60-9de3-3f560078afe5")
-		(property "Reference" "#PWR1095"
-			(at 599.44 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 599.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 599.44 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 599.44 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 599.44 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e1d9ddc7-51f8-5fe2-84ab-957398c05a2b")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1095")
+					(reference "#PWR1089")
 					(unit 1)
 				)
 			)
@@ -139828,7 +135463,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "e540eb34-5ba7-5cc5-9334-80f4fad0a9a5")
-		(property "Reference" "#PWR1096"
+		(property "Reference" "#PWR1090"
 			(at 567.69 411.48 0)
 			(effects
 				(font
@@ -139883,7 +135518,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1096")
+					(reference "#PWR1090")
 					(unit 1)
 				)
 			)
@@ -139898,7 +135533,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "101a650b-437a-5b09-9066-380a875cd29e")
-		(property "Reference" "#PWR1097"
+		(property "Reference" "#PWR1091"
 			(at 411.48 477.52 0)
 			(effects
 				(font
@@ -139953,7 +135588,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1097")
+					(reference "#PWR1091")
 					(unit 1)
 				)
 			)
@@ -139968,7 +135603,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "28a0bce4-ea2a-5392-b6fb-f91fc59d51b0")
-		(property "Reference" "#PWR1098"
+		(property "Reference" "#PWR1092"
 			(at 599.44 162.56 0)
 			(effects
 				(font
@@ -140023,7 +135658,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1098")
+					(reference "#PWR1092")
 					(unit 1)
 				)
 			)
@@ -140038,7 +135673,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "73c3b0a7-2431-5627-98fa-a5a5f41bb95c")
-		(property "Reference" "#PWR1099"
+		(property "Reference" "#PWR1093"
 			(at 215.9 370.84 0)
 			(effects
 				(font
@@ -140093,7 +135728,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1099")
+					(reference "#PWR1093")
 					(unit 1)
 				)
 			)
@@ -140108,7 +135743,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "f38b2ad3-ea8d-5619-b982-b8ea83e8cfb1")
-		(property "Reference" "#PWR1100"
+		(property "Reference" "#PWR1094"
 			(at 474.98 203.2 0)
 			(effects
 				(font
@@ -140162,7 +135797,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1100")
+					(reference "#PWR1094")
 					(unit 1)
 				)
 			)
@@ -140177,7 +135812,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "fecf9751-2653-5a86-a6df-00f5bf2d753c")
-		(property "Reference" "#PWR1101"
+		(property "Reference" "#PWR1095"
 			(at 261.62 485.14 0)
 			(effects
 				(font
@@ -140231,7 +135866,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1101")
+					(reference "#PWR1095")
 					(unit 1)
 				)
 			)
@@ -140246,7 +135881,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "1c9d1596-2c12-5710-9674-538ab6624e2b")
-		(property "Reference" "#PWR1102"
+		(property "Reference" "#PWR1096"
 			(at 264.16 485.14 0)
 			(effects
 				(font
@@ -140300,7 +135935,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1102")
+					(reference "#PWR1096")
 					(unit 1)
 				)
 			)
@@ -140315,7 +135950,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "793b5c07-940f-5517-946f-3e43e0f2b8e1")
-		(property "Reference" "#PWR1103"
+		(property "Reference" "#PWR1097"
 			(at 269.24 485.14 0)
 			(effects
 				(font
@@ -140370,7 +136005,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1103")
+					(reference "#PWR1097")
 					(unit 1)
 				)
 			)
@@ -140385,7 +136020,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "036874be-34e6-5401-8c46-22750b692766")
-		(property "Reference" "#PWR1104"
+		(property "Reference" "#PWR1098"
 			(at 289.56 485.14 0)
 			(effects
 				(font
@@ -140440,7 +136075,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1104")
+					(reference "#PWR1098")
 					(unit 1)
 				)
 			)
@@ -140455,7 +136090,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "00b62488-6b23-591d-a74f-b93c69d2cfda")
-		(property "Reference" "#PWR1105"
+		(property "Reference" "#PWR1099"
 			(at 271.78 485.14 0)
 			(effects
 				(font
@@ -140510,7 +136145,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1105")
+					(reference "#PWR1099")
 					(unit 1)
 				)
 			)
@@ -140525,7 +136160,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "883580fd-2a46-5ddc-84f7-55a85ca16d56")
-		(property "Reference" "#PWR1106"
+		(property "Reference" "#PWR1100"
 			(at 261.62 233.68 0)
 			(effects
 				(font
@@ -140579,7 +136214,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1106")
+					(reference "#PWR1100")
 					(unit 1)
 				)
 			)
@@ -140594,7 +136229,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "ad2ce290-f61b-5bbf-b3bb-48a5578a371f")
-		(property "Reference" "#PWR1107"
+		(property "Reference" "#PWR1101"
 			(at 424.18 205.74 0)
 			(effects
 				(font
@@ -140648,7 +136283,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1107")
+					(reference "#PWR1101")
 					(unit 1)
 				)
 			)
@@ -140663,7 +136298,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "79bf482f-0221-571e-9018-5f5771be46e6")
-		(property "Reference" "#PWR1108"
+		(property "Reference" "#PWR1102"
 			(at 264.16 220.98 0)
 			(effects
 				(font
@@ -140718,215 +136353,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 464.82 119.38 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "73ad2a9c-e7c7-5931-993c-30ced5de6a27")
-		(property "Reference" "#PWR1109"
-			(at 464.82 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 461.01 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 464.82 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 464.82 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 464.82 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "31f57eff-193c-551d-8ab3-5d2751c10a39")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 495.3 127 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "e6a89c67-76d6-5373-9ad8-687eab7b3ca9")
-		(property "Reference" "#PWR1110"
-			(at 495.3 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 499.11 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 495.3 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 495.3 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 495.3 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fa9aca89-97d9-5d5e-abb7-125f7e9bad6b")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 495.3 121.92 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "7c68eeb4-9543-585e-8bab-04dd8cf0e04c")
-		(property "Reference" "#PWR1111"
-			(at 495.3 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 499.11 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 495.3 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 495.3 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 495.3 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "21df467a-614d-58a4-8d04-b9b84a7aa40f")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1111")
+					(reference "#PWR1102")
 					(unit 1)
 				)
 			)
@@ -140941,7 +136368,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "d6e8a2c0-2e83-5d37-9427-138851c4b5d5")
-		(property "Reference" "#PWR1112"
+		(property "Reference" "#PWR1103"
 			(at 604.52 152.4 0)
 			(effects
 				(font
@@ -140996,77 +136423,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 581.66 88.9 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "6a818229-1113-5a5c-b91e-5939ed7fa78d")
-		(property "Reference" "#PWR1113"
-			(at 581.66 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 577.85 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 581.66 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 581.66 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 581.66 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "df3e7f61-da4d-50cf-b0f2-83f412dbef62")
-		)
-		(instances
-			(project "Harlequin-FN-Rev0"
-				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1113")
+					(reference "#PWR1103")
 					(unit 1)
 				)
 			)
@@ -141081,7 +136438,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "25b24263-05b4-5489-9c79-fa3003956e8d")
-		(property "Reference" "#PWR1114"
+		(property "Reference" "#PWR1104"
 			(at 487.68 452.12 0)
 			(effects
 				(font
@@ -141136,7 +136493,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1114")
+					(reference "#PWR1104")
 					(unit 1)
 				)
 			)
@@ -141151,7 +136508,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "207b8fd0-74de-5fa4-9392-9e99e34a0924")
-		(property "Reference" "#PWR1115"
+		(property "Reference" "#PWR1105"
 			(at 579.12 182.88 0)
 			(effects
 				(font
@@ -141205,7 +136562,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1115")
+					(reference "#PWR1105")
 					(unit 1)
 				)
 			)
@@ -141220,7 +136577,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "181c59ce-23d8-5c2a-95a1-993500bb4fc4")
-		(property "Reference" "#PWR1116"
+		(property "Reference" "#PWR1106"
 			(at 579.12 180.34 0)
 			(effects
 				(font
@@ -141274,7 +136631,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1116")
+					(reference "#PWR1106")
 					(unit 1)
 				)
 			)
@@ -141289,7 +136646,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "45f43b22-1f4f-5e4f-86bf-90b839e3e911")
-		(property "Reference" "#PWR1117"
+		(property "Reference" "#PWR1107"
 			(at 594.36 144.78 0)
 			(effects
 				(font
@@ -141343,7 +136700,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1117")
+					(reference "#PWR1107")
 					(unit 1)
 				)
 			)
@@ -141358,7 +136715,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "b7bbdb43-6a12-588e-97d7-469f0857a2c5")
-		(property "Reference" "#PWR1118"
+		(property "Reference" "#PWR1108"
 			(at 76.2 459.74 0)
 			(effects
 				(font
@@ -141412,7 +136769,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1118")
+					(reference "#PWR1108")
 					(unit 1)
 				)
 			)
@@ -141427,7 +136784,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "42be4917-b60d-5fbc-b5c1-ca74302f9eb8")
-		(property "Reference" "#PWR1119"
+		(property "Reference" "#PWR1109"
 			(at 480.06 193.04 0)
 			(effects
 				(font
@@ -141482,7 +136839,7 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1119")
+					(reference "#PWR1109")
 					(unit 1)
 				)
 			)
@@ -141497,7 +136854,7 @@
 		(on_board no)
 		(dnp no)
 		(uuid "6a36068e-8b71-5607-b263-fbeac63cf2be")
-		(property "Reference" "#PWR1120"
+		(property "Reference" "#PWR1110"
 			(at 702.31 104.14 0)
 			(effects
 				(font
@@ -141552,7 +136909,147 @@
 		(instances
 			(project "Harlequin-FN-Rev0"
 				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
-					(reference "#PWR1120")
+					(reference "#PWR1110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 715.01 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "43d89749-0dc1-5c45-9ea5-86136ee861b1")
+		(property "Reference" "#PWR1111"
+			(at 715.01 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 715.01 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 715.01 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 715.01 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 715.01 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7be7587d-bbfc-5dba-8a2f-d110d1879f2a")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "#PWR1111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 715.01 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b52be95a-a0ec-5a16-812e-db4636098749")
+		(property "Reference" "#PWR1112"
+			(at 715.01 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 715.01 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 715.01 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 715.01 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 715.01 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d3d2e2e-8e8a-5878-9d58-f1e88cc20740")
+		)
+		(instances
+			(project "Harlequin-FN-Rev0"
+				(path "/269b60e0-7ac4-5c4f-82df-144ea0e0c854/43edb294-bcbf-57d2-b8ff-95d55191e03a"
+					(reference "#PWR1112")
 					(unit 1)
 				)
 			)
@@ -142385,50 +137882,6 @@
 	)
 	(wire
 		(pts
-			(xy 576.58 78.74)
-			(xy 576.58 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3e2a0cd-9fb1-51d2-878d-4ef1d57bd0a7")
-	)
-	(wire
-		(pts
-			(xy 579.12 109.22)
-			(xy 579.12 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7469cc9e-2c68-55d2-a84a-0f6855a17ac7")
-	)
-	(wire
-		(pts
-			(xy 566.42 76.2)
-			(xy 566.42 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7739473-0d94-5a97-b8a8-9b72c213dd69")
-	)
-	(wire
-		(pts
-			(xy 538.48 109.22)
-			(xy 538.48 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa48dfcc-09d1-561c-bf42-c125f999a953")
-	)
-	(wire
-		(pts
 			(xy 574.04 187.96)
 			(xy 574.04 190.5)
 		)
@@ -142602,28 +138055,6 @@
 			(type default)
 		)
 		(uuid "39d6e170-8d4d-5c1c-ad56-59f605b67f81")
-	)
-	(wire
-		(pts
-			(xy 574.04 119.38)
-			(xy 574.04 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49fb3fd0-3757-549e-8b69-6269f363ceb9")
-	)
-	(wire
-		(pts
-			(xy 599.44 119.38)
-			(xy 599.44 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e4811ac-b319-5f73-bd9f-a52c8035cf3c")
 	)
 	(wire
 		(pts
@@ -156850,28 +152281,6 @@
 	)
 	(wire
 		(pts
-			(xy 444.5 111.76)
-			(xy 490.22 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "760eaeb0-a8a7-5bd5-a899-e477f2fc1ad5")
-	)
-	(wire
-		(pts
-			(xy 490.22 111.76)
-			(xy 490.22 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c27326f-09a4-573d-b941-d62c4737ff9e")
-	)
-	(wire
-		(pts
 			(xy 449.58 109.22)
 			(xy 444.5 109.22)
 		)
@@ -156880,72 +152289,6 @@
 			(type default)
 		)
 		(uuid "268e8d1a-6bcb-529d-88ff-dbab78a6efd7")
-	)
-	(wire
-		(pts
-			(xy 459.74 127)
-			(xy 454.66 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f9ac502-2024-50f0-972d-dcaaf743b272")
-	)
-	(wire
-		(pts
-			(xy 454.66 127)
-			(xy 454.66 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d23dd65e-6086-5ac2-bc17-db877e2edbae")
-	)
-	(wire
-		(pts
-			(xy 454.66 101.6)
-			(xy 444.5 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca40eb75-3c0e-55fb-a4ac-873294219bfa")
-	)
-	(wire
-		(pts
-			(xy 459.74 124.46)
-			(xy 457.2 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5ea288e-c5f3-5fb1-b8c6-2833240e934d")
-	)
-	(wire
-		(pts
-			(xy 457.2 124.46)
-			(xy 457.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96be4be5-68c8-5edf-8ec2-8c9a8b72905c")
-	)
-	(wire
-		(pts
-			(xy 457.2 99.06)
-			(xy 444.5 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4188fa3-683f-5336-8b26-d37331aed34d")
 	)
 	(wire
 		(pts
@@ -157276,17 +152619,6 @@
 			(type default)
 		)
 		(uuid "409175b6-df5f-588a-bf34-98cc38f3fe42")
-	)
-	(wire
-		(pts
-			(xy 464.82 119.38)
-			(xy 469.9 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5fdd765-f37f-5c63-ad3c-601b96aabb00")
 	)
 	(wire
 		(pts
@@ -158346,28 +153678,6 @@
 	)
 	(wire
 		(pts
-			(xy 495.3 127)
-			(xy 490.22 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "534fc855-8d40-5a73-bd86-688eb5dced36")
-	)
-	(wire
-		(pts
-			(xy 495.3 121.92)
-			(xy 490.22 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "194241f1-d535-5a20-81d5-c4716b74e119")
-	)
-	(wire
-		(pts
 			(xy 490.855 416.56)
 			(xy 495.3 416.56)
 		)
@@ -158786,72 +154096,6 @@
 	)
 	(wire
 		(pts
-			(xy 538.48 83.82)
-			(xy 528.32 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ecbe3dc-732c-5f30-b611-8b26145a5fd2")
-	)
-	(wire
-		(pts
-			(xy 528.32 83.82)
-			(xy 528.32 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad604d3e-4d11-57fd-8ca5-07e5765102b6")
-	)
-	(wire
-		(pts
-			(xy 528.32 81.28)
-			(xy 529.59 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cb772c7-6630-56b8-9d60-1a7126eb7832")
-	)
-	(wire
-		(pts
-			(xy 529.59 76.2)
-			(xy 528.32 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "759b5952-b168-5aed-a8d0-04805454d233")
-	)
-	(wire
-		(pts
-			(xy 528.32 76.2)
-			(xy 528.32 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c7749ce-cf6e-59b1-aad7-231296de23b2")
-	)
-	(wire
-		(pts
-			(xy 528.32 78.74)
-			(xy 538.48 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f1afa1e-ae35-538c-ae71-a2761f176ca2")
-	)
-	(wire
-		(pts
 			(xy 541.02 416.56)
 			(xy 535.94 416.56)
 		)
@@ -158970,72 +154214,6 @@
 			(type default)
 		)
 		(uuid "c7011814-5476-50e5-9955-a269add16115")
-	)
-	(wire
-		(pts
-			(xy 533.4 104.14)
-			(xy 538.48 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "784f2cbb-2fe5-5490-979f-5bc608102994")
-	)
-	(wire
-		(pts
-			(xy 533.4 99.06)
-			(xy 538.48 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8adc92d4-1000-5234-96ac-d516d9ed5560")
-	)
-	(wire
-		(pts
-			(xy 533.4 93.98)
-			(xy 538.48 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e54dc1f3-49df-5d12-a246-1273f7430043")
-	)
-	(wire
-		(pts
-			(xy 533.4 88.9)
-			(xy 538.48 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "102e484c-cfb7-5a4c-a1ae-66a3101b8a31")
-	)
-	(wire
-		(pts
-			(xy 538.48 81.28)
-			(xy 537.21 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ef0fcdb-1c48-5491-9d80-6fb955f2ffb4")
-	)
-	(wire
-		(pts
-			(xy 538.48 76.2)
-			(xy 537.21 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee2ad3c6-213b-5fc6-a8d1-d5bb3969f203")
 	)
 	(wire
 		(pts
@@ -159567,204 +154745,6 @@
 	)
 	(wire
 		(pts
-			(xy 567.69 109.22)
-			(xy 566.42 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "212fd8ed-0f5d-569f-b9c2-2724f6f83282")
-	)
-	(wire
-		(pts
-			(xy 584.2 96.52)
-			(xy 579.12 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8614a538-6322-5ce4-a6fa-c8b051a4ea34")
-	)
-	(wire
-		(pts
-			(xy 579.12 96.52)
-			(xy 579.12 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86a6b0c6-fa27-59fd-9501-6e6277f60569")
-	)
-	(wire
-		(pts
-			(xy 579.12 104.14)
-			(xy 567.69 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc1fe8ea-475a-5d15-9c94-e9c5ce6cabc7")
-	)
-	(wire
-		(pts
-			(xy 567.69 104.14)
-			(xy 566.42 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9466be8-fd5f-5ab9-a351-060d76dfd99b")
-	)
-	(wire
-		(pts
-			(xy 566.42 99.06)
-			(xy 567.69 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77001172-bcd2-58b5-99b0-175ea6dc0b68")
-	)
-	(wire
-		(pts
-			(xy 567.69 99.06)
-			(xy 574.04 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec38bd15-4b6d-5ab1-9377-74ff33edc69d")
-	)
-	(wire
-		(pts
-			(xy 574.04 99.06)
-			(xy 574.04 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43cb012f-dcb7-5b37-b3ec-3a7180aafd2d")
-	)
-	(wire
-		(pts
-			(xy 574.04 91.44)
-			(xy 584.2 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6735bae3-e277-51fc-9ec6-e1e9622f9d43")
-	)
-	(wire
-		(pts
-			(xy 584.2 99.06)
-			(xy 576.58 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a94caa12-f078-5c61-b4ba-d8cdae24b3ff")
-	)
-	(wire
-		(pts
-			(xy 576.58 99.06)
-			(xy 576.58 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56cb1d99-2d30-5458-b767-0c1f439790e9")
-	)
-	(wire
-		(pts
-			(xy 576.58 93.98)
-			(xy 567.69 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7265ba53-6845-5fc9-ac57-1c80b4ff0953")
-	)
-	(wire
-		(pts
-			(xy 567.69 93.98)
-			(xy 566.42 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd0512fa-9ce1-574e-98e9-82701ea7b581")
-	)
-	(wire
-		(pts
-			(xy 584.2 93.98)
-			(xy 579.12 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c773feef-b504-5ecc-9908-3cabd680aece")
-	)
-	(wire
-		(pts
-			(xy 579.12 93.98)
-			(xy 579.12 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40136441-dcf8-5c12-a449-6140be4441dd")
-	)
-	(wire
-		(pts
-			(xy 579.12 88.9)
-			(xy 567.69 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "828cf8b6-a778-5b93-8468-0e650a89eadd")
-	)
-	(wire
-		(pts
-			(xy 567.69 88.9)
-			(xy 566.42 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfb2cc6d-b46a-52e2-9832-75744b8ef80a")
-	)
-	(wire
-		(pts
-			(xy 567.69 78.74)
-			(xy 566.42 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89520595-2a98-5850-acba-797e9a368677")
-	)
-	(wire
-		(pts
 			(xy 571.5 147.32)
 			(xy 574.04 147.32)
 		)
@@ -159941,28 +154921,6 @@
 	)
 	(wire
 		(pts
-			(xy 579.12 109.22)
-			(xy 575.31 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4c08a76-2069-5ea4-b110-d5cf2d1e0661")
-	)
-	(wire
-		(pts
-			(xy 576.58 78.74)
-			(xy 575.31 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d83df14f-758b-54e6-917c-e006ca9964eb")
-	)
-	(wire
-		(pts
 			(xy 424.18 464.82)
 			(xy 426.72 464.82)
 		)
@@ -160117,17 +155075,6 @@
 	)
 	(wire
 		(pts
-			(xy 581.66 88.9)
-			(xy 584.2 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a646a53-34fd-53dc-9bed-b4c36fa665c9")
-	)
-	(wire
-		(pts
 			(xy 584.2 342.9)
 			(xy 586.74 342.9)
 		)
@@ -160147,17 +155094,6 @@
 			(type default)
 		)
 		(uuid "fa0b19e9-30c5-5595-8e05-b497b7497aa2")
-	)
-	(wire
-		(pts
-			(xy 584.2 119.38)
-			(xy 584.2 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eb8b1c1-f7d6-5594-8f81-8789021d5864")
 	)
 	(wire
 		(pts
@@ -160224,17 +155160,6 @@
 			(type default)
 		)
 		(uuid "9eed4694-26ba-5f91-822e-05ab1a6ee1c0")
-	)
-	(wire
-		(pts
-			(xy 599.44 119.38)
-			(xy 595.63 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9779cc3-93f5-5636-bc00-477a3cb2753a")
 	)
 	(wire
 		(pts
@@ -161170,28 +156095,6 @@
 			(type default)
 		)
 		(uuid "b525cee6-4853-50e9-8ef5-ae110be86f24")
-	)
-	(wire
-		(pts
-			(xy 175.26 471.17)
-			(xy 175.26 474.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "872c347b-6964-5152-bbd3-b86e5fe24621")
-	)
-	(wire
-		(pts
-			(xy 175.26 463.55)
-			(xy 175.26 459.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddf3027d-8433-59f9-bb0e-32c1a3aea9e2")
 	)
 	(wire
 		(pts
@@ -163183,6 +158086,72 @@
 			(type default)
 		)
 		(uuid "89f3eb4c-ed8d-5a65-be8a-bae468b21038")
+	)
+	(wire
+		(pts
+			(xy 689.61 144.78)
+			(xy 694.69 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59469cf1-b95c-5a49-b773-61d5846f2eaf")
+	)
+	(wire
+		(pts
+			(xy 702.31 144.78)
+			(xy 704.85 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f32d991a-a3e5-5a4d-bd3c-cb914db31f3b")
+	)
+	(wire
+		(pts
+			(xy 704.85 144.78)
+			(xy 715.01 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8d8dad-b551-53ff-9581-d0a78ac199b1")
+	)
+	(wire
+		(pts
+			(xy 689.61 160.02)
+			(xy 694.69 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37704dd2-0168-5fda-9a33-e6507faaafa7")
+	)
+	(wire
+		(pts
+			(xy 702.31 160.02)
+			(xy 704.85 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3155f86a-1489-5473-b3b6-0adf815a7208")
+	)
+	(wire
+		(pts
+			(xy 704.85 160.02)
+			(xy 715.01 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9011a806-c6b2-53d5-b32f-806604e23f16")
 	)
 	(bus
 		(pts
@@ -169535,16 +164504,8 @@
 		(uuid "19dfe5da-06b3-59e2-937e-93da731ecd26")
 	)
 	(no_connect
-		(at 469.9 121.92)
-		(uuid "aeaf3404-ed7c-509f-a0b9-08af43acb74e")
-	)
-	(no_connect
 		(at 487.68 322.58)
 		(uuid "0c5327e6-bf17-5c68-95d0-8f5455981860")
-	)
-	(no_connect
-		(at 490.22 124.46)
-		(uuid "0319bff4-58b2-56b7-9bb0-dee4d0e08c01")
 	)
 	(no_connect
 		(at 495.3 373.38)
@@ -169901,18 +164862,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "190b6dc1-d53d-5d11-aab5-d95c5615f357")
-	)
-	(junction
-		(at 175.26 459.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23832fd4-2113-5ca6-a6e4-0c2f0eb952df")
-	)
-	(junction
-		(at 175.26 474.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "668c927a-653c-5525-a693-d514343694af")
 	)
 	(junction
 		(at 177.8 248.92)
@@ -175406,86 +170355,6 @@
 		)
 		(uuid "dbfc09c7-98aa-5e7a-85c8-6f2f14a2507a")
 	)
-	(label "OUT1"
-		(at 533.4 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "de38f93d-f8b2-5bc8-90c2-eab619926550")
-	)
-	(label "OUT2"
-		(at 533.4 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "18125ee9-4429-5140-b8ef-2eca29fca1c8")
-	)
-	(label "IN1"
-		(at 533.4 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d6e601b-d9f3-5346-b848-6a88c146ae3d")
-	)
-	(label "IN2"
-		(at 533.4 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e293d15c-02eb-56f4-a86e-3ac0736665ce")
-	)
-	(label "TX"
-		(at 567.69 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b2c2b4c8-2e66-5f6a-8c54-bd324eced991")
-	)
-	(label "DTR"
-		(at 567.69 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3f36079-b88e-5f96-bc40-259e3e15b808")
-	)
-	(label "RX"
-		(at 567.69 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8bc8f085-e7ab-5609-a181-396c0ff7e49d")
-	)
-	(label "CTS"
-		(at 567.69 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1a175b7-60c2-5010-9033-4a1ba211a6f3")
-	)
 	(label "HC0"
 		(at 424.18 330.2 0)
 		(effects
@@ -176045,16 +170914,6 @@
 			(justify left bottom)
 		)
 		(uuid "30aef89e-72cb-5d59-aa0b-9be8b07ed369")
-	)
-	(label "VP"
-		(at 584.2 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bee7d7ad-293f-5116-9fa0-64b764f8d9c9")
 	)
 	(label "DRD"
 		(at 502.92 375.92 180)
@@ -177026,6 +171885,46 @@
 		)
 		(uuid "81b214f9-48d8-53f0-9055-411a99ed7ec8")
 	)
+	(label "AY_MIX_R"
+		(at 474.98 91.44 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a405427-7b4c-5fa3-ab8c-5fcf48dadfe3")
+	)
+	(label "AY_MIX_L"
+		(at 480.06 91.44 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4bfbadfa-5d15-58f0-ad29-300fbb5851fd")
+	)
+	(label "AY_MIX_R"
+		(at 704.85 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a71f492b-62e4-5568-a71d-0a2077c489a1")
+	)
+	(label "AY_MIX_L"
+		(at 704.85 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5fc8077-bb33-5066-82af-538de56a53c4")
+	)
 	(hierarchical_label "VIN_JACK"
 		(shape output)
 		(at 63.5 459.74 0)
@@ -177245,6 +172144,28 @@
 			(justify right)
 		)
 		(uuid "8a319a3d-c33f-5b23-9ced-59a0d7d0aa40")
+	)
+	(hierarchical_label "AY_PWM_L"
+		(shape input)
+		(at 689.61 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2730d4ef-cd80-5fcb-aad7-38d2304475dd")
+	)
+	(hierarchical_label "AY_PWM_R"
+		(shape input)
+		(at 689.61 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebcbb721-855d-5015-aefc-86306864d453")
 	)
 	(hierarchical_label "CLK"
 		(shape output)
@@ -177542,6 +172463,17 @@
 			(justify left bottom)
 		)
 		(uuid "99f5887f-74ab-5cb5-ad19-c0dcabdc098c")
+	)
+	(text "The RP2354B's AY (U54 not fitted): its filtered PWM into his mix nodes."
+		(exclude_from_sim no)
+		(at 685.8 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f55680ba-5dee-5855-a749-64a7bcec0ba9")
 	)
 	(embedded_fonts no)
 )
