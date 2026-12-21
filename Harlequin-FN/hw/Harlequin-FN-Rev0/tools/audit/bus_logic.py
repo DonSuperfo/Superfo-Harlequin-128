@@ -24,7 +24,7 @@ and Don's side of the board, from his circuit (the Z80 by its data-sheet pins, t
   the RP (pico/zxspectrum/firmware, main.c / zx_card.h): every pin an input but its outputs; DRIVE high and D0-D7
       out only while it answers a read, released after /RD rises; ROMCS_EN and A15_DENY high while its window is in;
       a read of 0000h-3FFFh with its window out it answers from the ROM set only with U2 empty and ROMCS_SENSE (GP32,
-      /ROMCS through a 2G17 and 1k) low; FFFDh with U54 empty (board fujizx_harlequin: main.c, zx_card.h);
+      /ROMCS through a 2G17 and 1k) low; FFFDh with U54 empty (board fujizx_harlequin: boards/fujizx_harlequin/);
       RESET / NMI pulls low but for a pulse; in reset every pin floats (their 4.7k pull-downs hold them low)
 Checks, per cycle: no net with two drivers that disagree; the RP reads the address, the strobes and (whenever it is
 not driving) the data bus; FujiNet drives D0-D7 only while it answers a read and lets go when /RD rises even with
@@ -45,6 +45,7 @@ import edge_pinout                 # noqa: E402  (MAME's exp.h table: the edge, 
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
 FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn-harlequin'))
 CARD = 'pico/zxspectrum/firmware/include/zx_card.h'
+BOARD = 'pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board.h'   # the board's own pins
 fails = 0
 count = 0
 
@@ -59,8 +60,11 @@ def chk(desc, passed):
 
 
 def define(name):
-    text = open(os.path.join(FIRMWARE, CARD)).read()
-    return int(re.search(r'#define\s+%s\s+(\d+)' % name, text).group(1))
+    for path in (CARD, BOARD):
+        found = re.search(r'#define\s+%s\s+(\d+)' % name, open(os.path.join(FIRMWARE, path)).read())
+        if found:
+            return int(found.group(1))
+    raise SystemExit('bus_logic: no #define %s in %s or %s' % (name, CARD, BOARD))
 
 
 def ohms(value):

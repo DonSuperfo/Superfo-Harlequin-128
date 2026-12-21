@@ -2,7 +2,8 @@
 """Don Superfo's port decode as gates against the firmware's model of it, for all 65536 ports.
 
 The RP replaces his AY (U54) and keeps the ROM bank his latches choose for the flash it replaces (U2), so the
-firmware (board fujizx_harlequin, pico/zxspectrum/firmware/include/zx_card.h) must decode exactly what his gates do.
+firmware (board fujizx_harlequin, pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board.h through
+include/zx_card.h) must decode exactly what his gates do.
 Emulation runs the firmware's C, never his gates (the C1P lesson, 2026-12-03): this runs both.
 
 His side, from a fresh netlist (kicad-cli) and the parts' data-sheet functions, not from design.py:
@@ -14,7 +15,7 @@ His side, from a fresh netlist (kicad-cli) and the parts' data-sheet functions, 
       the register, (0, 1) read the register; U50's clock (7FFD) and U58's (1FFD) low = the latch takes D0-D7 on
       the rising edge
 A Z80 I/O write drives /IORQ, /WR low, /RD and /M1 high; a read /IORQ, /RD low, /WR and /M1 high.
-The firmware's side: a small program built against zx_card.h with -DFUJIZX_HARLEQUIN=1 runs zx_io_write and
+The firmware's side: a small program built against zx_card.h with the board's pieces runs zx_io_write and
 zx_io_read on every port, unlocked and locked, and says what each did.
 One difference is by design and reported, not failed: on an even port his AY would drive the bus during a read of
 FFFD alongside the ULA; the RP leaves even ports to the ULA.
@@ -40,6 +41,7 @@ HARNESS = r'''
 #include "zx_card.h"
 
 zx_ay_ring_t zx_ay_ring;
+zx_hq_t zx_hq;
 static zx_bus_t bus;
 static const uint8_t *page_rd[ZX_PAGES];
 static uint8_t *page_wr[ZX_PAGES];
@@ -48,12 +50,13 @@ static uint8_t trap_map[ZX_TRAP_MAP_SIZE];
 static void fresh(uint8_t port7ffd)
 {
     memset(&bus, 0, sizeof(bus));
+    memset(&zx_hq, 0, sizeof(zx_hq));
     bus.page_rd = page_rd;
     bus.page_wr = page_wr;
     bus.trap_map = trap_map;
     bus.model = ZX_MODEL_PLUS3;
-    bus.ay_on = true;
-    bus.ay_regs[0] = 0xA5;
+    zx_hq.ay_on = true;
+    zx_hq.ay_regs[0] = 0xA5;
     bus.port7ffd = port7ffd;
     zx_rom_update(&bus);
 }
@@ -65,9 +68,9 @@ int main(void)
         uint8_t data = 0;
 
         fresh(0);
-        if (zx_io_write(&bus, (uint16_t)port, 0xFF) == ZX_EV_AY)
+        if (zx_io_write(&bus, (uint16_t)port, 0xFF) == ZX_EV_BOARD)
             what |= 2;
-        if (bus.ay_select != 0)
+        if (zx_hq.ay_select != 0)
             what |= 1;
         if (bus.port7ffd != 0)
             what |= 4;
@@ -94,8 +97,8 @@ def firmware_side(work):
     exe = os.path.join(work, 'decode')
     open(src, 'w').write(HARNESS)
     common = os.path.join(FIRMWARE, 'pico/common/include')
-    subprocess.run(['cc', '-std=c11', '-O1', '-DFUJIZX_HARLEQUIN=1', '-I', os.path.join(FW_DIR, 'include'), '-I', common,
-                    '-o', exe, src], check=True)
+    subprocess.run(['cc', '-std=c11', '-O1', '-I', os.path.join(FW_DIR, 'boards', 'fujizx_harlequin'),
+                    '-I', os.path.join(FW_DIR, 'include'), '-I', common, '-o', exe, src], check=True)
     out = subprocess.run([exe], check=True, capture_output=True, text=True).stdout.split()
     return [int(val) for val in out]
 

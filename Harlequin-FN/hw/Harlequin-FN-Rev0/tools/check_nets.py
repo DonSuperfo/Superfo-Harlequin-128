@@ -8,8 +8,10 @@ Exports a fresh netlist with kicad-cli and reads, from the firmware working tree
 ~/Workspace/fn-harlequin, branch zx-harlequin of fujinet-firmware; the files' sha256 are printed):
   pico/zxspectrum/firmware/include/zx_card.h    ZX_*_PIN: A0 / D0 bases, the strobes, DRIVE, ROMCS, DENY, CLK, /INT,
                                                  /RESET sense and pull, /NMI pull, EAR, the 165's three pins, PWROK,
-                                                 the LED; and the board's own: ROMCS_SENSE, AY_PWM_R / L (on
-                                                 the card's debug-UART pins and pads)
+                                                 the LED
+  pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board.h, zx_board_rp.h
+                                                 the board's own: ROMCS_SENSE, AY_PWM_R / L (on the card's
+                                                 debug-UART pins and pads); the jumpers it reads
   pico/zxspectrum/firmware/src/main.c           the 165's bit order (enum zx_shift_bit, first shifted out first) and
                                                  the Kempston byte (bits & 0x1F = 000FUDLR)
   include/pinmap/fujiversal-zxspectrum.h        the S3's SD, LED strip, UART0, RUN / BOOTSEL pins
@@ -54,6 +56,8 @@ FIRMWARE = os.path.expanduser(os.environ.get('FUJINET_FIRMWARE', '~/Workspace/fn
 SCH = os.path.join(PRJ, 'Harlequin-FN-Rev0.kicad_sch')
 CARD_H = 'pico/zxspectrum/firmware/include/zx_card.h'
 MAIN_C = 'pico/zxspectrum/firmware/src/main.c'
+BOARD_H = 'pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board.h'
+BOARD_RP_H = 'pico/zxspectrum/firmware/boards/fujizx_harlequin/zx_board_rp.h'
 PINMAP = 'include/pinmap/fujiversal-zxspectrum.h'
 # single-gate SOT-23-5 pinouts (TI SN74LVC1G08 / SN74AHCT1G32 / SN74LVC1G126 data sheets, DBV): pin -> function
 GATE2 = {'1': 'A', '2': 'B', '3': 'GND', '4': 'Y', '5': 'VCC'}
@@ -80,7 +84,9 @@ def read(path):
 
 
 def c_define(path, name, default=None):
-    found = re.search(r'#define\s+%s\s+(\S+)' % re.escape(name), read(path))
+    paths = path if isinstance(path, tuple) else (path,)     # the first that defines it
+    found = next((hit for hit in (re.search(r'#define\s+%s\s+(\S+)' % re.escape(name), read(one))
+                                  for one in paths) if hit), None)
     if not found:
         if default is not None:
             return default
@@ -95,7 +101,7 @@ def c_define(path, name, default=None):
 
 
 def main():
-    for path in (CARD_H, MAIN_C, PINMAP):
+    for path in (CARD_H, BOARD_H, BOARD_RP_H, MAIN_C, PINMAP):
         print('firmware %s: sha256 %s' % (path, hashlib.sha256(read(path).encode()).hexdigest()[:16]))
     fname = os.path.join(tempfile.gettempdir(), 'fujinet-zx-rev0-check-%d.xml' % os.getpid())
     subprocess.run(['kicad-cli', 'sch', 'export', 'netlist', '--format', 'kicadxml', '-o', fname, SCH],
@@ -164,7 +170,7 @@ def main():
             j3_net(sig) == bus(sig) and bus(sig) is not None)
     chk('J3 B1 (the edge\'s A15) is NOT the Z80\'s A15: it comes from the gate', j3_net('A15') != bus('A15'))
 
-    GRID = {name: c_define(CARD_H, 'ZX_%s_PIN' % name) for name in (
+    GRID = {name: c_define((CARD_H, BOARD_H), 'ZX_%s_PIN' % name) for name in (
         'A0', 'D0', 'MREQ', 'IORQ', 'RD', 'WR', 'M1', 'DRIVE', 'ROMCS', 'DENY', 'CLK', 'INT', 'RESET',
         'RESET_PULL', 'NMI_PULL', 'EAR', 'SR_LOAD', 'SR_CLK', 'SR_DATA', 'PWROK', 'LED',
         'ROMCS_SENSE', 'AY_PWM_R', 'AY_PWM_L')}
@@ -333,8 +339,8 @@ def main():
         others = sorted({rval for rval, pnt, fobj in pins_on(net)} - {unit, pull[0] if pull else None})
         if bit in ('ZX_SR_RIGHT', 'ZX_SR_FIRE'):
             jumper = {'ZX_SR_RIGHT': 'FLASH', 'ZX_SR_FIRE': 'AY'}[bit]
-            used_hq = re.search(r'inputs & \(1u << %s\)' % bit, read(MAIN_C))
-            chk('165 %s (bit %s) <- solder jumper %s to GND (bridged: Don\'s chip fitted); main.c reads it'
+            used_hq = re.search(r'inputs & \(1u << %s\)' % bit, read(BOARD_RP_H))
+            chk('165 %s (bit %s) <- solder jumper %s to GND (bridged: Don\'s chip fitted); zx_board_rp.h reads it'
                 % (inp, bit, jumper), len(others) == 1 and parts.get(others[0]) == jumper and
                 'GND' in (node_net.get((others[0], '1')), node_net.get((others[0], '2'))) and bool(used_hq))
         elif bit in ('ZX_SR_LEFT', 'ZX_SR_DOWN', 'ZX_SR_UP', 'ZX_SR_DIP_PLUS3'):
@@ -354,7 +360,7 @@ def main():
     for key, val in (('AY_PWM_R', 'PWM_R'), ('AY_PWM_L', 'PWM_L')):
         chk('%s GPIO%d on a test pad' % (key, GRID[key]),
             any(parts.get(rval) == val for rval, pnt, fobj in pins_on(rp(GRID[key]))))
-    chk('the PWM pins are one slice\'s A and B (GPIO 2n, 2n + 1): main.c feeds both from one DMA channel',
+    chk('the PWM pins are one slice\'s A and B (GPIO 2n, 2n + 1): zx_harlequin.c feeds both from one DMA channel',
         GRID['AY_PWM_L'] == GRID['AY_PWM_R'] + 1 and GRID['AY_PWM_R'] % 2 == 0)
     led = rp(GRID['LED'])
     led_res = [(rval, pnt) for rval, pnt, fobj in pins_on(led) if parts.get(rval, '').endswith('R')]
