@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Harlequin-FN")(type "KiCad")(uri "${KIPRJMOD}/Harlequin-FN.kicad_sym")(options "")(descr "project symbols"))
+  (lib (name "Harlequin-Don")(type "KiCad")(uri "${KIPRJMOD}/Harlequin-Don.kicad_sym")(options "")(descr "Don Superfo's Harlequin 128 symbols, from his print (tools/hq_sheet.py)"))
+)

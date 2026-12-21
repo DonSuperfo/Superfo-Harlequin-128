@@ -1,0 +1,6490 @@
+[
+ {
+  "footprint": "C_0805_2012Metric",
+  "lcsc": "C15850",
+  "value": "10uF",
+  "refs": [
+   "C1",
+   "C3",
+   "C27",
+   "C37",
+   "C38"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.05,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL21A106KAYNNNE",
+  "easyeda_package": "C0805",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.05,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 1.95,
+   "270": 1.379
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C1656",
+  "value": "27pF",
+  "refs": [
+   "C2",
+   "C4"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10C270JB8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0805_2012Metric",
+  "lcsc": "C45783",
+  "value": "22uF",
+  "refs": [
+   "C6",
+   "C128",
+   "C139",
+   "C140",
+   "C142",
+   "C145",
+   "C146"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.05,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL21A226MAQNNNE",
+  "easyeda_package": "C0805",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.05,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 1.95,
+   "270": 1.379
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C14663",
+  "value": "100nF",
+  "refs": [
+   "C7",
+   "C8",
+   "C9",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C26",
+   "C31",
+   "C32",
+   "C34",
+   "C39",
+   "C41",
+   "C42",
+   "C43",
+   "C44",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55",
+   "C56",
+   "C57",
+   "C58",
+   "C59",
+   "C60",
+   "C61",
+   "C62",
+   "C63",
+   "C64",
+   "C65",
+   "C66",
+   "C67",
+   "C68",
+   "C69",
+   "C70",
+   "C71",
+   "C72",
+   "C73",
+   "C74",
+   "C75",
+   "C76",
+   "C77",
+   "C78",
+   "C79",
+   "C80",
+   "C81",
+   "C82",
+   "C83",
+   "C84",
+   "C85",
+   "C86",
+   "C87",
+   "C88",
+   "C89",
+   "C90",
+   "C91",
+   "C92",
+   "C93",
+   "C94",
+   "C95",
+   "C96",
+   "C97",
+   "C98",
+   "C99",
+   "C100",
+   "C101",
+   "C102",
+   "C104",
+   "C105",
+   "C106",
+   "C107",
+   "C114",
+   "C118",
+   "C129",
+   "C132",
+   "C133",
+   "C135",
+   "C136",
+   "C138",
+   "C141",
+   "C144"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CC0603KRX7R9BB104",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C1634",
+  "value": "10pF",
+  "refs": [
+   "C25",
+   "C33",
+   "C40"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10C100JB8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "CP_Elec_6.3x7.7",
+  "lcsc": "C3342",
+  "value": "220uF",
+  "refs": [
+   "C28",
+   "C29"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.03,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "RVT1C221M0607-C3342",
+  "easyeda_package": "CAP-SMD_BD6.3-L6.6-W6.6-FD",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.03,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.03,
+   "90": 3.797,
+   "180": 5.37,
+   "270": 3.797
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.03,
+   "90": 3.797,
+   "180": 0.03,
+   "270": 3.797
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C1613",
+  "value": "3.3nF",
+  "refs": [
+   "C35",
+   "C36"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10B332KB8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "D_SOD-323",
+  "lcsc": "C2128",
+  "value": "1N4148WS",
+  "refs": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D6",
+   "D7",
+   "D8",
+   "D9",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "D15",
+   "D16",
+   "D17",
+   "D18",
+   "D19",
+   "D20",
+   "D21",
+   "D22",
+   "D23",
+   "D24",
+   "D25",
+   "D26",
+   "D27",
+   "D28",
+   "D29",
+   "D30",
+   "D40",
+   "D41",
+   "D42",
+   "D43",
+   "D44"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.122,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "1N4148WS T4",
+  "easyeda_package": "SOD-323_L1.8-W1.3-LS2.5-RD",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.122,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.122,
+   "90": 1.574,
+   "180": 2.222,
+   "270": 1.574
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.122,
+   "90": 1.574,
+   "180": 0.122,
+   "270": 1.574
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "RD",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "D_SOD-323",
+  "lcsc": "C14643",
+  "value": "12V",
+  "refs": [
+   "D5"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.122,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "BZT52C12S",
+  "easyeda_package": "SOD-323_L1.8-W1.3-LS2.5-RD",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.122,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.122,
+   "90": 1.574,
+   "180": 2.222,
+   "270": 1.574
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.122,
+   "90": 1.574,
+   "180": 0.122,
+   "270": 1.574
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "RD",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23",
+  "lcsc": "C88013",
+  "value": "BC848",
+  "refs": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 172.19,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.298,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; residual 0.298 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; least-squares offset (0.099, 0.000) is biased by the unequal pad count per side; the bbox method (-0.000, 0.000) is used",
+  "confidence": "medium (pad residual 0.30 mm > 0.2)",
+  "easyeda_part": "BC848B,215",
+  "easyeda_package": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.099,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.298,
+  "pad_numbers_ours": 3,
+  "pad_numbers_easyeda": 3,
+  "pads_ours": 3,
+  "pads_easyeda": 3,
+  "unique_positions_ours": 3,
+  "unique_positions_easyeda": 3,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 134.62,
+  "pin1_angle_easyeda_deg": -37.57,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.67,
+   "90": 1.899,
+   "180": 0.298,
+   "270": 1.899
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.854,
+   "90": 0.925,
+   "180": 0.298,
+   "270": 0.925
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C25804",
+  "value": "10k",
+  "refs": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R10",
+   "R11",
+   "R13",
+   "R14",
+   "R22",
+   "R37",
+   "R45",
+   "R61",
+   "R62",
+   "R63",
+   "R64",
+   "R65",
+   "R106",
+   "R108",
+   "R118",
+   "R120",
+   "R125",
+   "R126"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1002T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23179",
+  "value": "470R",
+  "refs": [
+   "R7",
+   "R9",
+   "R12",
+   "R32",
+   "R47",
+   "R56",
+   "R57",
+   "R58",
+   "R59",
+   "R60",
+   "R66",
+   "R67",
+   "R68",
+   "R69",
+   "R70",
+   "R71",
+   "R72",
+   "R73"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF4700T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22808",
+  "value": "150R",
+  "refs": [
+   "R8"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1500T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22935",
+  "value": "1M",
+  "refs": [
+   "R15"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1004T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C21190",
+  "value": "1k",
+  "refs": [
+   "R16",
+   "R35",
+   "R36",
+   "R50",
+   "R53",
+   "R54",
+   "R55",
+   "R77",
+   "R119",
+   "R121",
+   "R122",
+   "R132"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1001T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23162",
+  "value": "4.7k",
+  "refs": [
+   "R17",
+   "R107",
+   "R110",
+   "R111",
+   "R113",
+   "R114"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF4701T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22966",
+  "value": "270R",
+  "refs": [
+   "R18",
+   "R48"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2700T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C27592",
+  "value": "68R",
+  "refs": [
+   "R19",
+   "R20",
+   "R21",
+   "R34",
+   "R38",
+   "R43"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF680JT5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C25810",
+  "value": "18k",
+  "refs": [
+   "R23",
+   "R26",
+   "R29"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1802T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23018",
+  "value": "3.9k",
+  "refs": [
+   "R24",
+   "R27",
+   "R30"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF3901T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C4190",
+  "value": "2.2k",
+  "refs": [
+   "R25",
+   "R28",
+   "R31",
+   "R51",
+   "R52"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2201T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C4216",
+  "value": "33k",
+  "refs": [
+   "R33"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF3302T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C4275",
+  "value": "75R",
+  "refs": [
+   "R39",
+   "R40",
+   "R41",
+   "R42"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF750JT5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22807",
+  "value": "150k",
+  "refs": [
+   "R44",
+   "R46"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1503T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C13167",
+  "value": "2.7k",
+  "refs": [
+   "R49"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2701T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23203",
+  "value": "560k",
+  "refs": [
+   "R74"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF5603T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22975",
+  "value": "2k",
+  "refs": [
+   "R75"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2001T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_Array_SIP9",
+  "lcsc": "C8692",
+  "value": "10k x 8",
+  "refs": [
+   "RN1",
+   "RN2",
+   "RN3"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   10.16,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours left, EasyEDA left -> 0 deg; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "A09-103JP",
+  "easyeda_package": "RES-ARRAY-TH_9P-P2.54-D1.0",
+  "origin_offset_bbox_method_mm": [
+   10.16,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   10.16,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   10.16,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 9,
+  "pad_numbers_easyeda": 9,
+  "pads_ours": 9,
+  "pads_easyeda": 9,
+  "unique_positions_ours": 9,
+  "unique_positions_easyeda": 9,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 9.275,
+   "180": 13.117,
+   "270": 9.275
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 9.275,
+   "180": 0.0,
+   "270": 9.275
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C5602",
+  "value": "74HC138",
+  "refs": [
+   "U4",
+   "U17",
+   "U18",
+   "U56"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "74HC138D,653",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C5632",
+  "value": "74HC32",
+  "refs": [
+   "U5",
+   "U12",
+   "U21",
+   "U22",
+   "U28",
+   "U52",
+   "U60",
+   "U61"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC32D,653",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-20W_7.5x12.8mm_P1.27mm",
+  "lcsc": "C126008",
+  "value": "74HC541",
+  "refs": [
+   "U6"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.48,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.08,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC541D,653",
+  "easyeda_package": "SOIC-20_L13.0-W7.6-P1.27-LS10.3-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.08,
+  "pad_numbers_ours": 20,
+  "pad_numbers_easyeda": 20,
+  "pads_ours": 20,
+  "pads_easyeda": 20,
+  "unique_positions_ours": 20,
+  "unique_positions_easyeda": 20,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 129.13,
+  "pin1_angle_easyeda_deg": -140.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 8.403,
+   "90": 11.883,
+   "180": 8.403,
+   "270": 0.08
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 3.323,
+   "90": 0.08,
+   "180": 3.323,
+   "270": 0.08
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C546658",
+  "value": "74HC174",
+  "refs": [
+   "U7",
+   "U50"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "74HC174D,653_C546658",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C27597",
+  "value": "74HC74",
+  "refs": [
+   "U9",
+   "U10",
+   "U19",
+   "U45"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC74D,653",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C5593",
+  "value": "74HC08",
+  "refs": [
+   "U11",
+   "U24",
+   "U26",
+   "U29",
+   "U53"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC08D,653",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C5590",
+  "value": "74HC04",
+  "refs": [
+   "U13"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC04D,653",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C6824",
+  "value": "74HC161",
+  "refs": [
+   "U14",
+   "U15",
+   "U16"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "SN74HC161DR",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C5586",
+  "value": "74HC00",
+  "refs": [
+   "U20",
+   "U23",
+   "U27",
+   "U51"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC00D,653",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C27387",
+  "value": "74HC4040",
+  "refs": [
+   "U25",
+   "U37",
+   "U38"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "74HC4040D,653",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C6763",
+  "value": "74HC86",
+  "refs": [
+   "U30"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74HC86DR",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C5627",
+  "value": "74HC257",
+  "refs": [
+   "U31",
+   "U41",
+   "U42",
+   "U55"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "74HC257D,653",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C193666",
+  "value": "MAX3232",
+  "refs": [
+   "U32"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "MAX3232EIDR",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-20W_7.5x12.8mm_P1.27mm",
+  "lcsc": "C10097",
+  "value": "74HC574",
+  "refs": [
+   "U33",
+   "U35",
+   "U36"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.48,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.08,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74HC574DWR",
+  "easyeda_package": "SOIC-20_L13.0-W7.6-P1.27-LS10.3-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.08,
+  "pad_numbers_ours": 20,
+  "pad_numbers_easyeda": 20,
+  "pads_ours": 20,
+  "pads_easyeda": 20,
+  "unique_positions_ours": 20,
+  "unique_positions_easyeda": 20,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 129.13,
+  "pin1_angle_easyeda_deg": -140.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 8.403,
+   "90": 11.883,
+   "180": 8.403,
+   "270": 0.08
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 3.323,
+   "90": 0.08,
+   "180": 3.323,
+   "270": 0.08
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C131891",
+  "value": "74HC166",
+  "refs": [
+   "U34"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -94.66,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.497,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.497 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "low (pad residual 0.50 mm)",
+  "easyeda_part": "74HC166D,653",
+  "easyeda_package": "SOIC-16_L10.8-W4.5-P1.27-LS6.8-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.497,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -146.23,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.647,
+   "90": 7.971,
+   "180": 5.647,
+   "270": 0.497
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.055,
+   "90": 0.497,
+   "180": 2.055,
+   "270": 0.497
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-20W_7.5x12.8mm_P1.27mm",
+  "lcsc": "C5625",
+  "value": "74HC245",
+  "refs": [
+   "U40",
+   "U43",
+   "U44"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.48,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.08,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; symbol pin names agree on 18/20 pads; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC245D,653",
+  "easyeda_package": "SOIC-20_L13.0-W7.6-P1.27-LS10.3-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.08,
+  "pad_numbers_ours": 20,
+  "pad_numbers_easyeda": 20,
+  "pads_ours": 20,
+  "pads_easyeda": 20,
+  "unique_positions_ours": 20,
+  "unique_positions_easyeda": 20,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 129.13,
+  "pin1_angle_easyeda_deg": -140.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 8.403,
+   "90": 11.883,
+   "180": 8.403,
+   "270": 0.08
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 3.323,
+   "90": 0.08,
+   "180": 3.323,
+   "270": 0.08
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "18/20",
+  "symbol_pin_name_differences": [
+   "pad 1 ours \"A->B\" vs EasyEDA \"DIR\"",
+   "pad 19 ours \"CE\" vs EasyEDA \"OE#\""
+  ],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "lcsc": "C12597",
+  "value": "LM311",
+  "refs": [
+   "U49"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.43,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.23,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.230 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.23 mm > 0.2)",
+  "easyeda_part": "LM311DR",
+  "easyeda_package": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.23,
+  "pad_numbers_ours": 8,
+  "pad_numbers_easyeda": 8,
+  "pads_ours": 8,
+  "pads_easyeda": 8,
+  "unique_positions_ours": 8,
+  "unique_positions_easyeda": 8,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 142.41,
+  "pin1_angle_easyeda_deg": -125.15,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 4.18,
+   "90": 5.907,
+   "180": 4.18,
+   "270": 0.23
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.078,
+   "90": 0.23,
+   "180": 2.078,
+   "270": 0.23
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-20W_7.5x12.8mm_P1.27mm",
+  "lcsc": "C455072",
+  "value": "74HC540",
+  "refs": [
+   "U57"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.3,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.05,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "74HC540D,653",
+  "easyeda_package": "SOIC-20_L12.8-W7.5-P1.27-LS10.3-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.05,
+  "pad_numbers_ours": 20,
+  "pad_numbers_easyeda": 20,
+  "pads_ours": 20,
+  "pads_easyeda": 20,
+  "unique_positions_ours": 20,
+  "unique_positions_easyeda": 20,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 129.13,
+  "pin1_angle_easyeda_deg": -140.57,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 8.386,
+   "90": 11.86,
+   "180": 8.386,
+   "270": 0.05
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 3.31,
+   "90": 0.05,
+   "180": 3.31,
+   "270": 0.05
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-16_3.9x9.9mm_P1.27mm",
+  "lcsc": "C8180",
+  "value": "74AC175",
+  "refs": [
+   "U58"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -92.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.261,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; residual 0.261 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "medium (pad residual 0.26 mm > 0.2)",
+  "easyeda_part": "CD74AC175M96",
+  "easyeda_package": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.261,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 119.11,
+  "pin1_angle_easyeda_deg": -148.39,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.527,
+   "90": 7.812,
+   "180": 5.527,
+   "270": 0.261
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.019,
+   "90": 0.261,
+   "180": 2.019,
+   "270": 0.261
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C7643",
+  "value": "74HC11",
+  "refs": [
+   "U59"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.5,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.144,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74HC11DRG4",
+  "easyeda_package": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.144,
+  "pad_numbers_ours": 14,
+  "pad_numbers_easyeda": 14,
+  "pads_ours": 14,
+  "pads_easyeda": 14,
+  "unique_positions_ours": 14,
+  "unique_positions_easyeda": 14,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 123.01,
+  "pin1_angle_easyeda_deg": -145.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 5.088,
+   "90": 7.194,
+   "180": 5.088,
+   "270": 0.144
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.925,
+   "90": 0.144,
+   "180": 1.925,
+   "270": 0.144
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "BarrelJack_Horizontal",
+  "lcsc": "C3096082",
+  "value": "9V",
+  "refs": [
+   "J4"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   -2.875,
+   2.975
+  ],
+  "pad_match_max_err_mm": 0.637,
+  "notes": "pin 1: ours top-right, EasyEDA top-right -> 0 deg; least-squares offset (-3.000, 2.350) is biased by the unequal pad count per side; the bbox method (-2.875, 2.975) is used",
+  "confidence": "low (pad residual 0.64 mm)",
+  "easyeda_part": "PJ-002A",
+  "easyeda_package": "DC-IN-TH_PJ-002A",
+  "origin_offset_bbox_method_mm": [
+   -2.875,
+   2.975
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   -3.0,
+   2.35
+  ],
+  "origin_offset_lsq_mm": [
+   -3.0,
+   2.35
+  ],
+  "pad_group_center_max_err_mm": 0.637,
+  "pad_numbers_ours": 3,
+  "pad_numbers_easyeda": 3,
+  "pads_ours": 3,
+  "pads_easyeda": 3,
+  "unique_positions_ours": 3,
+  "unique_positions_easyeda": 3,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 38.07,
+  "pin1_angle_easyeda_deg": 38.07,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 4.801,
+   "180": 6.789,
+   "270": 4.801
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 2.06,
+   "180": 3.656,
+   "270": 2.06
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "Jack_3.5mm_CUI_SJ1-3525N_Horizontal",
+  "lcsc": "C20182915",
+  "value": "AUDIO / EAR/MIC",
+  "refs": [
+   "J5",
+   "J6"
+  ],
+  "rotation_correction_deg": null,
+  "origin_offset_mm": null,
+  "confidence": "UNMEASURED",
+  "notes": "no EasyEDA footprint for C20182915 (API: Component not found) and no proxy"
+ },
+ {
+  "footprint": "MiniDIN9_CUI_MD-90S",
+  "lcsc": "C7301302",
+  "value": "RGB/AV",
+  "refs": [
+   "J8"
+  ],
+  "rotation_correction_deg": null,
+  "origin_offset_mm": null,
+  "confidence": "UNMEASURED",
+  "notes": "no EasyEDA footprint for C7301302 (API: Component not found) and no proxy"
+ },
+ {
+  "footprint": "DE9_Male_RA_CONNFLY_DS1037",
+  "lcsc": "C75750",
+  "value": "Kempston",
+  "refs": [
+   "J9"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours top-left, EasyEDA top-left -> 0 deg",
+  "confidence": "high",
+  "easyeda_part": "DS1037-09MNAKT74-0CC",
+  "easyeda_package": "DB9-TH_DT10121-M5N3-4F",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 11,
+  "pad_numbers_easyeda": 11,
+  "pads_ours": 11,
+  "pads_easyeda": 11,
+  "unique_positions_ours": 11,
+  "unique_positions_easyeda": 11,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 165.62,
+  "pin1_angle_easyeda_deg": 165.62,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 9.002,
+   "180": 12.731,
+   "270": 9.002
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 8.169,
+   "180": 3.645,
+   "270": 8.169
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "0/2",
+  "symbol_pin_name_differences": [
+   "pad 10 ours \"SH\" vs EasyEDA \"MH1\"",
+   "pad 11 ours \"SH\" vs EasyEDA \"MH2\""
+  ],
+  "easyeda_pin1_marker_nearest_pad": "10",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SW_DIP_SPSTx03_SMD_P2.54mm_HX",
+  "lcsc": "C7421520",
+  "value": "ROM set / FN OFF",
+  "refs": [
+   "SW2",
+   "SW11"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours bottom-left, EasyEDA bottom-left ('-BL') -> 0 deg; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "2.54-3P TPGT",
+  "easyeda_package": "SW-SMD_6P-L7.6-W6.0-P2.54-LS9.3-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -120.57,
+  "pin1_angle_easyeda_deg": -120.57,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 6.752,
+   "180": 9.548,
+   "270": 6.752
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 4.057,
+   "180": 0.0,
+   "270": 4.057
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C21189",
+  "value": "0R",
+  "refs": [
+   "R100",
+   "R101",
+   "R102",
+   "R103",
+   "R104",
+   "R105"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF0000T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C43417",
+  "value": "74AHCT1G86",
+  "refs": [
+   "U70"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -91.35,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.054,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg",
+  "confidence": "high",
+  "easyeda_part": "SN74AHCT1G86DBVR",
+  "easyeda_package": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
+  "origin_offset_bbox_method_mm": [
+   -0.005,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.011,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.054,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -129.47,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.996,
+   "90": 2.823,
+   "180": 1.996,
+   "270": 0.054
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.748,
+   "90": 1.009,
+   "180": 0.748,
+   "270": 0.054
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm",
+  "lcsc": "C39843328",
+  "value": "RP2354B",
+  "refs": [
+   "U71"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.24,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.042,
+  "notes": "pin 1: ours top-left, EasyEDA top-left ('-TL') -> 0 deg; symbol pin names agree on 81/81 pads; pad pattern alone fits equally at 0/90/180/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "RP2354B_C39843328",
+  "easyeda_package": "QFN-80_L10.0-W10.0-P0.40-TL-EP3.4",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.042,
+  "pad_numbers_ours": 81,
+  "pad_numbers_easyeda": 81,
+  "pads_ours": 81,
+  "pads_easyeda": 81,
+  "unique_positions_ours": 81,
+  "unique_positions_easyeda": 81,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 142.49,
+  "pin1_angle_easyeda_deg": 142.25,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 7.648,
+   "180": 10.816,
+   "270": 7.648
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.042,
+   "180": 0.042,
+   "270": 0.042
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "81/81",
+  "easyeda_package_pin1_suffix": "TL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "TSSOP-20_4.4x6.5mm_P0.65mm",
+  "lcsc": "C7848",
+  "value": "74LVC245A",
+  "refs": [
+   "U72",
+   "U73",
+   "U74"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.08,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.008,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; 16 pin names agree once our 0-based A0-A7 / Y0-Y7 and G1 / G2 are read as EasyEDA's 1-based A1-A8 / Y1-Y8 and OE1# / OE2#; symbol pin names agree on 18/20 pads; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74LVC245APWR",
+  "easyeda_package": "TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.008,
+  "pad_numbers_ours": 20,
+  "pad_numbers_easyeda": 20,
+  "pads_ours": 20,
+  "pads_easyeda": 20,
+  "unique_positions_ours": 20,
+  "unique_positions_easyeda": 20,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 134.38,
+  "pin1_angle_easyeda_deg": -135.53,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 4.838,
+   "90": 6.842,
+   "180": 4.838,
+   "270": 0.008
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.185,
+   "90": 0.008,
+   "180": 2.185,
+   "270": 0.008
+  },
+  "flags": [],
+  "symbol_pin_names_index_shifted": 16,
+  "symbol_pin_names_agree": "18/20",
+  "symbol_pin_name_differences": [
+   "pad 1 ours \"A->B\" vs EasyEDA \"DIR\"",
+   "pad 19 ours \"CE\" vs EasyEDA \"OE#\""
+  ],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_Array_Convex_4x0603",
+  "lcsc": "C25508",
+  "value": "4x33R",
+  "refs": [
+   "RN7",
+   "RN8"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -86.82,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.1,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "4D03WGJ0330T5E",
+  "easyeda_package": "RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.1,
+  "pad_numbers_ours": 8,
+  "pad_numbers_easyeda": 8,
+  "pads_ours": 8,
+  "pads_easyeda": 8,
+  "unique_positions_ours": 8,
+  "unique_positions_easyeda": 8,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 126.87,
+  "pin1_angle_easyeda_deg": -146.31,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.746,
+   "90": 2.468,
+   "180": 1.746,
+   "270": 0.1
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.574,
+   "90": 0.1,
+   "180": 0.574,
+   "270": 0.1
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C7666",
+  "value": "74LVC1G08",
+  "refs": [
+   "U75"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 175.34,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.2,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; residual 0.200 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected",
+  "confidence": "medium (pad residual 0.20 mm > 0.2)",
+  "easyeda_part": "SN74LVC1G08DBVR",
+  "easyeda_package": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.04,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.2,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -36.15,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.941,
+   "90": 2.084,
+   "180": 0.2,
+   "270": 2.084
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.088,
+   "90": 0.834,
+   "180": 0.2,
+   "270": 0.834
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-6",
+  "lcsc": "C10429",
+  "value": "74LVC2G17",
+  "refs": [
+   "U76",
+   "U77",
+   "U78",
+   "U79",
+   "U80"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.29,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.012,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; symbol pin names agree on 6/6 pads; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74LVC2G17DBVR",
+  "easyeda_package": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.012,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 140.13,
+  "pin1_angle_easyeda_deg": -129.58,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.954,
+   "90": 2.763,
+   "180": 1.954,
+   "270": 0.012
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.96,
+   "90": 0.012,
+   "180": 0.96,
+   "270": 0.012
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "6/6",
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C25803",
+  "value": "100k",
+  "refs": [
+   "R109",
+   "R133",
+   "R135"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1003T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C19702",
+  "value": "10uF",
+  "refs": [
+   "C103",
+   "C119",
+   "C131",
+   "C143"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10A106KP8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C7834",
+  "value": "74LVC1G126",
+  "refs": [
+   "U81"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 175.34,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.2,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; residual 0.200 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected",
+  "confidence": "medium (pad residual 0.20 mm > 0.2)",
+  "easyeda_part": "SN74LVC1G126DBVR",
+  "easyeda_package": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.04,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.2,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -36.15,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.941,
+   "90": 2.084,
+   "180": 0.2,
+   "270": 2.084
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.088,
+   "90": 0.834,
+   "180": 0.2,
+   "270": 0.834
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C43450",
+  "value": "74AHCT1G32",
+  "refs": [
+   "U82",
+   "U86"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 175.34,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.2,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; residual 0.200 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected",
+  "confidence": "medium (pad residual 0.20 mm > 0.2)",
+  "easyeda_part": "SN74AHCT1G32DBVR",
+  "easyeda_package": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.04,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.2,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -36.15,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.941,
+   "90": 2.084,
+   "180": 0.2,
+   "270": 2.084
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.088,
+   "90": 0.834,
+   "180": 0.2,
+   "270": 0.834
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-363_SC-70-6",
+  "lcsc": "C7849",
+  "value": "74LVC2G07",
+  "refs": [
+   "U83"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 176.69,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.108,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; symbol pin names agree on 6/6 pads; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74LVC2G07DCKR",
+  "easyeda_package": "SC-70-6_L2.2-W1.3-P0.65-LS2.2-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.108,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 142.18,
+  "pin1_angle_easyeda_deg": -34.5,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.075,
+   "90": 1.469,
+   "180": 0.108,
+   "270": 1.469
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.108,
+   "90": 0.783,
+   "180": 0.108,
+   "270": 0.783
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "6/6",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22962",
+  "value": "220R",
+  "refs": [
+   "R112"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2200T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "TSSOP-16_4.4x5mm_P0.65mm",
+  "lcsc": "C41558098",
+  "value": "74LVC165A",
+  "refs": [
+   "U84"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours bottom-left, EasyEDA bottom-left ('-BL') -> 0 deg; symbol pin names agree on 13/16 pads; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "SN74LVC165APWR",
+  "easyeda_package": "TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 16,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 16,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -128.44,
+  "pin1_angle_easyeda_deg": -128.45,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 4.568,
+   "180": 6.46,
+   "270": 4.568
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 2.441,
+   "180": 0.0,
+   "270": 2.441
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "13/16",
+  "symbol_pin_name_differences": [
+   "pad 1 ours \"~{PL}\" vs EasyEDA \"SH/LD#\"",
+   "pad 15 ours \"~{CE}\" vs EasyEDA \"CLK INH\"",
+   "pad 2 ours \"CP\" vs EasyEDA \"CLK\""
+  ],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_Array_Convex_4x0603",
+  "lcsc": "C29718",
+  "value": "4x10k",
+  "refs": [
+   "RN9",
+   "RN10",
+   "RN11"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -86.82,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.1,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "4D03WGJ0103T5E",
+  "easyeda_package": "RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.1,
+  "pad_numbers_ours": 8,
+  "pad_numbers_easyeda": 8,
+  "pads_ours": 8,
+  "pads_easyeda": 8,
+  "unique_positions_ours": 8,
+  "unique_positions_easyeda": 8,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 126.87,
+  "pin1_angle_easyeda_deg": -146.31,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.746,
+   "90": 2.468,
+   "180": 1.746,
+   "270": 0.1
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.574,
+   "90": 0.1,
+   "180": 0.574,
+   "270": 0.1
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23228",
+  "value": "680R",
+  "refs": [
+   "R115"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF6800T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "LED_0603_1608Metric",
+  "lcsc": "C2286",
+  "value": "red",
+  "refs": [
+   "D45"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.037,
+  "notes": "POLARITY by symbol pin names: EasyEDA cathode = pad 2 (K), ours = pad 1 (K); EasyEDA numbers the cathode 2, ours 1: matched cathode-to-cathode; a pad-number match would give the opposite rotation and reverse the part; EasyEDA's layer-101 pin-1 dot is at pad 1, which is NOT the cathode (pad 2): the dot marks pin 1, not polarity; pad pattern alone fits equally at 0/180: polarity decided by the symbol pin names",
+  "confidence": "high (cathode-matched)",
+  "easyeda_part": "KT-0603R",
+  "easyeda_package": "LED-SMD_L1.6-W0.8-R-RD",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.037,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "2",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.037,
+   "90": 1.088,
+   "180": 1.538,
+   "270": 1.088
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.037,
+   "90": 1.088,
+   "180": 0.037,
+   "270": 1.088
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "R",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_C0402",
+  "lcsc": "C1525",
+  "value": "100nF",
+  "refs": [
+   "C108",
+   "C109",
+   "C110",
+   "C111",
+   "C112",
+   "C113",
+   "C115",
+   "C116",
+   "C117",
+   "C121",
+   "C122",
+   "C123"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.055,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL05B104KO5NNNC",
+  "easyeda_package": "C0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.055,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.055,
+   "90": 0.634,
+   "180": 0.895,
+   "270": 0.634
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.055,
+   "90": 0.634,
+   "180": 0.055,
+   "270": 0.634
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_C0402_wide",
+  "lcsc": "C23733",
+  "value": "4.7uF",
+  "refs": [
+   "C120",
+   "C124"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.095,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL05A475MP5NRNC",
+  "easyeda_package": "C0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.095,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.095,
+   "90": 0.665,
+   "180": 0.935,
+   "270": 0.665
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.095,
+   "90": 0.665,
+   "180": 0.095,
+   "270": 0.665
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_R0402",
+  "lcsc": "C25105",
+  "value": "33R",
+  "refs": [
+   "R116"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.042,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0402WGF330JTCE",
+  "easyeda_package": "R0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.042,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.908,
+   "270": 0.643
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.042,
+   "270": 0.643
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_C0402",
+  "lcsc": "C23733",
+  "value": "4.7uF",
+  "refs": [
+   "C125"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.055,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL05A475MP5NRNC",
+  "easyeda_package": "C0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.055,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.055,
+   "90": 0.634,
+   "180": 0.895,
+   "270": 0.634
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.055,
+   "90": 0.634,
+   "180": 0.055,
+   "270": 0.634
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_L_AOTA-B201610S3R3",
+  "lcsc": "C42411119",
+  "value": "3.3uH",
+  "refs": [
+   "L1"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.3,
+  "notes": "residual 0.300 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "medium (symmetric: 0/180 equivalent, convention pad 1 -> pad 1; pad residual 0.30 mm > 0.2)",
+  "easyeda_part": "AOTA-B201610S3R3-101-T",
+  "easyeda_package": "IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.3,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.3,
+   "90": 1.221,
+   "180": 1.7,
+   "270": 1.221
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.3,
+   "90": 1.221,
+   "180": 0.3,
+   "270": 1.221
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "lcsc": "C20625731",
+  "value": "12MHz",
+  "refs": [
+   "Y10"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours bottom-left, EasyEDA bottom-left ('-BL') -> 0 deg; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "ABM8-272-T3_C20625731",
+  "easyeda_package": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 4,
+  "pad_numbers_easyeda": 4,
+  "pads_ours": 4,
+  "pads_easyeda": 4,
+  "unique_positions_ours": 4,
+  "unique_positions_easyeda": 4,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -142.31,
+  "pin1_angle_easyeda_deg": -142.31,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 1.966,
+   "180": 2.78,
+   "270": 1.966
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.0,
+   "90": 0.354,
+   "180": 0.0,
+   "270": 0.354
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C1644",
+  "value": "15pF",
+  "refs": [
+   "C126",
+   "C127"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10C150JB8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_R0402",
+  "lcsc": "C11702",
+  "value": "1k",
+  "refs": [
+   "R117"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.042,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0402WGF1001TCE",
+  "easyeda_package": "R0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.042,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.908,
+   "270": 0.643
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.042,
+   "270": 0.643
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SW_SPST_TS-1187A",
+  "lcsc": "C318884",
+  "value": "BOOTSEL / FN_RESET / S3_RST / S3_BOOT",
+  "refs": [
+   "SW12",
+   "SW13",
+   "SW14",
+   "SW15"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.025,
+  "notes": "pad numbers not comparable (EasyEDA 1,2,3,4 vs ours 1,2): matched by geometry, EasyEDA 1->1, 2->1, 3->2, 4->2; pad pattern alone fits equally at 0/180: equivalent for this part (no pin 1)",
+  "confidence": "medium (symmetric: 0/180 equivalent; matched by geometry)",
+  "easyeda_part": "TS-1187A-B-A-B",
+  "easyeda_package": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.025,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 4,
+  "pads_ours": 4,
+  "pads_easyeda": 4,
+  "unique_positions_ours": 4,
+  "unique_positions_easyeda": 4,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1/2",
+  "pin1_angle_ours_deg": 90.0,
+  "pin1_angle_easyeda_deg": 90.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.025,
+   "90": 2.634,
+   "180": 3.725,
+   "270": 2.634
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.025,
+   "90": 1.609,
+   "180": 0.025,
+   "270": 1.609
+  },
+  "flags": [
+   "geometric-match"
+  ],
+  "easyeda_package_pin1_suffix": "TL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23",
+  "lcsc": "C37704",
+  "value": "BAT54C",
+  "refs": [
+   "D46"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 172.19,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.298,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; residual 0.298 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; least-squares offset (0.099, 0.000) is biased by the unequal pad count per side; the bbox method (-0.000, 0.000) is used",
+  "confidence": "medium (pad residual 0.30 mm > 0.2)",
+  "easyeda_part": "BAT54C,215",
+  "easyeda_package": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.099,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.298,
+  "pad_numbers_ours": 3,
+  "pad_numbers_easyeda": 3,
+  "pads_ours": 3,
+  "pads_easyeda": 3,
+  "unique_positions_ours": 3,
+  "unique_positions_easyeda": 3,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 134.62,
+  "pin1_angle_easyeda_deg": -37.57,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.67,
+   "90": 1.899,
+   "180": 0.298,
+   "270": 1.899
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.854,
+   "90": 0.925,
+   "180": 0.298,
+   "270": 0.925
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "RPI_R0402",
+  "lcsc": "C25100",
+  "value": "27R",
+  "refs": [
+   "R123",
+   "R124"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.042,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0402WGF270JTCE",
+  "easyeda_package": "R0402",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.042,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.908,
+   "270": 0.643
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.042,
+   "90": 0.643,
+   "180": 0.042,
+   "270": 0.643
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "ESP32-S3-WROOM-1",
+  "lcsc": "C2913202",
+  "value": "ESP32-S3-WROOM-1-N16R8",
+  "refs": [
+   "U85"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.05,
+  "origin_offset_mm": [
+   0.0,
+   3.62
+  ],
+  "pad_match_max_err_mm": 0.015,
+  "notes": "pin 1: ours top-left, EasyEDA top-left -> 0 deg; symbol pin names agree on 39/41 pads",
+  "confidence": "high",
+  "easyeda_part": "ESP32-S3-WROOM-1(N16R8)",
+  "easyeda_package": "WIRELM-SMD_ESP32-S3-WROOM-1",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   3.62
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   3.62
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   3.627
+  ],
+  "pad_group_center_max_err_mm": 0.015,
+  "pad_numbers_ours": 41,
+  "pad_numbers_easyeda": 41,
+  "pads_ours": 41,
+  "pads_easyeda": 49,
+  "unique_positions_ours": 41,
+  "unique_positions_easyeda": 49,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 134.58,
+  "pin1_angle_easyeda_deg": 134.53,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.015,
+   "90": 14.092,
+   "180": 19.928,
+   "270": 14.091
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.02,
+   "90": 4.095,
+   "180": 5.26,
+   "270": 4.425
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "39/41",
+  "symbol_pin_name_differences": [
+   "pad 13 ours \"USB_D-\" vs EasyEDA \"IO19\"",
+   "pad 14 ours \"USB_D+\" vs EasyEDA \"IO20\""
+  ],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C15849",
+  "value": "1uF",
+  "refs": [
+   "C130",
+   "C134",
+   "C147",
+   "C148"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10A105KB8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "TF-SMD_TF-015",
+  "lcsc": "C113206",
+  "value": "microSD",
+  "refs": [
+   "J31"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.007,
+  "notes": "pin 1: ours top-right, EasyEDA top-right -> 0 deg; symbol pin names agree on 13/13 pads",
+  "confidence": "high",
+  "easyeda_part": "TF-015",
+  "easyeda_package": "TF-SMD_TF-015",
+  "origin_offset_bbox_method_mm": [
+   -0.003,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   -0.001,
+   0.002
+  ],
+  "pad_group_center_max_err_mm": 0.007,
+  "pad_numbers_ours": 13,
+  "pad_numbers_easyeda": 13,
+  "pads_ours": 13,
+  "pads_easyeda": 13,
+  "unique_positions_ours": 13,
+  "unique_positions_easyeda": 13,
+  "npth_ours": 2,
+  "holes_easyeda": 2,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 65.68,
+  "pin1_angle_easyeda_deg": 65.68,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.006,
+   "90": 10.134,
+   "180": 14.333,
+   "270": 10.136
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.006,
+   "90": 7.735,
+   "180": 10.129,
+   "270": 7.737
+  },
+  "flags": [],
+  "mech_origin_offset_mm": [
+   -0.003,
+   0.0
+  ],
+  "mech_feature_err_at_bbox_offset_mm": 0.004,
+  "mech_feature_err_at_mech_offset_mm": 0.004,
+  "smd_pad_err_at_mech_offset_mm": 0.008,
+  "symbol_pin_names_agree": "13/13",
+  "easyeda_pin1_marker_nearest_pad": "13",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23138",
+  "value": "330R",
+  "refs": [
+   "R127"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF3300T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C52917434",
+  "value": "WS2812B-2020-V6",
+  "refs": [
+   "D47"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 1.45,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.05,
+  "notes": "pin 1: ours top-left, EasyEDA top-left -> 0 deg; symbol pin names agree on 4/4 pads; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "WS2812B-2020-V6",
+  "easyeda_package": "LED-SMD_4P-L2.2-W2.0-P1.00_WS2815C-2020-4P",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.05,
+  "pad_numbers_ours": 4,
+  "pad_numbers_easyeda": 4,
+  "pads_ours": 4,
+  "pads_easyeda": 4,
+  "unique_positions_ours": 4,
+  "unique_positions_easyeda": 4,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 148.99,
+  "pin1_angle_easyeda_deg": 147.54,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 1.48,
+   "180": 2.092,
+   "270": 1.48
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 0.482,
+   "180": 0.05,
+   "270": 0.482
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "4/4",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+  "lcsc": "C165948",
+  "value": "USB-C",
+  "refs": [
+   "J32"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": -0.21,
+  "origin_offset_mm": [
+   0.0,
+   -1.414
+  ],
+  "pad_match_max_err_mm": 0.165,
+  "notes": "pin A1: ours top-left, EasyEDA top-left -> 0 deg; EasyEDA merged pad 'A1B12' = our A1 + B12; EasyEDA merged pad 'A4B9' = our A4 + B9; EasyEDA merged pad 'B1A12' = our B1 + A12; EasyEDA merged pad 'B4A9' = our B4 + A9; EasyEDA 1,2,3,4 matched by geometry to our SH; symbol pin names agree on 20/20 pads",
+  "confidence": "medium (mechanical vs pad-bbox offset differ by 0.17 mm (mechanical used))",
+  "easyeda_part": "TYPE-C-31-M-12",
+  "easyeda_package": "USB-C_SMD-TYPE-C-31-M-12_1",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   -1.585
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   -1.498
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   -1.567
+  ],
+  "pad_group_center_max_err_mm": 0.165,
+  "pad_numbers_ours": 17,
+  "pad_numbers_easyeda": 16,
+  "pads_ours": 20,
+  "pads_easyeda": 16,
+  "unique_positions_ours": 16,
+  "unique_positions_easyeda": 16,
+  "npth_ours": 2,
+  "holes_easyeda": 2,
+  "pin1_pad_ours": "A1",
+  "pin1_pad_easyeda": "A1B12",
+  "pin1_angle_ours_deg": 156.1,
+  "pin1_angle_easyeda_deg": 156.31,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.05,
+   "90": 3.598,
+   "180": 5.088,
+   "270": 3.598
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 2.237,
+   "90": 3.956,
+   "180": 4.502,
+   "270": 3.956
+  },
+  "flags": [],
+  "mech_origin_offset_mm": [
+   0.0,
+   -1.414
+  ],
+  "mech_feature_err_at_bbox_offset_mm": 0.191,
+  "mech_feature_err_at_mech_offset_mm": 0.022,
+  "smd_pad_err_at_mech_offset_mm": 0.164,
+  "symbol_pin_names_agree": "20/20",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23186",
+  "value": "5.1k",
+  "refs": [
+   "R128",
+   "R129"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF5101T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-6",
+  "lcsc": "C7519",
+  "value": "USBLC6-2SC6",
+  "refs": [
+   "U87"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.29,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.012,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "USBLC6-2SC6",
+  "easyeda_package": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.012,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 140.13,
+  "pin1_angle_easyeda_deg": -129.58,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.954,
+   "90": 2.763,
+   "180": 1.954,
+   "270": 0.012
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.96,
+   "90": 0.012,
+   "180": 0.96,
+   "270": 0.012
+  },
+  "flags": [],
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm",
+  "lcsc": "C964632",
+  "value": "CP2102N-A02-GQFN28",
+  "refs": [
+   "U88"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.77,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.073,
+  "notes": "pin 1: ours top-left, EasyEDA top-left ('-TL') -> 0 deg; symbol pin names agree on 29/29 pads; pad pattern alone fits equally at 0/90/180/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "CP2102N-A02-GQFN28R",
+  "easyeda_package": "QFN-28_L5.0-W5.0-P0.50-TL-EP3.3",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.073,
+  "pad_numbers_ours": 29,
+  "pad_numbers_easyeda": 29,
+  "pads_ours": 29,
+  "pads_easyeda": 29,
+  "unique_positions_ours": 29,
+  "unique_positions_easyeda": 29,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 148.52,
+  "pin1_angle_easyeda_deg": 147.75,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.071,
+   "90": 3.631,
+   "180": 5.134,
+   "270": 3.631
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.071,
+   "90": 0.071,
+   "180": 0.071,
+   "270": 0.071
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "29/29",
+  "easyeda_package_pin1_suffix": "TL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C19666",
+  "value": "4.7uF",
+  "refs": [
+   "C137"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.075,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "CL10A475KO8NNNC",
+  "easyeda_package": "C0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.075,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 1.475,
+   "270": 1.044
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C31850",
+  "value": "22k",
+  "refs": [
+   "R130",
+   "R136"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF2202T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C25819",
+  "value": "47k",
+  "refs": [
+   "R131"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF4702T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-363_SC-70-6",
+  "lcsc": "C62892",
+  "value": "UMH3N",
+  "refs": [
+   "U89"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 176.57,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.112,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; symbol pin names agree on 6/6 pads; pad pattern alone fits equally at 0/180: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "UMH3N",
+  "easyeda_package": "SC-70-6_L2.2-W1.3-P0.65-LS2.1-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.112,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 142.18,
+  "pin1_angle_easyeda_deg": -34.38,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.079,
+   "90": 1.472,
+   "180": 0.112,
+   "270": 1.472
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.112,
+   "90": 0.786,
+   "180": 0.112,
+   "270": 0.786
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "6/6",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "D_SMA",
+  "lcsc": "C8678",
+  "value": "SS34",
+  "refs": [
+   "D48"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.2,
+  "notes": "POLARITY by symbol pin names: EasyEDA cathode = pad 1 (K), ours = pad 1 (K); pad pattern alone fits equally at 0/180: polarity decided by the symbol pin names",
+  "confidence": "high (cathode-matched)",
+  "easyeda_part": "SS34_C8678",
+  "easyeda_package": "SMA_L4.3-W2.6-LS5.2-RD",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.2,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.2,
+   "90": 2.973,
+   "180": 4.2,
+   "270": 2.973
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.2,
+   "90": 2.973,
+   "180": 0.2,
+   "270": 2.973
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "RD",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-6",
+  "lcsc": "C191884",
+  "value": "TPS54202",
+  "refs": [
+   "U46"
+  ],
+  "rotation_correction_deg": 270,
+  "raw_angle_deg": -90.29,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.012,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-left ('-BL') -> 270 deg; symbol pin names agree on 6/6 pads; pad pattern alone fits equally at 90/270: pin 1 decided by the pad numbers",
+  "confidence": "high",
+  "easyeda_part": "TPS54202DDCR",
+  "easyeda_package": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.012,
+  "pad_numbers_ours": 6,
+  "pad_numbers_easyeda": 6,
+  "pads_ours": 6,
+  "pads_easyeda": 6,
+  "unique_positions_ours": 6,
+  "unique_positions_easyeda": 6,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 140.13,
+  "pin1_angle_easyeda_deg": -129.58,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 1.954,
+   "90": 2.763,
+   "180": 1.954,
+   "270": 0.012
+  },
+  "best_rotation_by_pattern": 270,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.96,
+   "90": 0.012,
+   "180": 0.96,
+   "270": 0.012
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "6/6",
+  "easyeda_package_pin1_suffix": "BL",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "L_Sunlord_SWPA6045S",
+  "lcsc": "C79272",
+  "value": "10uH",
+  "refs": [
+   "L2"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.353,
+  "notes": "residual 0.353 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "low (symmetric: 0/180 equivalent, convention pad 1 -> pad 1; pad residual 0.35 mm)",
+  "easyeda_part": "SWPA6045S100MT",
+  "easyeda_package": "IND-SMD_L6.0-W6.0_SWPA6045S",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.353,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.353,
+   "90": 3.441,
+   "180": 4.853,
+   "270": 3.441
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.353,
+   "90": 3.441,
+   "180": 0.353,
+   "270": 3.441
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C25952",
+  "value": "13.3k",
+  "refs": [
+   "R134"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.072,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "0603WAF1332T5E",
+  "easyeda_package": "R0603",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.072,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 1.578,
+   "270": 1.117
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.072,
+   "90": 1.117,
+   "180": 0.072,
+   "270": 1.117
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "Fuse_1206_3216Metric",
+  "lcsc": "C269119",
+  "value": "1.1A",
+  "refs": [
+   "F1"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.045,
+  "notes": "symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "high (symmetric: 0/180 equivalent, convention pad 1 -> pad 1)",
+  "easyeda_part": "SMD1206B110TFT",
+  "easyeda_package": "F1206",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.045,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.045,
+   "90": 2.012,
+   "180": 2.845,
+   "270": 2.012
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.045,
+   "90": 2.012,
+   "180": 0.045,
+   "270": 2.012
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "D_SMA",
+  "lcsc": "C2480",
+  "value": "SS14",
+  "refs": [
+   "D49",
+   "D50"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.035,
+  "notes": "POLARITY by symbol pin names: EasyEDA cathode = pad 1 (K), ours = pad 1 (K); pad pattern alone fits equally at 0/180: polarity decided by the symbol pin names",
+  "confidence": "high (cathode-matched)",
+  "easyeda_part": "SS14",
+  "easyeda_package": "SMA_L4.2-W2.6-LS5.0-RD_1",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.035,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.035,
+   "90": 2.804,
+   "180": 3.965,
+   "270": 2.804
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.035,
+   "90": 2.804,
+   "180": 0.035,
+   "270": 2.804
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "2/2",
+  "easyeda_package_pin1_suffix": "RD",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C141836",
+  "value": "TLV62569DBV",
+  "refs": [
+   "U90"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 175.34,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.2,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; symbol pin names agree on 5/5 pads; residual 0.200 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected",
+  "confidence": "medium (pad residual 0.20 mm > 0.2)",
+  "easyeda_part": "TLV62569DBVR",
+  "easyeda_package": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.04,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.2,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -36.15,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.941,
+   "90": 2.084,
+   "180": 0.2,
+   "270": 2.084
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 1.088,
+   "90": 0.834,
+   "180": 0.2,
+   "270": 0.834
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "5/5",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "L_Sunlord_SWPA4030S",
+  "lcsc": "C36409",
+  "value": "2.2uH",
+  "refs": [
+   "L3"
+  ],
+  "rotation_correction_deg": 0,
+  "raw_angle_deg": 0.0,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.3,
+  "notes": "residual 0.300 mm is a land-pattern size difference symmetric about the center (pad-center and copper bbox centers agree), so rotation and offset are unaffected; symmetric 2-terminal part: 0 and 180 are equivalent (convention: EasyEDA pad 1 on our pad 1)",
+  "confidence": "medium (symmetric: 0/180 equivalent, convention pad 1 -> pad 1; pad residual 0.30 mm > 0.2)",
+  "easyeda_part": "SWPA4030S2R2MT",
+  "easyeda_package": "IND-SMD_L4.0-W4.0_LQH44PN2R2MP0L",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.3,
+  "pad_numbers_ours": 2,
+  "pad_numbers_easyeda": 2,
+  "pads_ours": 2,
+  "pads_easyeda": 2,
+  "unique_positions_ours": 2,
+  "unique_positions_easyeda": 2,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": -180.0,
+  "pin1_angle_easyeda_deg": -180.0,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 0.3,
+   "90": 2.343,
+   "180": 3.3,
+   "270": 2.343
+  },
+  "best_rotation_by_pattern": 0,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.3,
+   "90": 2.343,
+   "180": 0.3,
+   "270": 2.343
+  },
+  "flags": [],
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ },
+ {
+  "footprint": "SOT-23-5",
+  "lcsc": "C23380830",
+  "value": "AP2112K-3.3",
+  "refs": [
+   "U91"
+  ],
+  "rotation_correction_deg": 180,
+  "raw_angle_deg": 179.99,
+  "origin_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_match_max_err_mm": 0.0,
+  "notes": "pin 1: ours top-left, EasyEDA bottom-right ('-BR') -> 180 deg; symbol pin names agree on 5/5 pads",
+  "confidence": "high",
+  "easyeda_part": "AP2112K-3.3TRG1_C23380830",
+  "easyeda_package": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR",
+  "origin_offset_bbox_method_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_padcenter_bbox_mm": [
+   0.0,
+   0.0
+  ],
+  "origin_offset_lsq_mm": [
+   0.0,
+   0.0
+  ],
+  "pad_group_center_max_err_mm": 0.0,
+  "pad_numbers_ours": 5,
+  "pad_numbers_easyeda": 5,
+  "pads_ours": 5,
+  "pads_easyeda": 5,
+  "unique_positions_ours": 5,
+  "unique_positions_easyeda": 5,
+  "npth_ours": 0,
+  "holes_easyeda": 0,
+  "pin1_pad_ours": "1",
+  "pin1_pad_easyeda": "1",
+  "pin1_angle_ours_deg": 139.18,
+  "pin1_angle_easyeda_deg": -40.81,
+  "pattern_rms_err_by_rotation_mm": {
+   "0": 2.78,
+   "90": 1.966,
+   "180": 0.0,
+   "270": 1.966
+  },
+  "best_rotation_by_pattern": 180,
+  "geometric_rms_err_by_rotation_mm": {
+   "0": 0.984,
+   "90": 0.721,
+   "180": 0.0,
+   "270": 0.721
+  },
+  "flags": [],
+  "symbol_pin_names_agree": "5/5",
+  "easyeda_package_pin1_suffix": "BR",
+  "easyeda_pin1_marker_nearest_pad": "1",
+  "easyeda_pin1_marker_ok": true
+ }
+]

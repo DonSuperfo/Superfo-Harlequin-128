@@ -1,0 +1,22 @@
+{
+ "DE9_Male_RA_CONNFLY_DS1037.step": {
+  "c_origin": [
+   3989.4909,
+   3015.1989
+  ],
+  "c_rotation": "0,0,0",
+  "lcsc": "C75750",
+  "uuid": "229279761a4c4689a96f326afb707ff8",
+  "z": -15.748
+ },
+ "TSSOP-16_4.4x5mm_P0.65mm.step": {
+  "c_origin": [
+   399.7567,
+   301.161
+  ],
+  "c_rotation": "0,0,90",
+  "lcsc": "C41558098",
+  "uuid": "534f03d8fe164fbab551f91e5a792e30",
+  "z": 0.0
+ }
+}
