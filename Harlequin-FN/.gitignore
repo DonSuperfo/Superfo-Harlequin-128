@@ -1,0 +1,12 @@
+# local runs, not sources
+__pycache__/
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+hw/Harlequin-FN-Rev0/analysis/
+hw/Harlequin-FN-Rev0/datasheets/*
+!hw/Harlequin-FN-Rev0/datasheets/zx-*.txt
+hw/Harlequin-FN-Rev0/exports/*.dsn
+hw/Harlequin-FN-Rev0/exports/*.ses
+hw/Harlequin-FN-Rev0/exports/freerouting.log

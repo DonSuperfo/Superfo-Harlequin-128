@@ -1,0 +1,1442 @@
+{
+ "C1": {
+  "digikey": "P19522CT-ND",
+  "line": "C1, C3, C27, C37, C38",
+  "note": "",
+  "value": "10uF"
+ },
+ "C10": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C11": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C12": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C13": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C14": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C15": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C16": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C17": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C19": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C2": {
+  "digikey": "445-173185-1-ND",
+  "line": "C2, C4",
+  "note": "",
+  "value": "27pF"
+ },
+ "C20": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C21": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C22": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C23": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C24": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C25": {
+  "digikey": "BC1001CT-ND",
+  "line": "C25, C33, C40",
+  "note": "",
+  "value": "10pF"
+ },
+ "C26": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C27": {
+  "digikey": "P19522CT-ND",
+  "line": "C1, C3, C27, C37, C38",
+  "note": "",
+  "value": "10uF"
+ },
+ "C28": {
+  "digikey": "1189-1546-1-ND",
+  "line": "C28, C29",
+  "note": "",
+  "value": "220uF"
+ },
+ "C29": {
+  "digikey": "1189-1546-1-ND",
+  "line": "C28, C29",
+  "note": "",
+  "value": "220uF"
+ },
+ "C3": {
+  "digikey": "P19522CT-ND",
+  "line": "C1, C3, C27, C37, C38",
+  "note": "",
+  "value": "10uF"
+ },
+ "C31": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C32": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C33": {
+  "digikey": "BC1001CT-ND",
+  "line": "C25, C33, C40",
+  "note": "",
+  "value": "10pF"
+ },
+ "C34": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C35": {
+  "digikey": "BC1075CT-ND",
+  "line": "C35, C36",
+  "note": "",
+  "value": "3.3nF"
+ },
+ "C36": {
+  "digikey": "BC1075CT-ND",
+  "line": "C35, C36",
+  "note": "",
+  "value": "3.3nF"
+ },
+ "C37": {
+  "digikey": "P19522CT-ND",
+  "line": "C1, C3, C27, C37, C38",
+  "note": "",
+  "value": "10uF"
+ },
+ "C38": {
+  "digikey": "P19522CT-ND",
+  "line": "C1, C3, C27, C37, C38",
+  "note": "",
+  "value": "10uF"
+ },
+ "C39": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C4": {
+  "digikey": "445-173185-1-ND",
+  "line": "C2, C4",
+  "note": "",
+  "value": "27pF"
+ },
+ "C40": {
+  "digikey": "BC1001CT-ND",
+  "line": "C25, C33, C40",
+  "note": "",
+  "value": "10pF"
+ },
+ "C41": {
+  "digikey": "399-1177-1-ND",
+  "line": "C41, C42, C43, C44 (option for RS232)",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C42": {
+  "digikey": "399-1177-1-ND",
+  "line": "C41, C42, C43, C44 (option for RS232)",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C43": {
+  "digikey": "399-1177-1-ND",
+  "line": "C41, C42, C43, C44 (option for RS232)",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C44": {
+  "digikey": "399-1177-1-ND",
+  "line": "C41, C42, C43, C44 (option for RS232)",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C6": {
+  "digikey": "P15791CT-ND",
+  "line": "C6",
+  "note": "",
+  "value": "22uF"
+ },
+ "C7": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C8": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "C9": {
+  "digikey": "BC1160CT-ND",
+  "line": "C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C19, C20, C21, C22, C23, C24, C26, C31, C32, C34, C39",
+  "note": "",
+  "value": "0.1uF"
+ },
+ "D1": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D11": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D12": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D13": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D14": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D15": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D16": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D17": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D18": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D19": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D2": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D20": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D21": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D22": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D23": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D24": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D25": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D26": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D27": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D28": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D29": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D3": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D30": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D4": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D5": {
+  "digikey": "1N4742AFSCT-ND",
+  "line": "D5 (option for RS232)",
+  "note": "",
+  "value": "1N4742A"
+ },
+ "D6": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D7": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D8": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "D9": {
+  "digikey": "1N4148FS-ND",
+  "line": "D1, D2, D3, D4, D6, D7, D8, D9, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30",
+  "note": "",
+  "value": "1N4148"
+ },
+ "DN1": {
+  "digikey": "1N4148FS-ND",
+  "line": "DN1",
+  "note": "",
+  "value": "1N4148"
+ },
+ "ESP8266": {
+  "digikey": "S7072-ND",
+  "line": "J12  (option for ESP8266 Module)",
+  "note": "",
+  "value": "Header 4X2"
+ },
+ "J1": {
+  "digikey": "5-520315-8-ND",
+  "line": "J1",
+  "note": "",
+  "value": "RCPT 8"
+ },
+ "J10": {
+  "digikey": "",
+  "line": "J10, J11 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J11": {
+  "digikey": "",
+  "line": "J10, J11 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J12": {
+  "digikey": "S7072-ND",
+  "line": "J12  (option for ESP8266 Module)",
+  "note": "",
+  "value": "Header 4X2"
+ },
+ "J15": {
+  "digikey": "553-2258-ND",
+  "line": "J15",
+  "note": "",
+  "value": "Modular6P"
+ },
+ "J18": {
+  "digikey": "2553-2112-1X03G00SB-ND",
+  "line": "J18",
+  "note": "",
+  "value": "Header 3 MALE"
+ },
+ "J19": {
+  "digikey": "",
+  "line": "J1A, J2A, J12, J19, J20 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J1A": {
+  "digikey": "",
+  "line": "J1A, J2A, J12, J19, J20 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J2": {
+  "digikey": "A105063-ND",
+  "line": "J2",
+  "note": "",
+  "value": "RCPT 5"
+ },
+ "J20": {
+  "digikey": "",
+  "line": "J1A, J2A, J12, J19, J20 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J2A": {
+  "digikey": "",
+  "line": "J1A, J2A, J12, J19, J20 (NOT USE)",
+  "note": "not used",
+  "value": ""
+ },
+ "J4": {
+  "digikey": "CP-002A-ND",
+  "line": "J4",
+  "note": "",
+  "value": "DC JACK"
+ },
+ "J5": {
+  "digikey": "CP1-3525N-ND",
+  "line": "J5, J6",
+  "note": "",
+  "value": "AUDIO JACK"
+ },
+ "J5A": {
+  "digikey": "PJ-322 (ebay)",
+  "line": "J5A (option to has Video and Audio the same Jack)",
+  "note": "",
+  "value": "AUDIO JACK"
+ },
+ "J6": {
+  "digikey": "CP1-3525N-ND",
+  "line": "J5, J6",
+  "note": "",
+  "value": "AUDIO JACK"
+ },
+ "J7": {
+  "digikey": "2553-2011-2X02G00SB-ND",
+  "line": "J7 (NOT USE)",
+  "note": "not used",
+  "value": "Header 2X2"
+ },
+ "J8": {
+  "digikey": "CP-2290-ND",
+  "line": "J8",
+  "note": "",
+  "value": "Mini-DIN 9"
+ },
+ "J9": {
+  "digikey": "AE10968-ND",
+  "line": "J9",
+  "note": "",
+  "value": "D Connector 9"
+ },
+ "Q1": {
+  "digikey": "BC548BTACT-ND",
+  "line": "Q1, Q2, Q3, Q4",
+  "note": "",
+  "value": "BC548"
+ },
+ "Q2": {
+  "digikey": "BC548BTACT-ND",
+  "line": "Q1, Q2, Q3, Q4",
+  "note": "",
+  "value": "BC548"
+ },
+ "Q3": {
+  "digikey": "BC548BTACT-ND",
+  "line": "Q1, Q2, Q3, Q4",
+  "note": "",
+  "value": "BC548"
+ },
+ "Q4": {
+  "digikey": "BC548BTACT-ND",
+  "line": "Q1, Q2, Q3, Q4",
+  "note": "",
+  "value": "BC548"
+ },
+ "R1": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R10": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R11": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R12": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R13": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R14": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R15": {
+  "digikey": "CF14JT1M00CT-ND",
+  "line": "R15",
+  "note": "",
+  "value": "1M"
+ },
+ "R16": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R17": {
+  "digikey": "CF14JT4K70CT-ND",
+  "line": "R17",
+  "note": "",
+  "value": "4K7"
+ },
+ "R18": {
+  "digikey": "CF14JT270RCT-ND",
+  "line": "R18, R48",
+  "note": "",
+  "value": "270"
+ },
+ "R19": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R2": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R20": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R21": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R22": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R23": {
+  "digikey": "CF14JT18K0CT-ND",
+  "line": "R23, R26, R29",
+  "note": "",
+  "value": "18K"
+ },
+ "R24": {
+  "digikey": "CF14JT3K90CT-ND",
+  "line": "R24, R27, R30",
+  "note": "",
+  "value": "3K9"
+ },
+ "R25": {
+  "digikey": "CF14JT2K20CT-ND",
+  "line": "R25, R28, R31, R51, R52",
+  "note": "",
+  "value": "2K2"
+ },
+ "R26": {
+  "digikey": "CF14JT18K0CT-ND",
+  "line": "R23, R26, R29",
+  "note": "",
+  "value": "18K"
+ },
+ "R27": {
+  "digikey": "CF14JT3K90CT-ND",
+  "line": "R24, R27, R30",
+  "note": "",
+  "value": "3K9"
+ },
+ "R28": {
+  "digikey": "CF14JT2K20CT-ND",
+  "line": "R25, R28, R31, R51, R52",
+  "note": "",
+  "value": "2K2"
+ },
+ "R29": {
+  "digikey": "CF14JT18K0CT-ND",
+  "line": "R23, R26, R29",
+  "note": "",
+  "value": "18K"
+ },
+ "R3": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R30": {
+  "digikey": "CF14JT3K90CT-ND",
+  "line": "R24, R27, R30",
+  "note": "",
+  "value": "3K9"
+ },
+ "R31": {
+  "digikey": "CF14JT2K20CT-ND",
+  "line": "R25, R28, R31, R51, R52",
+  "note": "",
+  "value": "2K2"
+ },
+ "R32": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R33": {
+  "digikey": "CF14JT33K0CT-ND",
+  "line": "R33",
+  "note": "",
+  "value": "33K"
+ },
+ "R34": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R35": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R36": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R37": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R38": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R39": {
+  "digikey": "CF14JT75R0CT-ND",
+  "line": "R39, R40, R41, R42",
+  "note": "",
+  "value": "75"
+ },
+ "R4": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R40": {
+  "digikey": "CF14JT75R0CT-ND",
+  "line": "R39, R40, R41, R42",
+  "note": "",
+  "value": "75"
+ },
+ "R41": {
+  "digikey": "CF14JT75R0CT-ND",
+  "line": "R39, R40, R41, R42",
+  "note": "",
+  "value": "75"
+ },
+ "R42": {
+  "digikey": "CF14JT75R0CT-ND",
+  "line": "R39, R40, R41, R42",
+  "note": "",
+  "value": "75"
+ },
+ "R43": {
+  "digikey": "CF14JT68R0CT-ND",
+  "line": "R19, R20, R21, R34, R38, R43",
+  "note": "",
+  "value": "68"
+ },
+ "R44": {
+  "digikey": "CF14JT150KCT-ND",
+  "line": "R44, R46",
+  "note": "",
+  "value": "150K"
+ },
+ "R45": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R46": {
+  "digikey": "CF14JT150KCT-ND",
+  "line": "R44, R46",
+  "note": "",
+  "value": "150K"
+ },
+ "R47": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R48": {
+  "digikey": "CF14JT270RCT-ND",
+  "line": "R18, R48",
+  "note": "",
+  "value": "270"
+ },
+ "R49": {
+  "digikey": "CF14JT2K70CT-ND",
+  "line": "R49",
+  "note": "",
+  "value": "2K7"
+ },
+ "R5": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R50": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R51": {
+  "digikey": "CF14JT2K20CT-ND",
+  "line": "R25, R28, R31, R51, R52",
+  "note": "",
+  "value": "2K2"
+ },
+ "R52": {
+  "digikey": "CF14JT2K20CT-ND",
+  "line": "R25, R28, R31, R51, R52",
+  "note": "",
+  "value": "2K2"
+ },
+ "R53": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R54": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R55": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R56": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R57": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R58": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R59": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R6": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R60": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R61": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R62": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R63": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R64": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R65": {
+  "digikey": "CF14JT10K0CT-ND",
+  "line": "R1, R2, R3, R4, R5, R6, R10, R11, R13, R14, R22, R37, R45, R61, R62, R63, R64, R65",
+  "note": "",
+  "value": "10K"
+ },
+ "R66": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R67": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R68": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R69": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R7": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R70": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R71": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R72": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R73": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "R74": {
+  "digikey": "CF14JT560KCT-ND",
+  "line": "R74",
+  "note": "",
+  "value": "560K"
+ },
+ "R75": {
+  "digikey": "CF14JT2K00CT-ND",
+  "line": "R75",
+  "note": "",
+  "value": "2K"
+ },
+ "R77": {
+  "digikey": "CF14JT1K00CT-ND",
+  "line": "R16, R35, R36, R50, R53, R54, R55, R77",
+  "note": "",
+  "value": "1K"
+ },
+ "R8": {
+  "digikey": "CF14JT150RCT-ND",
+  "line": "R8 (option for RS232)",
+  "note": "",
+  "value": "150"
+ },
+ "R9": {
+  "digikey": "CF14JT470RCT-ND",
+  "line": "R7, R9, R12, R32, R47, R56, R57, R58, R59, R60, R66, R67, R68, R69, R70, R71, R72, R73",
+  "note": "",
+  "value": "470"
+ },
+ "RN1": {
+  "digikey": "4609X-101-103LF-ND",
+  "line": "RN1, RN2, RN3",
+  "note": "",
+  "value": "10K*8"
+ },
+ "RN2": {
+  "digikey": "4609X-101-103LF-ND",
+  "line": "RN1, RN2, RN3",
+  "note": "",
+  "value": "10K*8"
+ },
+ "RN3": {
+  "digikey": "4609X-101-103LF-ND",
+  "line": "RN1, RN2, RN3",
+  "note": "",
+  "value": "10K*8"
+ },
+ "RS232": {
+  "digikey": "CF14JT150RCT-ND",
+  "line": "R8 (option for RS232)",
+  "note": "",
+  "value": "150"
+ },
+ "SW1": {
+  "digikey": "450-1661-ND",
+  "line": "SW1",
+  "note": "",
+  "value": "TACTILE SWITCH"
+ },
+ "SW2": {
+  "digikey": "CT2103MS-ND",
+  "line": "SW2",
+  "note": "",
+  "value": "DIP SWITCH 3 DIGIT"
+ },
+ "SW3": {
+  "digikey": "EG1941-ND",
+  "line": "SW3 (OPTION)",
+  "note": "",
+  "value": "SW DPDT"
+ },
+ "SW4": {
+  "digikey": "563-1568-ND",
+  "line": "SW4 (OPTION)",
+  "note": "",
+  "value": "SW 4PDT"
+ },
+ "U1": {
+  "digikey": "269-3892-ND",
+  "line": "U1",
+  "note": "",
+  "value": "Z80-CPU"
+ },
+ "U10": {
+  "digikey": "296-1602-5-ND",
+  "line": "U9, U10, U19, U45",
+  "note": "",
+  "value": "74HC74"
+ },
+ "U11": {
+  "digikey": "296-1570-5-ND",
+  "line": "U11, U24, U26, U29, U53",
+  "note": "",
+  "value": "74HC08"
+ },
+ "U12": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U13": {
+  "digikey": "296-1566-5-ND",
+  "line": "U13",
+  "note": "",
+  "value": "74HC04"
+ },
+ "U14": {
+  "digikey": "296-8244-5-ND",
+  "line": "U14, U15, U16",
+  "note": "",
+  "value": "74HC161"
+ },
+ "U15": {
+  "digikey": "296-8244-5-ND",
+  "line": "U14, U15, U16",
+  "note": "",
+  "value": "74HC161"
+ },
+ "U16": {
+  "digikey": "296-8244-5-ND",
+  "line": "U14, U15, U16",
+  "note": "",
+  "value": "74HC161"
+ },
+ "U17": {
+  "digikey": "296-1575-5-ND",
+  "line": "U4, U17, U18, U56",
+  "note": "",
+  "value": "74HC138"
+ },
+ "U18": {
+  "digikey": "296-1575-5-ND",
+  "line": "U4, U17, U18, U56",
+  "note": "",
+  "value": "74HC138"
+ },
+ "U19": {
+  "digikey": "296-1602-5-ND",
+  "line": "U9, U10, U19, U45",
+  "note": "",
+  "value": "74HC74"
+ },
+ "U2": {
+  "digikey": "SST39SF040-70-4C-PHE-ND",
+  "line": "U2",
+  "note": "",
+  "value": "29F040/39SF040"
+ },
+ "U20": {
+  "digikey": "296-1563-5-ND",
+  "line": "U20, U23, U27, U51",
+  "note": "",
+  "value": "74HC00"
+ },
+ "U21": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U22": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U23": {
+  "digikey": "296-1563-5-ND",
+  "line": "U20, U23, U27, U51",
+  "note": "",
+  "value": "74HC00"
+ },
+ "U24": {
+  "digikey": "296-1570-5-ND",
+  "line": "U11, U24, U26, U29, U53",
+  "note": "",
+  "value": "74HC08"
+ },
+ "U25": {
+  "digikey": "296-8324-5-ND",
+  "line": "U25, U37, U38",
+  "note": "",
+  "value": "74HC4040"
+ },
+ "U26": {
+  "digikey": "296-1570-5-ND",
+  "line": "U11, U24, U26, U29, U53",
+  "note": "",
+  "value": "74HC08"
+ },
+ "U27": {
+  "digikey": "296-1563-5-ND",
+  "line": "U20, U23, U27, U51",
+  "note": "",
+  "value": "74HC00"
+ },
+ "U28": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U29": {
+  "digikey": "296-1570-5-ND",
+  "line": "U11, U24, U26, U29, U53",
+  "note": "",
+  "value": "74HC08"
+ },
+ "U3": {
+  "digikey": "EBAY",
+  "line": "U3",
+  "note": "",
+  "value": "UM61512"
+ },
+ "U30": {
+  "digikey": "296-8375-5-ND",
+  "line": "U30",
+  "note": "",
+  "value": "74HC86"
+ },
+ "U31": {
+  "digikey": "296-8285-5-ND",
+  "line": "U31, U41, U42, U55",
+  "note": "",
+  "value": "74HC257"
+ },
+ "U32": {
+  "digikey": "296-13094-1-ND",
+  "line": "U32",
+  "note": "",
+  "value": "MAX3232CDR"
+ },
+ "U33": {
+  "digikey": "296-1598-5-ND",
+  "line": "U33, U35, U36",
+  "note": "",
+  "value": "74HC574"
+ },
+ "U34": {
+  "digikey": "296-8255-5-ND",
+  "line": "U34",
+  "note": "",
+  "value": "74HC166"
+ },
+ "U35": {
+  "digikey": "296-1598-5-ND",
+  "line": "U33, U35, U36",
+  "note": "",
+  "value": "74HC574"
+ },
+ "U36": {
+  "digikey": "296-1598-5-ND",
+  "line": "U33, U35, U36",
+  "note": "",
+  "value": "74HC574"
+ },
+ "U37": {
+  "digikey": "296-8324-5-ND",
+  "line": "U25, U37, U38",
+  "note": "",
+  "value": "74HC4040"
+ },
+ "U38": {
+  "digikey": "296-8324-5-ND",
+  "line": "U25, U37, U38",
+  "note": "",
+  "value": "74HC4040"
+ },
+ "U4": {
+  "digikey": "296-1575-5-ND",
+  "line": "U4, U17, U18, U56",
+  "note": "",
+  "value": "74HC138"
+ },
+ "U40": {
+  "digikey": "296-1584-5-ND",
+  "line": "U40, U43, U44",
+  "note": "",
+  "value": "74HC245"
+ },
+ "U41": {
+  "digikey": "296-8285-5-ND",
+  "line": "U31, U41, U42, U55",
+  "note": "",
+  "value": "74HC257"
+ },
+ "U42": {
+  "digikey": "296-8285-5-ND",
+  "line": "U31, U41, U42, U55",
+  "note": "",
+  "value": "74HC257"
+ },
+ "U43": {
+  "digikey": "296-1584-5-ND",
+  "line": "U40, U43, U44",
+  "note": "",
+  "value": "74HC245"
+ },
+ "U44": {
+  "digikey": "296-1584-5-ND",
+  "line": "U40, U43, U44",
+  "note": "",
+  "value": "74HC245"
+ },
+ "U45": {
+  "digikey": "296-1602-5-ND",
+  "line": "U9, U10, U19, U45",
+  "note": "",
+  "value": "74HC74"
+ },
+ "U46": {
+  "digikey": "945-2201-ND",
+  "line": "U46",
+  "note": "",
+  "value": "R-78E5.0-1.0"
+ },
+ "U48": {
+  "digikey": "AD724JRZ-RLTR-ND",
+  "line": "U48",
+  "note": "",
+  "value": "AD724JR"
+ },
+ "U49": {
+  "digikey": "296-1389-5-ND",
+  "line": "U49",
+  "note": "",
+  "value": "LM311"
+ },
+ "U5": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U50": {
+  "digikey": "296-1579-5-ND",
+  "line": "U7, U50",
+  "note": "",
+  "value": "74HC174"
+ },
+ "U51": {
+  "digikey": "296-1563-5-ND",
+  "line": "U20, U23, U27, U51",
+  "note": "",
+  "value": "74HC00"
+ },
+ "U52": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U53": {
+  "digikey": "296-1570-5-ND",
+  "line": "U11, U24, U26, U29, U53",
+  "note": "",
+  "value": "74HC08"
+ },
+ "U54": {
+  "digikey": "EBAY",
+  "line": "U54",
+  "note": "",
+  "value": "AY-3-8910"
+ },
+ "U55": {
+  "digikey": "296-8285-5-ND",
+  "line": "U31, U41, U42, U55",
+  "note": "",
+  "value": "74HC257"
+ },
+ "U56": {
+  "digikey": "296-1575-5-ND",
+  "line": "U4, U17, U18, U56",
+  "note": "",
+  "value": "74HC138"
+ },
+ "U57": {
+  "digikey": "296-8334-5-ND",
+  "line": "U57",
+  "note": "",
+  "value": "74HC540"
+ },
+ "U58": {
+  "digikey": "296-32986-5-ND",
+  "line": "U58",
+  "note": "",
+  "value": "74AC175 or 74ACT175"
+ },
+ "U59": {
+  "digikey": "296-8217-5-ND",
+  "line": "U59",
+  "note": "",
+  "value": "74HC11"
+ },
+ "U6": {
+  "digikey": "296-1594-5-ND or 296-1666-5-ND",
+  "line": "U6",
+  "note": "",
+  "value": "74HC541 or 74LS541"
+ },
+ "U60": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U61": {
+  "digikey": "296-1589-5-ND",
+  "line": "U5, U12, U21, U22, U28, U52, U60, U61",
+  "note": "",
+  "value": "74HC32"
+ },
+ "U7": {
+  "digikey": "296-1579-5-ND",
+  "line": "U7, U50",
+  "note": "",
+  "value": "74HC174"
+ },
+ "U8": {
+  "digikey": "1450-1017-ND",
+  "line": "U8",
+  "note": "",
+  "value": "HM628128"
+ },
+ "U9": {
+  "digikey": "296-1602-5-ND",
+  "line": "U9, U10, U19, U45",
+  "note": "",
+  "value": "74HC74"
+ },
+ "Y1": {
+  "digikey": "449-LFXTAL024588BULK (mouser.com)",
+  "line": "Y1",
+  "note": "",
+  "value": "28.375MHz"
+ },
+ "Y2": {
+  "digikey": "1923-1420-ND",
+  "line": "Y2",
+  "note": "",
+  "value": "4.433MHz"
+ },
+ "Y3": {
+  "digikey": "XC1346CT-ND",
+  "line": "Y3 (OPTION)",
+  "note": "",
+  "value": "OSC 3.579MHz"
+ }
+}

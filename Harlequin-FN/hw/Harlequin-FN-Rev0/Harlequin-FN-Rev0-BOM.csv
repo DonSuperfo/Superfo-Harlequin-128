@@ -1,0 +1,142 @@
+Qty,References,Value,Footprint,MPN,Manufacturer,LCSC,Description,Notes
+5,C1 C3 C27 C37 C38,10uF,C_0805_2012Metric,CL21A106KAYNNNE,Samsung Electro-Mechanics,C15850,capacitor (several uses: see schematic),
+2,C2 C4,27pF,C_0603_1608Metric,CL10C270JB8NNNC,Samsung Electro-Mechanics,C1656,capacitor (several uses: see schematic),
+7,C6 C128 C139 C140 C142 C145 C146,22uF,C_0805_2012Metric,CL21A226MAQNNNE,Samsung Electro-Mechanics,C45783,capacitor (several uses: see schematic),
+88,C7 C8 C9 C10 C11 C12 C13 C14 C16 C17 C19 C20 C21 C22 C23 C24 C26 C31 C32 C34 C39 C50 C51 C52 C53 C54 C55 C56 C57 C58 C59 C60 C61 C62 C63 C64 C65 C66 C67 C68 C69 C70 C71 C72 C73 C74 C75 C76 C77 C78 C79 C80 C81 C82 C83 C84 C85 C86 C87 C88 C89 C90 C91 C92 C93 C94 C95 C96 C97 C98 C99 C100 C101 C102 C104 C105 C106 C107 C114 C118 C129 C132 C133 C135 C136 C138 C141 C144,100nF,C_0603_1608Metric,CC0603KRX7R9BB104,YAGEO,C14663,capacitor (several uses: see schematic),
+3,C25 C33 C40,10pF,C_0603_1608Metric,CL10C100JB8NNNC,Samsung Electro-Mechanics,C1634,capacitor (several uses: see schematic),
+2,C28 C29,220uF,CP_Elec_6.3x7.7,RVT1C221M0607,Honor Elec,C3342,capacitor (several uses: see schematic),
+6,C35 C36 C149 C150 C151 C152,3.3nF,C_0603_1608Metric,CL10B332KB8NNNC,Samsung Electro-Mechanics,C1613,capacitor (several uses: see schematic),
+4,C103 C119 C131 C143,10uF,C_0603_1608Metric,CL10A106KP8NNNC,Samsung Electro-Mechanics,C19702,capacitor (several uses: see schematic),
+12,C108 C109 C110 C111 C112 C113 C115 C116 C117 C121 C122 C123,100nF,RPI_C0402,CL05B104KO5NNNC,Samsung Electro-Mechanics,C1525,capacitor (several uses: see schematic),
+2,C120 C124,4.7uF,RPI_C0402_wide,CL05A475MP5NRNC,Samsung Electro-Mechanics,C23733,capacitor (several uses: see schematic),
+1,C125,4.7uF,RPI_C0402,CL05A475MP5NRNC,Samsung Electro-Mechanics,C23733,VREG_AVDD filter,
+2,C126 C127,15pF,C_0603_1608Metric,CL10C150JB8NNNC,Samsung Electro-Mechanics,C1644,crystal load,
+4,C130 C134 C147 C148,1uF,C_0603_1608Metric,CL10A105KB8NNNC,Samsung Electro-Mechanics,C15849,capacitor (several uses: see schematic),
+1,C137,4.7uF,C_0603_1608Metric,CL10A475KO8NNNC,Samsung Electro-Mechanics,C19666,CP2102N VDD bulk,
+33,D1 D2 D3 D4 D6 D7 D8 D9 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20 D21 D22 D23 D24 D25 D26 D27 D28 D29 D30 D40 D41 D42 D43 D44,1N4148WS,D_SOD-323,1N4148WS,Changjiang Electronics Tech (CJ),C2128,diode (several uses: see schematic),
+1,D45,red,LED_0603_1608Metric,KT-0603R,Hubei KENTO Elec,C2286,RP activity LED (GP47),
+1,D46,BAT54C,SOT-23,"BAT54C,215",Nexperia,C37704,"RESET steering, common cathode",
+1,D47,WS2812B-2020-V6,LED_WS2812B-2020_PLCC4_2.0x2.0mm,WS2812B-2020-V6,Worldsemi,C52917434,FujiNet status LED,
+1,D48,SS34,D_SMA,SS34,MDD,C8678,reverse-polarity protection: a centre-positive adapter blocks (0.45 V drop),
+2,D49 D50,SS14,D_SMA,SS14,MDD,C2480,diode (several uses: see schematic),
+1,F1,1.1A,Fuse_1206_3216Metric,SMD1206B110TFT,Brightking,C269119,"VBUS resettable fuse, 1.1 A hold / 2.2 A trip",
+1,J1,KB 8,PinSocket_1x08_P2.54mm_Vertical,5-520315-8,TE Connectivity,,"keyboard tail, 8 ways (half-rows, A8-A15 through D15-D22); his Digi-Key 5-520315-8-ND",builder
+1,J2,KB 5,PinSocket_1x05_P2.54mm_Vertical,5-520315-5,TE Connectivity,,"keyboard tail, 5 ways (KB0-KB4); J1's TE series (his BOM: Digi-Key A105063-ND)",builder
+1,J3,ZX edge,ZX_Edge_28_North,,,,"expansion edge: 2 x 27 gold fingers at 2.54 mm, key slot at position 5, B row (upper) on F.Cu",not in BOM
+1,J4,9V,BarrelJack_Horizontal,PJ-002A,Same Sky (CUI),C3096082,"9 V in, centre NEGATIVE (the Spectrum adapter)",builder
+1,J5,AUDIO,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,SJ1-3525N,Same Sky (CUI),C20182915,"stereo audio out (AY), 3.5 mm",builder
+1,J6,EAR/MIC,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,SJ1-3525N,Same Sky (CUI),C20182915,"tape: EAR on the tip, MIC on the ring, 3.5 mm",builder
+1,J7,X0 X1,PinHeader_2x02_P2.54mm_Vertical,,,,"X0 / X1 bank jumpers (""not use"" on his BOM)",DNP
+1,J8,RGB/AV,MiniDIN9_CUI_MD-90S,MD-90S,Same Sky (CUI),C7301302,"RGB, composite and audio, mini-DIN 9",builder
+1,J9,Kempston,DE9_Male_RA_CONNFLY_DS1037,DS1037-09MNAKT74-0CC,CONNFLY,C75750,"Kempston joystick, DE9 plug, Atari pinout",builder
+1,J10,+5V pin 5,PinHeader_1x02_P2.54mm_Vertical,,,,jumper: +5V on joystick pin 5 (not fitted),DNP
+1,J11,GND pin 7,PinHeader_1x02_P2.54mm_Vertical,,,,jumper: GND on joystick pin 7 (not fitted),DNP
+1,J18,COMP/CSYNC,PinHeader_1x03_P2.54mm_Vertical,PZ254V-11-03P,XFCN,C2937625,jumper: J8 pin 4 = composite (1-2) or CSYNC (2-3),builder
+1,J21,KB 8 alt,PinHeader_1x08_P2.54mm_Vertical,,,,"keyboard tail, alternative row (not fitted) (his J1A)",DNP
+1,J22,KB 5 alt,PinHeader_1x05_P2.54mm_Vertical,,,,"keyboard tail, alternative row (not fitted) (his J2A)",DNP
+1,J30,LA probe,PinHeader_2x10_P2.54mm_Vertical_SMD,,,,logic-analyser header (DNP),DNP
+1,J31,microSD,TF-SMD_TF-015,TF-015,SOFNG,C113206,"microSD push-push, SPI mode",
+1,J32,USB-C,USB_C_Receptacle_HRO_TYPE-C-31-M-12,TYPE-C-31-M-12,Korean Hroparts Elec,C165948,S3 programming / console; powers FujiNet alone on the bench,
+1,JP1,FLASH,SolderJumper_2_Open_1.0x1.5mm,,,,bridge when a flash is fitted in U2: the RP leaves the ROM to it,not in BOM
+1,JP2,AY,SolderJumper_2_Open_1.0x1.5mm,,,,bridge when an AY is fitted in U54: the RP leaves the AY ports and the sound to it,not in BOM
+1,L1,3.3uH,RPI_L_AOTA-B201610S3R3,AOTA-B201610S3R3-101-T,Abracon,C42411119,RP2350 core SMPS inductor (polarity marked),
+1,L2,10uH,L_Sunlord_SWPA6045S,SWPA6045S100MT,Sunlord,C79272,"U46 inductor, 10 uH",
+1,L3,2.2uH,L_Sunlord_SWPA4030S,SWPA4030S2R2MT,Sunlord,C36409,S3 buck inductor (datasheet: 2.2 uH),
+4,Q1 Q2 Q3 Q4,BC848,SOT-23,"BC848B,215",Nexperia,C88013,Q (several uses: see schematic),
+24,R1 R2 R3 R4 R5 R6 R10 R11 R13 R14 R22 R37 R45 R61 R62 R63 R64 R65 R106 R108 R118 R120 R125 R126,10k,R_0603_1608Metric,0603WAF1002T5E,UNI-ROYAL,C25804,resistor (several uses: see schematic),
+16,R7 R9 R32 R56 R57 R58 R59 R60 R66 R67 R68 R69 R70 R71 R72 R73,470R,R_0603_1608Metric,0603WAF4700T5E,UNI-ROYAL,C23179,resistor (several uses: see schematic),
+1,R15,1M,R_0603_1608Metric,0603WAF1004T5E,UNI-ROYAL,C22935,Harlequin R15,
+13,R16 R35 R36 R50 R53 R54 R55 R77 R119 R121 R122 R132 R137,1k,R_0603_1608Metric,0603WAF1001T5E,UNI-ROYAL,C21190,resistor (several uses: see schematic),
+6,R17 R107 R110 R111 R113 R114,4.7k,R_0603_1608Metric,0603WAF4701T5E,UNI-ROYAL,C23162,resistor (several uses: see schematic),
+2,R18 R48,270R,R_0603_1608Metric,0603WAF2700T5E,UNI-ROYAL,C22966,resistor (several uses: see schematic),
+6,R19 R20 R21 R34 R38 R43,68R,R_0603_1608Metric,0603WAF680JT5E,UNI-ROYAL,C27592,resistor (several uses: see schematic),
+3,R23 R26 R29,18k,R_0603_1608Metric,0603WAF1802T5E,UNI-ROYAL,C25810,resistor (several uses: see schematic),
+3,R24 R27 R30,3.9k,R_0603_1608Metric,0603WAF3901T5E,UNI-ROYAL,C23018,resistor (several uses: see schematic),
+9,R25 R28 R31 R51 R52 R138 R139 R140 R141,2.2k,R_0603_1608Metric,0603WAF2201T5E,UNI-ROYAL,C4190,resistor (several uses: see schematic),
+1,R33,33k,R_0603_1608Metric,0603WAF3302T5E,UNI-ROYAL,C4216,Harlequin R33,
+4,R39 R40 R41 R42,75R,R_0603_1608Metric,0603WAF750JT5E,UNI-ROYAL,C4275,resistor (several uses: see schematic),
+2,R44 R46,150k,R_0603_1608Metric,0603WAF1503T5E,UNI-ROYAL,C22807,resistor (several uses: see schematic),
+1,R49,2.7k,R_0603_1608Metric,0603WAF2701T5E,UNI-ROYAL,C13167,Harlequin R49,
+1,R74,560k,R_0603_1608Metric,0603WAF5603T5E,UNI-ROYAL,C23203,Harlequin R74,
+1,R75,2k,R_0603_1608Metric,0603WAF2001T5E,UNI-ROYAL,C22975,Harlequin R75,
+6,R100 R101 R102 R103 R104 R105,0R,R_0603_1608Metric,0603WAF0000T5E,UNI-ROYAL,C21189,resistor (several uses: see schematic),
+3,R109 R133 R135,100k,R_0603_1608Metric,0603WAF1003T5E,UNI-ROYAL,C25803,resistor (several uses: see schematic),
+1,R112,220R,R_0603_1608Metric,0603WAF2200T5E,UNI-ROYAL,C22962,/RESET pull series: limits C1's discharge current,
+1,R115,680R,R_0603_1608Metric,0603WAF6800T5E,UNI-ROYAL,C23228,LED series (~2 mA),
+1,R116,33R,RPI_R0402,0402WGF330JTCE,UNI-ROYAL,C25105,VREG_AVDD filter,
+1,R117,1k,RPI_R0402,0402WGF1001TCE,UNI-ROYAL,C11702,crystal drive limit (0402 in XOUT's lane),
+2,R123 R124,27R,RPI_R0402,0402WGF270JTCE,UNI-ROYAL,C25100,USB series,
+1,R127,330R,R_0603_1608Metric,0603WAF3300T5E,UNI-ROYAL,C23138,WS2812 data series,
+2,R128 R129,5.1k,R_0603_1608Metric,0603WAF5101T5E,UNI-ROYAL,C23186,UFP Rd,
+2,R130 R136,22k,R_0603_1608Metric,0603WAF2202T5E,UNI-ROYAL,C31850,resistor (several uses: see schematic),
+1,R131,47k,R_0603_1608Metric,0603WAF4702T5E,UNI-ROYAL,C25819,VBUS sense divider,
+1,R134,13.3k,R_0603_1608Metric,0603WAF1332T5E,UNI-ROYAL,C25952,U46 feedback (bottom): 5.08 V,
+3,RN1 RN2 RN3,10k x 8,R_Array_SIP9,A09-103JP,FH (Guangdong Fenghua Advanced Tech),C8692,RN (several uses: see schematic),builder
+2,RN7 RN8,4x33R,R_Array_Convex_4x0603,4D03WGJ0330T5E,UNI-ROYAL,C25508,data series (damping),
+3,RN9 RN10 RN11,4x10k,R_Array_Convex_4x0603,4D03WGJ0103T5E,UNI-ROYAL,C29718,RN (several uses: see schematic),
+1,SW1,RESET,SW_Tactile_SPST_Angled_PTS645Vx83-2LFS,PTS645VL832 LFS,C&K,,"RESET, right-angle, through the case's left side (48K+)",builder
+1,SW2,ROM set,SW_DIP_SPSTx03_SMD_P2.54mm_HX,2.54-3P TPGT,SHOU HAN,C7421520,ROM set of a fitted flash (its A16-A18); the RP's own set is chosen in CONFIG,
+1,SW3,48K/128K,SW_DPDT_Slide_Angled_HQ,,,,48K / 128K timing (option: remove its two 0R links to fit it),DNP
+1,SW4,PAL/NTSC,SW_4PDT_Slide_Angled_HQ,,,,"PAL / NTSC (option: remove its four 0R links to fit it, and fit Y3)",DNP
+1,SW10,FUJINET,SW_Tactile_SPST_Angled_PTS645Vx83-2LFS,PTS645VL832 LFS,C&K,,FujiNet button: the NMI menu; hold 2 s to leave SpectraNet,builder
+1,SW11,FN OFF,SW_DIP_SPSTx03_SMD_P2.54mm_HX,2.54-3P TPGT,SHOU HAN,C7421520,"position 1 ON: FujiNet off (no bus cycles, all outputs low)",
+1,SW12,BOOTSEL,SW_SPST_TS-1187A,TS-1187A-B-A-B,XKB Connection,C318884,RP2354B BOOTSEL (hold while pressing FN RESET),
+1,SW13,FN_RESET,SW_SPST_TS-1187A,TS-1187A-B-A-B,XKB Connection,C318884,FujiNet RESET: RP RUN + S3 EN through the BAT54C (not the Z80),
+1,SW14,S3_RST,SW_SPST_TS-1187A,TS-1187A-B-A-B,XKB Connection,C318884,ESP32-S3 EN,
+1,SW15,S3_BOOT,SW_SPST_TS-1187A,TS-1187A-B-A-B,XKB Connection,C318884,ESP32-S3 BOOT (IO0),
+1,TP1,PWM_R,TestPoint_Pad_D1.5mm,,,,"test pad: GP44, the AY's right PWM (3.3 V, 244 kHz)",not in BOM
+1,TP2,PWM_L,TestPoint_Pad_D1.5mm,,,,"test pad: GP45, the AY's left PWM (3.3 V, 244 kHz)",not in BOM
+1,TP3,SWCLK,TestPoint_Pad_D1.5mm,,,,test pad,not in BOM
+1,TP4,SWDIO,TestPoint_Pad_D1.5mm,,,,test pad,not in BOM
+1,TP5,GND,TestPoint_Pad_D1.5mm,,,,test pad,not in BOM
+1,TP6,RUN,TestPoint_Pad_D1.5mm,,,,test pad,not in BOM
+1,TP7,DVDD,TestPoint_Pad_D1.5mm,,,,bring-up pad: RP core rail,not in BOM
+1,TP8,+9V,TestPoint_Pad_D1.5mm,,,,bring-up pad: +9V,not in BOM
+1,TP9,+5V,TestPoint_Pad_D1.5mm,,,,bring-up pad: +5V,not in BOM
+1,TP10,+5V_FN,TestPoint_Pad_D1.5mm,,,,bring-up pad: +5V_FN,not in BOM
+1,TP11,+3V3_RP,TestPoint_Pad_D1.5mm,,,,bring-up pad: +3V3_RP,not in BOM
+1,TP12,+3V3,TestPoint_Pad_D1.5mm,,,,bring-up pad: +3V3 (S3 side),not in BOM
+1,U1,Z80,DIP-40_W15.24mm_Socket,Z84C0008PEG,Zilog,,"Z80 CPU, 3.5 MHz (any Z84C00 or NMOS Z80); socketed",builder
+1,U2,SST39SF040,DIP-32_W15.24mm_Socket,SST39SF040-70-4C-PHE,Microchip Technology,,"option, not fitted: the RP2354B serves the ROM.  Fit a 512K flash (eight 64K sets by SW2, Don Superfo's superfo_128_29F040.bin) in a socket and bridge JP_FLASH to use it",DNP
+2,U3 U8,AS6C1008,DIP-32_W15.24mm_Socket,AS6C1008-55PCN,Alliance Memory,,U (several uses: see schematic),builder
+4,U4 U17 U18 U56,74HC138,SOIC-16_3.9x9.9mm_P1.27mm,"74HC138D,653",Nexperia,C5602,U (several uses: see schematic),
+8,U5 U12 U21 U22 U28 U52 U60 U61,74HC32,SOIC-14_3.9x8.7mm_P1.27mm,"74HC32D,653",Nexperia,C5632,U (several uses: see schematic),
+1,U6,74HC541,SOIC-20W_7.5x12.8mm_P1.27mm,"74HC541D,653",Nexperia,C126008,"Harlequin U6 (74HC541, was DIP)",
+2,U7 U50,74HC174,SOIC-16_3.9x9.9mm_P1.27mm,"74HC174D,653",Nexperia,C546658,U (several uses: see schematic),
+4,U9 U10 U19 U45,74HC74,SOIC-14_3.9x8.7mm_P1.27mm,"74HC74D,653",Nexperia,C27597,U (several uses: see schematic),
+5,U11 U24 U26 U29 U53,74HC08,SOIC-14_3.9x8.7mm_P1.27mm,"74HC08D,653",Nexperia,C5593,U (several uses: see schematic),
+1,U13,74HC04,SOIC-14_3.9x8.7mm_P1.27mm,"74HC04D,653",Nexperia,C5590,"Harlequin U13 (74HC04, was DIP)",
+3,U14 U15 U16,74HC161,SOIC-16_3.9x9.9mm_P1.27mm,SN74HC161DR,Texas Instruments,C6824,U (several uses: see schematic),
+4,U20 U23 U27 U51,74HC00,SOIC-14_3.9x8.7mm_P1.27mm,"74HC00D,653",Nexperia,C5586,U (several uses: see schematic),
+3,U25 U37 U38,74HC4040,SOIC-16_3.9x9.9mm_P1.27mm,"74HC4040D,653",Nexperia,C27387,U (several uses: see schematic),
+1,U30,74HC86,SOIC-14_3.9x8.7mm_P1.27mm,SN74HC86DR,Texas Instruments,C6763,"Harlequin U30 (74HC86, was DIP)",
+4,U31 U41 U42 U55,74HC257,SOIC-16_3.9x9.9mm_P1.27mm,"74HC257D,653",Nexperia,C5627,U (several uses: see schematic),
+3,U33 U35 U36,74HC574,SOIC-20W_7.5x12.8mm_P1.27mm,SN74HC574DWR,Texas Instruments,C10097,U (several uses: see schematic),
+1,U34,74HC166,SOIC-16_3.9x9.9mm_P1.27mm,"74HC166D,653",Nexperia,C131891,"Harlequin U34 (74HC166, was DIP)",
+3,U40 U43 U44,74HC245,SOIC-20W_7.5x12.8mm_P1.27mm,"74HC245D,653",Nexperia,C5625,U (several uses: see schematic),
+1,U46,TPS54202,SOT-23-6,TPS54202DDCR,Texas Instruments,C191884,"+5V, 2 A buck from +9V (was a RECOM R-78E5.0-1.0)",
+1,U48,AD724JR,SOIC-16W_7.5x10.3mm_P1.27mm,AD724JRZ,Analog Devices,,RGB to PAL / NTSC encoder (no JLC stock: builder),builder
+1,U49,LM311,SOIC-8_3.9x4.9mm_P1.27mm,LM311DR,Texas Instruments,C12597,EAR comparator (open collector; was DIP-8),
+1,U54,AY-3-8910,DIP-40_W15.24mm_Socket,AY-3-8910,General Instrument (used),,"option, not fitted: the RP2354B plays the AY.  Fit an AY-3-8910 / YM2149 in a socket and bridge JP_AY to use it",DNP
+1,U57,74HC540,SOIC-20W_7.5x12.8mm_P1.27mm,"74HC540D,653",Nexperia,C455072,"Harlequin U57 (74HC540, was DIP)",
+1,U58,74AC175,SOIC-16_3.9x9.9mm_P1.27mm,CD74AC175M96,Texas Instruments,C8180,"Harlequin U58 (74AC175, was DIP)",
+1,U59,74HC11,SOIC-14_3.9x8.7mm_P1.27mm,SN74HC11DR,Texas Instruments,C7643,"Harlequin U59 (74HC11, was DIP)",
+1,U70,74AHCT1G86,SOT-23-5,SN74AHCT1G86DBVR,Texas Instruments,C43417,EAR = the comparator XOR FujiNet's tape out,
+1,U71,RP2354B,QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm,RP2354B,Raspberry Pi,C39843328,RP2350B + 2MB flash in package; serves the Z80 bus,
+3,U72 U73 U74,74LVC245A,TSSOP-20_4.4x6.5mm_P0.65mm,SN74LVC245APWR,Texas Instruments,C7848,U (several uses: see schematic),
+1,U75,74LVC1G08,SOT-23-5,SN74LVC1G08DBVR,Texas Instruments,C7666,data transceiver OE* = DRIVE . /RD,
+5,U76 U77 U78 U79 U80,74LVC2G17,SOT-23-6,SN74LVC2G17DBVR,Texas Instruments,C10429,U (several uses: see schematic),
+1,U81,74LVC1G126,SOT-23-5,SN74LVC1G126DBVR,Texas Instruments,C7834,"drives /ROMCS high (the flash off), else Z",
+2,U82 U86,74AHCT1G32,SOT-23-5,SN74AHCT1G32DBVR,Texas Instruments,C43450,U (several uses: see schematic),
+1,U83,74LVC2G07,SOT-363_SC-70-6,SN74LVC2G07DCKR,Texas Instruments,C7849,/RESET and /NMI open-drain drivers (low only),
+1,U84,74LVC165A,TSSOP-16_4.4x5mm_P0.65mm,SN74LVC165APWR,Texas Instruments,C41558098,"FujiNet button, card-off DIP and fixed settings into one shift register (GP39-41); SER (pin 10) = Kempston-off, tied low",
+1,U85,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N16R8,Espressif,C2913202,FujiNet core (fujiversal-zxspectrum),
+1,U87,USBLC6-2SC6,SOT-23-6,USBLC6-2SC6,STMicroelectronics,C7519,"USB ESD: D+, D-, VBUS",
+1,U88,CP2102N-A02-GQFN28,QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm,CP2102N-A02-GQFN28R,Silicon Labs,C964632,USB-UART for S3 flashing/console (self-powered),
+1,U89,UMH3N,SOT-363_SC-70-6,UMH3N,Jiangsu Changjing (JSCJ),C62892,esptool auto-program (DevKitC-1 style),
+1,U90,TLV62569DBV,SOT-23-5,TLV62569DBVR,Texas Instruments,C141836,"3.3V 2A buck (S3, SD, CP2102N)",
+1,U91,AP2112K-3.3,SOT-23-5,AP2112K-3.3TRG1,Diodes Incorporated,C23380830,"RP2354B + bus buffers 3.3V LDO, 600mA, fast start",
+1,Y1,28.375MHz,Crystal_HC49-4H_Vertical,LFXTAL024588,IQD Frequency Products,,master clock: 4 x the 7.09 MHz pixel clock,builder
+1,Y2,4.433619MHz,Crystal_HC49-4H_Vertical,S1C44336ZWJAC,JYJE,C2149367,AD724 PAL subcarrier crystal (FIN to GND),builder
+1,Y3,3.579545MHz,Oscillator_SMD_EuroQuartz_XO91-4Pin_7.0x5.0mm,,,,"NTSC subcarrier oscillator (option, with SW4)",DNP
+1,Y10,12MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,ABM8-272-T3,Abracon,C20625731,RP2350 12 MHz crystal,
